@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
+import { connection } from "next/server";
 import { CheckCircle2, LogOut, ShieldCheck, User } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
 import {
@@ -18,6 +19,7 @@ import {
 } from "@/components/ui/card";
 
 async function DashboardContent() {
+  await connection();
   const supabase = await createClient();
   const {
     data: { user },

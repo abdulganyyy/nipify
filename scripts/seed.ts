@@ -174,6 +174,21 @@ async function main() {
     );
   }
 
+  let parsedUrl: URL;
+  try {
+    parsedUrl = new URL(supabaseUrl);
+  } catch {
+    throw new Error(
+      `Format NEXT_PUBLIC_SUPABASE_URL tidak valid: '${supabaseUrl}'. Gunakan format https://<project-id>.supabase.co`
+    );
+  }
+
+  if (parsedUrl.pathname !== "/" && parsedUrl.pathname !== "") {
+    throw new Error(
+      `NEXT_PUBLIC_SUPABASE_URL tidak boleh mengandung path tambahan ('${parsedUrl.pathname}'). Cukup isi dengan '${parsedUrl.origin}'.`
+    );
+  }
+
   const supabase = createClient(supabaseUrl, serviceRoleKey, {
     auth: { persistSession: false, autoRefreshToken: false },
   });

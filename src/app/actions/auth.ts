@@ -1,6 +1,7 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import {
   isValidUsername,
@@ -18,10 +19,17 @@ export type AuthActionState = {
   };
 };
 
-function hasSupabaseEnv(): boolean {
+function hasSupabasePublicEnv(): boolean {
   return Boolean(
     process.env.NEXT_PUBLIC_SUPABASE_URL &&
       process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  );
+}
+
+function hasSupabaseAdminEnv(): boolean {
+  return Boolean(
+    process.env.NEXT_PUBLIC_SUPABASE_URL &&
+      process.env.SUPABASE_SERVICE_ROLE_KEY
   );
 }
 
@@ -29,7 +37,7 @@ export async function loginAction(
   _prevState: AuthActionState,
   formData: FormData
 ): Promise<AuthActionState> {
-  if (!hasSupabaseEnv()) {
+  if (!hasSupabasePublicEnv()) {
     return {
       error:
         "Konfigurasi Supabase belum diisi. Silakan salin .env.local.example menjadi .env.local dan isi kredensial Supabase Anda.",
@@ -63,12 +71,6 @@ export async function loginAction(
   });
 
   if (error) {
-    if (error.message.toLowerCase().includes("email not confirmed")) {
-      return {
-        error:
-          "Akun belum aktif karena fitur 'Confirm email' di Supabase masih menyala. Matikan 'Confirm email' di Supabase Dashboard -> Authentication -> Providers -> Email.",
-      };
-    }
     return {
       error: "Username atau kata sandi salah. Silakan periksa kembali.",
     };
@@ -81,10 +83,10 @@ export async function registerAction(
   _prevState: AuthActionState,
   formData: FormData
 ): Promise<AuthActionState> {
-  if (!hasSupabaseEnv()) {
+  if (!hasSupabasePublicEnv() || !hasSupabaseAdminEnv()) {
     return {
       error:
-        "Konfigurasi Supabase belum diisi. Silakan salin .env.local.example menjadi .env.local dan isi kredensial Supabase Anda.",
+        "Konfigurasi Supabase (.env.local) belum lengkap. Pastikan NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, dan SUPABASE_SERVICE_ROLE_KEY sudah diisi.",
     };
   }
 
@@ -114,22 +116,36 @@ export async function registerAction(
 
   const username = normalizeUsername(rawUsername);
   const email = usernameToInternalEmail(username);
-  const supabase = await createClient();
+  const admin = createAdminClient();
 
-  const { data, error } = await supabase.auth.signUp({
-    email,
-    password,
-    options: {
-      data: {
+  const { data: existingProfile } = await admin
+    .from("profiles")
+    .select("id")
+    .eq("username", username)
+    .maybeSingle();
+
+  if (existingProfile) {
+    return {
+      fieldErrors: {
+        username: "Username ini sudah terdaftar. Silakan pilih username lain.",
+      },
+    };
+  }
+
+  const { data: created, error: createError } =
+    await admin.auth.admin.createUser({
+      email,
+      password,
+      email_confirm: true,
+      user_metadata: {
         username,
         target_category: targetCategory,
       },
-    },
-  });
+    });
 
-  if (error) {
-    const msg = error.message.toLowerCase();
-    if (msg.includes("already registered") || msg.includes("already exists")) {
+  if (createError) {
+    const msg = createError.message.toLowerCase();
+    if (msg.includes("already") || msg.includes("exists") || msg.includes("registered")) {
       return {
         fieldErrors: {
           username: "Username ini sudah terdaftar. Silakan pilih username lain.",
@@ -137,22 +153,14 @@ export async function registerAction(
       };
     }
     return {
-      error: `Pendaftaran gagal: ${error.message}`,
+      error: `Pendaftaran gagal: ${createError.message}`,
     };
   }
 
-  if (!data.session) {
-    return {
-      error:
-        "Akun dibuat, tetapi sesi belum aktif karena 'Confirm email' di Supabase masih menyala. Matikan 'Confirm email' pada Supabase Dashboard -> Authentication -> Providers -> Email agar bisa langsung masuk tanpa verifikasi email.",
-    };
-  }
-
-  // Pastikan profil tersinkronisasi jika trigger belum sempat berjalan atau perlu fallback
-  if (data.user) {
-    await supabase.from("profiles").upsert(
+  if (created.user) {
+    await admin.from("profiles").upsert(
       {
-        id: data.user.id,
+        id: created.user.id,
         username,
         target_category: targetCategory,
       },
@@ -160,11 +168,23 @@ export async function registerAction(
     );
   }
 
+  const supabase = await createClient();
+  const { error: signInError } = await supabase.auth.signInWithPassword({
+    email,
+    password,
+  });
+
+  if (signInError) {
+    return {
+      error: `Akun berhasil dibuat, namun gagal masuk otomatis: ${signInError.message}`,
+    };
+  }
+
   redirect("/dashboard");
 }
 
 export async function logoutAction() {
-  if (hasSupabaseEnv()) {
+  if (hasSupabasePublicEnv()) {
     const supabase = await createClient();
     await supabase.auth.signOut();
   }

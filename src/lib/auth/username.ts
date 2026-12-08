@@ -1,5 +1,5 @@
 export const USERNAME_REGEX = /^[a-zA-Z0-9_]{3,24}$/;
-export const INTERNAL_EMAIL_DOMAIN = "skd.local";
+export const INTERNAL_EMAIL_DOMAIN = "skd.nipify.app";
 
 export const TARGET_CATEGORIES = [
   "umum",
