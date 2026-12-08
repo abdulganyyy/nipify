@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "batch_name": "skd-2026-dummy-01",
+  "questions": [
+    {
+      "external_code": "TWK-2026-0001",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Seorang pejabat pengadaan barang di instansi pemerintah ditawari komisi oleh rekanan setelah proyek selesai dilaksanakan dengan baik dan sesuai spesifikasi kontrak. Sikap yang mencerminkan nilai integritas ASN yang tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima pemberian tersebut karena proyek sudah selesai tanpa merugikan negara.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menolaknya secara halus dan menyarankan rekanan menyumbangkannya ke panti asuhan atas nama pribadi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menolak secara tegas dan melaporkan potensi gratifikasi tersebut kepada Unit Pengendalian Gratifikasi (UPG) atau KPK.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membagi komisi tersebut secara merata kepada seluruh anggota tim panitia pengadaan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menerima sementara lalu mengembalikannya jika ada pemeriksaan dari inspektorat.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Integritas ASN menuntut penolakan tegas terhadap segala bentuk gratifikasi yang berhubungan dengan jabatan serta kepatuhan melaporkan upaya pemberian gratifikasi sesuai mekanisme hukum yang berlaku.",
+      "source_ref": "PRD Nipify Fase 1 (TWK Integritas)"
+    },
+    {
+      "external_code": "TWK-2026-0002",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Dalam kehidupan berbangsa yang majemuk, seorang ASN harus mampu mengutamakan kepentingan umum di atas kepentingan golongan maupun pribadi ketika menyusun kebijakan pelayanan publik. Sikap tersebut paling mencerminkan pengamalan Pancasila terutama sila ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketuhanan Yang Maha Esa",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Kemanusiaan yang Adil dan Beradab",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Persatuan Indonesia",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Mengutamakan kepentingan bangsa dan negara serta kepentingan umum di atas kepentingan pribadi atau golongan merupakan butir pengamalan pokok sila ke-3 Pancasila, yaitu Persatuan Indonesia.",
+      "source_ref": "PRD Nipify Fase 1 (TWK Empat Konsensus Kebangsaan)"
+    },
+    {
+      "external_code": "TIU-2026-0001",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Semua peserta yang lolos seleksi administrasi wajib mengikuti tes SKD berbasis CAT. Sebagian pelamar formasi penyuluh pertanian lolos seleksi administrasi. Simpulan yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua pelamar formasi penyuluh pertanian wajib mengikuti tes SKD berbasis CAT.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pelamar formasi penyuluh pertanian wajib mengikuti tes SKD berbasis CAT.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Semua peserta tes SKD berbasis CAT adalah pelamar formasi penyuluh pertanian.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Pelamar formasi penyuluh pertanian yang tidak lolos seleksi administrasi tetap mengikuti tes SKD berbasis CAT.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tidak ada pelamar formasi penyuluh pertanian yang mengikuti tes SKD berbasis CAT.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Berdasarkan penarikan kesimpulan silogisme kategorik (Semua A adalah B; Sebagian C adalah A; maka Sebagian C adalah B), dapat disimpulkan bahwa sebagian pelamar formasi penyuluh pertanian wajib mengikuti tes SKD berbasis CAT.",
+      "source_ref": "PRD Nipify Fase 1 (TIU Verbal Silogisme)"
+    },
+    {
+      "external_code": "TIU-2026-0002",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Perhatikan barisan bilangan berikut: 3, 6, 12, 24, 48, ... Bilangan yang paling tepat untuk melanjutkan pola deret tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "64",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "72",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "84",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "96",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "108",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Setiap suku pada barisan diperoleh dengan mengalikan suku sebelumnya dengan 2 (rasio tetap = 2). Maka bilangan setelah 48 adalah 48 x 2 = 96.",
+      "source_ref": "PRD Nipify Fase 1 (TIU Numerik Deret Angka)"
+    },
+    {
+      "external_code": "TKP-2026-0001",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Dalam grup komunikasi internal unit kerja, seorang rekan membagikan tautan artikel yang merendahkan kelompok masyarakat tertentu serta mengajak pegawai lain untuk tidak melayani kelompok tersebut. Tindakan Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membaca sekilas dan mengabaikannya agar tidak memicu perdebatan di grup kerja.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan secara santun dan objektif di grup bahwa pelayanan ASN wajib bebas diskriminasi, serta berkoordinasi dengan atasan atau penegak kode etik bila berlanjut.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Langsung keluar dari grup komunikasi tersebut sebagai bentuk penolakan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi rekan tersebut secara pribadi untuk menyarankan agar unggahan dihapus.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan lain yang lebih senior untuk menanggapi unggahan tersebut.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Nilai tertinggi (5) menunjukkan sikap tegas namun santun dalam menjaga netralitas layanan publik ASN, meluruskan narasi intoleran secara konstruktif di ruang tempat pelanggaran terjadi, serta menjaga mekanisme pelaporan etik instansi.",
+      "source_ref": "PRD Nipify Fase 1 (TKP Anti Radikalisme)"
+    },
+    {
+      "external_code": "TKP-2026-0002",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-dummy-fase-1",
+      "question_text": "Instansi tempat Anda bekerja baru saja menerapkan sistem persuratan elektronik baru untuk menggantikan pencatatan manual. Beberapa rekan senior di divisi Anda kesulitan menggunakannya dan cenderung kembali memakai buku agenda kertas. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menggunakan sistem baru untuk pekerjaan sendiri dan membiarkan rekan senior memilih cara yang nyaman bagi mereka.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengambil alih seluruh tugas penginputan surat rekan senior agar pekerjaan cepat selesai.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan rekan senior kepada pimpinan karena menolak kebijakan digitalisasi kantor.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengajak rekan senior berdiskusi dan menyarankan mereka mengikuti pelatihan ulang saat ada jadwal dari bagian IT.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari alur sistem baru hingga mahir lalu berinisiatif mendampingi rekan senior secara bertahap serta membuat panduan ringkas agar seluruh tim dapat beradaptasi.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Nilai tertinggi (5) mencerminkan kemampuan adaptasi TIK yang proaktif, kolaboratif, dan solutif: menguasai teknologi baru sekaligus memberdayakan rekan kerja melalui pendampingan dan panduan praktis tanpa meninggalkan proses bisnis instansi.",
+      "source_ref": "PRD Nipify Fase 1 (TKP Adaptasi TIK)"
+    }
+  ]
+}
