@@ -1,7 +1,7 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { config as loadEnv } from "dotenv";
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
 type Subtest = "TWK" | "TIU" | "TKP";
 
@@ -34,6 +34,10 @@ interface QuestionBatchFile {
 }
 
 const EXPECTED_KEYS = ["A", "B", "C", "D", "E"] as const;
+const QUESTIONS_DIR = path.join("data", "questions");
+const FALLBACK_FILE = path.join("data", "dummy-questions.json");
+const FETCH_PAGE_SIZE = 1000;
+const INSERT_CHUNK_SIZE = 100;
 
 function loadEnvironment() {
   const envLocalPath = path.resolve(process.cwd(), ".env.local");
@@ -44,6 +48,55 @@ function loadEnvironment() {
   } else if (existsSync(envPath)) {
     loadEnv({ path: envPath });
   }
+}
+
+function normalizeQuestionText(text: string): string {
+  return text.trim().replace(/\s+/g, " ");
+}
+
+function resolveTargetFiles(cliArg?: string): {
+  files: string[];
+  usedFallback: boolean;
+} {
+  if (cliArg) {
+    const resolved = path.resolve(process.cwd(), cliArg);
+    if (!existsSync(resolved)) {
+      throw new Error(`Path tidak ditemukan: ${resolved}`);
+    }
+    const stat = statSync(resolved);
+    if (stat.isDirectory()) {
+      const jsonFiles = readdirSync(resolved)
+        .filter((name) => name.toLowerCase().endsWith(".json"))
+        .sort()
+        .map((name) => path.join(resolved, name));
+      if (jsonFiles.length === 0) {
+        throw new Error(`Tidak ada file .json di direktori: ${resolved}`);
+      }
+      return { files: jsonFiles, usedFallback: false };
+    }
+    return { files: [resolved], usedFallback: false };
+  }
+
+  const questionsDirPath = path.resolve(process.cwd(), QUESTIONS_DIR);
+  if (existsSync(questionsDirPath) && statSync(questionsDirPath).isDirectory()) {
+    const jsonFiles = readdirSync(questionsDirPath)
+      .filter((name) => name.toLowerCase().endsWith(".json"))
+      .sort()
+      .map((name) => path.join(questionsDirPath, name));
+
+    if (jsonFiles.length > 0) {
+      return { files: jsonFiles, usedFallback: false };
+    }
+  }
+
+  const fallbackPath = path.resolve(process.cwd(), FALLBACK_FILE);
+  if (!existsSync(fallbackPath)) {
+    throw new Error(
+      `Folder '${QUESTIONS_DIR}' kosong dan file cadangan '${FALLBACK_FILE}' tidak ditemukan.`
+    );
+  }
+
+  return { files: [fallbackPath], usedFallback: true };
 }
 
 function assertLocalImageExists(imageUrl: string | null, context: string) {
@@ -60,23 +113,25 @@ function assertLocalImageExists(imageUrl: string | null, context: string) {
   }
 }
 
-function validateQuestions(batch: QuestionBatchFile) {
+function validateQuestions(batch: QuestionBatchFile, fileLabel: string) {
   if (!batch || !Array.isArray(batch.questions) || batch.questions.length === 0) {
-    throw new Error("File JSON tidak memiliki array 'questions' yang valid.");
+    throw new Error(
+      `[${fileLabel}] File JSON tidak memiliki array 'questions' yang valid.`
+    );
   }
 
-  const seenCodes = new Set<string>();
+  const seenCodesInFile = new Set<string>();
 
   for (const [index, q] of batch.questions.entries()) {
-    const label = `Soal #${index + 1} (${q.external_code ?? "tanpa kode"})`;
+    const label = `[${fileLabel}] Soal #${index + 1} (${q.external_code ?? "tanpa kode"})`;
 
     if (!q.external_code || typeof q.external_code !== "string") {
       throw new Error(`${label}: 'external_code' wajib diisi.`);
     }
-    if (seenCodes.has(q.external_code)) {
+    if (seenCodesInFile.has(q.external_code)) {
       throw new Error(`${label}: 'external_code' duplikat dalam file JSON.`);
     }
-    seenCodes.add(q.external_code);
+    seenCodesInFile.add(q.external_code);
 
     if (!["TWK", "TIU", "TKP"].includes(q.subtest)) {
       throw new Error(
@@ -147,23 +202,68 @@ function validateQuestions(batch: QuestionBatchFile) {
   }
 }
 
+async function fetchExistingQuestionKeys(supabase: SupabaseClient) {
+  const existingCodes = new Set<string>();
+  const existingTexts = new Set<string>();
+
+  let from = 0;
+  while (true) {
+    const { data, error } = await supabase
+      .from("questions")
+      .select("external_code, question_text")
+      .range(from, from + FETCH_PAGE_SIZE - 1);
+
+    if (error) {
+      throw new Error(
+        `Gagal memeriksa soal existing di Supabase: ${error.message}`
+      );
+    }
+
+    if (!data || data.length === 0) {
+      break;
+    }
+
+    for (const row of data) {
+      if (typeof row.external_code === "string") {
+        existingCodes.add(row.external_code);
+      }
+      if (typeof row.question_text === "string") {
+        existingTexts.add(normalizeQuestionText(row.question_text));
+      }
+    }
+
+    if (data.length < FETCH_PAGE_SIZE) {
+      break;
+    }
+    from += FETCH_PAGE_SIZE;
+  }
+
+  return { existingCodes, existingTexts };
+}
+
 async function main() {
   loadEnvironment();
 
-  const targetArg = process.argv[2] ?? "data/dummy-questions.json";
-  const filePath = path.resolve(process.cwd(), targetArg);
+  const { files, usedFallback } = resolveTargetFiles(process.argv[2]);
 
-  if (!existsSync(filePath)) {
-    throw new Error(`File JSON tidak ditemukan: ${filePath}`);
+  if (usedFallback) {
+    console.log(
+      `ℹ Folder '${QUESTIONS_DIR}' kosong/tidak memiliki file .json. Menggunakan cadangan '${FALLBACK_FILE}'.`
+    );
+  } else {
+    console.log(`ℹ Ditemukan ${files.length} file JSON untuk diproses:`);
   }
 
-  const rawContent = readFileSync(filePath, "utf-8");
-  const batch = JSON.parse(rawContent) as QuestionBatchFile;
+  const allQuestions: QuestionInput[] = [];
 
-  validateQuestions(batch);
-  console.log(
-    `✓ Validasi JSON berhasil: ${batch.questions.length} soal dari '${targetArg}' siap diunggah.`
-  );
+  for (const filePath of files) {
+    const relPath = path.relative(process.cwd(), filePath);
+    const rawContent = readFileSync(filePath, "utf-8");
+    const batch = JSON.parse(rawContent) as QuestionBatchFile;
+    validateQuestions(batch, relPath);
+    allQuestions.push(...batch.questions);
+    console.log(`  ✓ ${relPath} (${batch.questions.length} soal valid)`);
+  }
 
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -193,34 +293,61 @@ async function main() {
     auth: { persistSession: false, autoRefreshToken: false },
   });
 
-  const rows = batch.questions.map((q) => ({
-    external_code: q.external_code,
-    subtest: q.subtest,
-    topic_group: q.topic_group,
-    sub_materi: q.sub_materi,
-    is_official_2026: q.is_official_2026,
-    package_tag: q.package_tag,
-    question_text: q.question_text,
-    question_image_url: q.question_image_url,
-    options: q.options,
-    correct_option: q.correct_option,
-    explanation: q.explanation,
-    source_ref: q.source_ref,
-  }));
+  const { existingCodes, existingTexts } =
+    await fetchExistingQuestionKeys(supabase);
 
-  const { data, error } = await supabase
-    .from("questions")
-    .upsert(rows, { onConflict: "external_code" })
-    .select("external_code, subtest, sub_materi");
+  const newRows: Array<Record<string, unknown>> = [];
+  let skippedCount = 0;
 
-  if (error) {
-    throw new Error(`Gagal melakukan seeding ke Supabase: ${error.message}`);
+  for (const q of allQuestions) {
+    const normalizedText = normalizeQuestionText(q.question_text);
+    const isDuplicate =
+      existingCodes.has(q.external_code) || existingTexts.has(normalizedText);
+
+    if (isDuplicate) {
+      skippedCount += 1;
+      continue;
+    }
+
+    existingCodes.add(q.external_code);
+    existingTexts.add(normalizedText);
+
+    newRows.push({
+      external_code: q.external_code,
+      subtest: q.subtest,
+      topic_group: q.topic_group,
+      sub_materi: q.sub_materi,
+      is_official_2026: q.is_official_2026,
+      package_tag: q.package_tag,
+      question_text: q.question_text,
+      question_image_url: q.question_image_url,
+      options: q.options,
+      correct_option: q.correct_option,
+      explanation: q.explanation,
+      source_ref: q.source_ref,
+    });
   }
 
-  console.log(`✓ Seeding selesai! ${data?.length ?? rows.length} soal tersimpan:`);
-  for (const item of data ?? []) {
-    console.log(`  - [${item.subtest}] ${item.external_code} (${item.sub_materi})`);
+  let insertedCount = 0;
+  for (let i = 0; i < newRows.length; i += INSERT_CHUNK_SIZE) {
+    const chunk = newRows.slice(i, i + INSERT_CHUNK_SIZE);
+    const { data, error } = await supabase
+      .from("questions")
+      .insert(chunk)
+      .select("id");
+
+    if (error) {
+      throw new Error(`Gagal menyisipkan soal ke Supabase: ${error.message}`);
+    }
+
+    insertedCount += data?.length ?? chunk.length;
   }
+
+  console.log("");
+  console.log("Ringkasan Seeding:");
+  console.log(`  • Total soal dibaca : ${allQuestions.length}`);
+  console.log(`  • Soal baru masuk   : ${insertedCount}`);
+  console.log(`  • Dilewati (duplikat): ${skippedCount}`);
 }
 
 main().catch((err: unknown) => {

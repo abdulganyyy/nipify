@@ -1,0 +1,1356 @@
+{
+  "schema_version": "1.0",
+  "batch_name": "skd-2026-paket-1-twk",
+  "questions": [
+    {
+      "external_code": "TWK-P1-001",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam berbagai perhelatan internasional, delegasi Indonesia selalu menggunakan bendera Merah Putih, lagu kebangsaan Indonesia Raya, dan bahasa Indonesia sebagai bagian dari jati diri bangsa. Dalam konsep nasionalisme, fungsi utama dari identitas nasional tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membatasi warga negara agar tidak mempelajari budaya dan bahasa bangsa lain.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menjadi ciri khas pembeda dengan bangsa lain sekaligus alat pemersatu keberagaman di dalam negeri.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menunjukkan bahwa budaya Indonesia memiliki derajat lebih tinggi dibandingkan negara lain.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menghapus perbedaan adat istiadat daerah agar seluruh masyarakat memiliki budaya seragam.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menggantikan seluruh aturan hukum internasional ketika Indonesia berada di forum global.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Identitas nasional adalah kepribadian atau jati diri yang dimiliki suatu bangsa (meliputi bahasa nasional, bendera, lambang negara, lagu kebangsaan, Pancasila, UUD NRI 1945, dan Bhinneka Tunggal Ika).\n\nMengapa B benar: Identitas nasional berfungsi ganda, yaitu sebagai pembeda yang memberi keunikan Indonesia di tengah pergaulan antarbangsa sekaligus sebagai alat pemersatu dan sarana interaksi antarmasyarakat yang beragam.\n\nMengapa opsi lain salah: Opsi A dan C mencerminkan sikap tertutup/chauvinisme (menganggap bangsa sendiri paling unggul), opsi D bertentangan dengan pelestarian budaya daerah, dan opsi E keliru secara hukum internasional.",
+      "source_ref": "Kurasi Materi TWK Nasionalisme ([276] hal. 6) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-002",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Pada Kongres Pemuda II tanggal 28 Oktober 1928, para pemuda dari berbagai organisasi kedaerahan seperti Jong Java, Jong Sumatranen Bond, dan Jong Celebes berikrar menjunjung satu tanah air, satu bangsa, dan satu bahasa persatuan. Makna nilai nasionalisme dari peristiwa tersebut bagi generasi muda saat ini adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menutup seluruh ruang organisasi berbasis budaya daerah karena berpotensi memecah belah.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membatasi pergaulan antarwarga agar identitas suku masing-masing tetap murni.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menunjukkan bahwa perjuangan kemerdekaan hanya dapat dilakukan oleh kelompok terpelajar.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menempatkan kepentingan persatuan bangsa di atas ego kedaerahan dan perbedaan latar belakang.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengutamakan penggunaan bahasa daerah masing-masing dalam dokumen resmi pemerintahan.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: Lahirnya Sumpah Pemuda pada 28 Oktober 1928 merupakan fase kedua perkembangan nasionalisme Indonesia yang menyatukan pergerakan bersifat kedaerahan menjadi perjuangan berskala nasional.\n\nMengapa D benar: Inti Sumpah Pemuda adalah kesadaran menempatkan loyalitas dan kepentingan bangsa di atas semangat kesukuan/kedaerahan demi cita-cita bersama.\n\nMengapa opsi lain salah: Opsi A dan B keliru karena keberagaman budaya tetap diakui dan dilestarikan; opsi C menyempitkan makna perjuangan seluruh rakyat; opsi E bertentangan dengan kedudukan bahasa Indonesia sebagai bahasa negara.",
+      "source_ref": "Kurasi Materi TWK Nasionalisme ([276] hal. 6 & 33) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-003",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Ketika terjadi ketegangan bersenjata antarnegara di kawasan regional, Indonesia konsisten tidak bergabung dalam pakta pertahanan mana pun, melainkan mendorong dialog damai serta mengirimkan pasukan penjaga perdamaian di bawah mandat PBB. Sikap tersebut merupakan wujud nasionalisme dalam hubungan internasional yang berlandaskan prinsip ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Politik luar negeri bebas aktif untuk ikut melaksanakan ketertiban dunia.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Isolasionisme agar negara terhindar dari urusan keamanan kawasan global.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Netralitas pasif dengan membiarkan negara yang berkonflik menyelesaikan masalahnya sendiri.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Diplomasi sepihak untuk melindungi kepentingan blok negara berkembang saja.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Intervensi militer langsung guna menekan negara yang dianggap melanggar kedaulatan.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Pembukaan UUD NRI Tahun 1945 alinea IV mengamanatkan bahwa Indonesia ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Prinsip inilah yang melandasi politik luar negeri bebas aktif.\n\nMengapa A benar: 'Bebas' berarti Indonesia tidak terikat pakta militer atau blok kekuatan mana pun, sedangkan 'aktif' berarti Indonesia proaktif mendorong perdamaian dunia (seperti menjadi mediator dan mengirim Kontingen Garuda di bawah PBB).\n\nMengapa opsi lain salah: Opsi B dan C mengabaikan unsur 'aktif'; opsi D memihak blok tertentu; opsi E melanggar prinsip penyelesaian damai dan kedaulatan antarnegara.",
+      "source_ref": "Kurasi Materi TWK Nasionalisme ([276] hal. 40 & 45) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-004",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Arus perdagangan bebas membuat produk impor membanjiri pasar lokal dengan harga bersaing. Sebagai warga negara sekaligus aparatur pemerintah yang memiliki kesadaran nasionalisme ekonomi, langkah paling tepat yang dapat dilakukan adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Melarang masyarakat membeli seluruh barang buatan luar negeri melalui razia pasar.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Memilih produk impor secara diam-diam karena kualitas produk lokal dianggap belum setara.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menuntut negara lain menghentikan ekspor ke Indonesia meskipun melanggar perjanjian dagang.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memprioritaskan pengadaan barang dan jasa untuk kepentingan pribadi dengan harga termurah.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Memprioritaskan penggunaan produk UMKM dalam negeri serta mendorong peningkatan mutu agar berdaya saing.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Nasionalisme tidak hanya diwujudkan lewat perjuangan fisik atau simbol negara, tetapi juga melalui kemandirian dan ketahanan ekonomi bangsa.\n\nMengapa E benar: Membeli dan mengutamakan produk dalam negeri (termasuk UMKM) memperkuat perputaran ekonomi rakyat, menjaga lapangan kerja lokal, serta mendorong pelaku usaha nasional meningkatkan kualitasnya.\n\nMengapa opsi lain salah: Opsi A dan C merupakan tindakan proteksionisme ekstrem yang menyalahi tata niaga hukum; opsi B melemahkan semangat cinta tanah air; opsi D hanya berorientasi pada kepentingan pribadi.",
+      "source_ref": "Kurasi Materi TWK Nasionalisme & Ketahanan Ekonomi ([276] hal. 53 & 55) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-005",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Menjelang tahun politik, beredar unggahan viral di grup percakapan lingkungan yang menuduh kelompok etnis tertentu memonopoli bantuan sosial pemerintah tanpa disertai sumber resmi. Sikap warga negara yang mencerminkan semangat nasionalisme dalam menjaga persatuan bangsa adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera meneruskan pesan tersebut ke grup lain agar warga lebih waspada.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengomentari unggahan dengan emosi agar penyebar berita merasa jera di hadapan publik.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa kebenaran informasi lewat kanal resmi, menahan diri tidak menyebarkannya, dan meluruskan secara santun.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Keluar dari seluruh grup komunikasi warga agar tidak terlibat persoalan sosial apa pun.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membuat konten balasan bernada sindiran terhadap pihak yang dianggap menyebarkan isu.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Isu Suku, Agama, Ras, dan Antargolongan (SARA) serta berita bohong (hoaks) merupakan ancaman serius terhadap kohesi sosial dan persatuan bangsa.\n\nMengapa C benar: Verifikasi ke sumber resmi (tabayun/cek fakta), menghentikan rantai sebaran dari diri sendiri, dan meluruskan secara santun mencegah konflik horizontal tanpa memicu provokasi baru.\n\nMengapa opsi lain salah: Opsi A ikut menyebarkan hoaks; opsi B dan E memperkeruh suasana dengan provokasi balik; opsi D bersikap apatis terhadap keutuhan lingkungan sosial.",
+      "source_ref": "Kurasi Materi TWK Nasionalisme & Peringkat 1 SKD (hal. 32–33) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-006",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Nasionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Seorang ASN yang bertugas di dinas kependudukan suatu daerah didatangi tokoh masyarakat dari suku asalnya. Tokoh tersebut meminta agar warga satu sukunya didahulukan dalam antrean penerbitan dokumen tanpa melalui sistem registrasi daring yang berlaku, dengan alasan solidaritas daerah. Jika ASN tersebut menolak permintaan tersebut secara santun sambil tetap membantu warga memahami prosedur resmi, tindakan itu mencerminkan pemahaman nasionalisme yang tepat karena ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunjukkan sikap tegas seorang pegawai untuk memutus hubungan sosial dengan tokoh masyarakat setempat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membuktikan bahwa aturan teknologi digital selalu lebih penting daripada kearifan lokal masyarakat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghindari beban kerja tambahan dengan menyerahkan sepenuhnya urusan antrean kepada sistem daring.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menjaga kesetaraan hak seluruh warga negara tanpa primordialisme demi persatuan dan keadilan sosial.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Melindungi citra pribadi pegawai agar tidak mendapatkan sanksi administratif dari inspektorat daerah.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: Dalam konteks ASN dan wawasan kebangsaan, nasionalisme menuntut pegawai mengutamakan kepentingan nasional dan perlakuan setara kepada seluruh warga negara, melampaui ikatan kesukuan sempit (primordialisme).\n\nMengapa D benar: Menolak keistimewaan berbasis kesukuan sambil tetap membimbing warga mengikuti prosedur yang berlaku membuktikan komitmen pelayanan yang adil, non-diskriminatif, dan menjaga persatuan bangsa.\n\nMengapa opsi lain salah: Opsi A bertentangan dengan sikap menghormati masyarakat; opsi B mengadu teknologi dengan budaya lokal; opsi C keliru karena ASN tersebut justru aktif membantu warga; opsi E berorientasi pada ketakutan pribadi, bukan nilai kebangsaan.",
+      "source_ref": "Generated-2026 (HOTS TWK Nasionalisme & Anti-Primordialisme) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TWK-P1-007",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Seorang pegawai ditunjuk menjadi ketua panitia pengadaan seragam kegiatan kantor. Rekanan percetakan menawarkan untuk menaikkan sedikit nominal pada kuitansi resmi sebagai 'uang lelah' bagi panitia tanpa mengubah kualitas barang. Sikap yang bertentangan dengan nilai integritas adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui penyesuaian kuitansi tersebut karena kualitas barang tetap sesuai kontrak.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta penyedia barang mencantumkan harga riil sesuai transaksi yang sebenarnya.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membandingkan penawaran beberapa vendor yang berkualitas sebelum menentukan pemenang.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan rincian perkembangan pengadaan kepada tim panitia secara berkala dan terbuka.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menolak tambahan biaya apa pun di luar ketentuan anggaran instansi yang sah.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Perhatikan kata kunci soal: 'yang bertentangan dengan nilai integritas' (soal bentuk negatif). Dalam 9 nilai integritas KPK, kejujuran menuntut kesesuaian antara fakta transaksi dan laporan administrasi.\n\nMengapa A benar (sebagai jawaban yang diminta): Menggelembungkan harga pada kuitansi (mark-up) adalah perbuatan tidak jujur dan termasuk praktik koruptif, walaupun kualitas barang terlihat baik.\n\nMengapa opsi lain salah: Opsi B, C, D, dan E seluruhnya merupakan perilaku positif yang mencerminkan integritas (kejujuran, transparansi, dan akuntabilitas).",
+      "source_ref": "Kurasi Materi TWK Integritas ([276] hal. 5 & 15–16) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-008",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam sejarah bangsa Indonesia, dikisahkan Sri Sultan Hamengku Buwono IX pernah mengendarai mobil sendiri dan tanpa sengaja melanggar rambu lalu lintas. Ketika dihentikan petugas kepolisian, beliau tidak menyebutkan jabatannya dan tetap meminta petugas memproses tilang sesuai aturan yang berlaku. Nilai integritas utama yang dapat diteladani dari peristiwa tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Kemandirian dalam menjalankan aktivitas sehari-hari tanpa pengawalan pejabat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Kerja keras pemimpin dalam memantau kondisi ketertiban jalan raya secara langsung.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Tanggung jawab, kejujuran, dan kepatuhan hukum tanpa menyalahgunakan kekuasaan jabatan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Kesederhanaan gaya hidup seorang bangsawan ketika bepergian ke luar istana.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Keberanian petugas lalu lintas untuk menindak pejabat tinggi negara di tempat umum.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Integritas mencakup nilai disiplin (taat aturan), tanggung jawab (siap menerima konsekuensi kesalahan), dan adil (tidak meminta perlakuan istimewa di hadapan hukum).\n\nMengapa C benar: Fokus utama teladan Sri Sultan HB IX dalam kisah tersebut adalah kesediaan menerima sanksi hukum sebagaimana warga biasa tanpa menggunakan jabatan untuk meminta pengecualian.\n\nMengapa opsi lain salah: Opsi A dan D hanya menyoroti bagian menyetir sendiri; opsi B tidak sesuai konteks cerita; opsi E menyoroti sikap petugas, bukan nilai teladan dari tokoh yang ditanyakan.",
+      "source_ref": "Kurasi Materi TWK Integritas ([276] hal. 19 & 28–29) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-009",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Seorang pegawai negeri menerima pencairan biaya perjalanan dinas untuk kegiatan pelatihan selama empat hari. Karena jadwal berjalan efektif, kegiatan selesai lebih cepat pada hari ketiga sehingga ia kembali ke kota asal lebih awal. Sikap yang mencerminkan integritas pegawai tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggunakan sisa satu hari di kota tujuan untuk beristirahat karena sudah tercantum di surat tugas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyimpan kelebihan uang harian sebagai kompensasi atas kerja cepat selama pelatihan berlangsung.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti kebiasaan rekan kerja lain agar tidak menimbulkan kecemburuan di kantor.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Langsung pulang ke rumah dan mengambil cuti pribadi tanpa melapor ke atasan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan selesainya tugas kepada atasan, melampirkan bukti riil perjalanan, dan mengembalikan kelebihan biaya sesuai ketentuan.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Pengelolaan anggaran negara menuntut prinsip akuntabilitas dan kejujuran. Dana perjalanan dinas harus dipertanggungjawabkan secara riil (at cost) dan sesuai waktu pelaksanaan sebenarnya.\n\nMengapa E benar: Melapor ke atasan, menyerahkan bukti riil, serta mengembalikan selisih anggaran yang tidak terpakai menunjukkan keselarasan sikap jujur, disiplin, dan bertanggung jawab atas keuangan negara.\n\nMengapa opsi lain salah: Opsi A, B, dan D berpotensi menimbulkan kerugian keuangan negara dan pelanggaran disiplin ASN; opsi C adalah bentuk kompromi terhadap penyimpangan.",
+      "source_ref": "Kurasi Materi TWK Integritas (Peringkat 1 SKD hal. 26 & 71) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-010",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Setelah proses penerbitan izin usaha selesai tepat waktu sesuai prosedur tanpa pungutan liar, seorang pemohon mengirimkan parsel bernilai jutaan rupiah ke rumah petugas pelayanan sebagai ungkapan terima kasih. Berdasarkan peraturan pengendalian gratifikasi di Indonesia, tindakan berintegritas yang tepat bagi petugas tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima parsel tersebut karena dikirim ke rumah pribadi di luar jam kerja dan tidak memengaruhi keputusan izin.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menolak pemberian secara tegas atau melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) / KPK sesuai batas waktu ketentuan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membagikan isi parsel kepada petugas keamanan kantor agar tidak dinikmati sendiri.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Meminta pemohon mengganti parsel dengan sumbangan langsung ke panti asuhan atas nama petugas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menerima sementara dan baru melaporkannya apabila suatu saat dilakukan audit oleh inspektorat.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Menurut Pasal 12B UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tipikor, setiap gratifikasi kepada pegawai negeri/penyelenggara negara dianggap suap apabila berhubungan dengan jabatannya dan berlawanan dengan kewajibannya, kecuali dilaporkan kepada KPK paling lambat 30 hari kerja (atau melalui UPG instansi).\n\nMengapa B benar: Menolak sejak awal (atau melaporkan ke UPG/KPK apabila tidak dapat ditolak secara langsung, misalnya dikirim ke rumah) adalah prosedur hukum yang menjaga integritas ASN.\n\nMengapa opsi lain salah: Gratifikasi yang berkaitan dengan pelayanan publik tetap dilarang meski diberikan di luar jam kerja (opsi A), setelah layanan selesai, maupun dialihkan/dibagi-bagi (opsi C, D, E).",
+      "source_ref": "Kurasi Materi TWK Integritas ([276] hal. 20 & UU Tipikor Pasal 12B) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-011",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Menjelang pemilihan kepala daerah, seorang ASN diajak oleh kerabatnya yang menjadi tim sukses calon tertentu untuk ikut membagikan materi kampanye melalui akun media sosial pribadi serta mengarahkan penerima bantuan sosial agar mendukung calon tersebut. Sikap yang sesuai dengan integritas dan asas netralitas ASN dalam UU Nomor 20 Tahun 2023 adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Membagikan materi kampanye hanya di luar jam dinas karena merupakan hak kebebasan berpendapat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membantu secara tertutup tanpa menunjukkan identitas jabatan sebagai ASN.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Tidak menggunakan hak pilih pada hari pemungutan suara sebagai bentuk netralitas penuh.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menolak terlibat dalam kampanye maupun pengarahan pemilih, serta tetap menjalankan pelayanan secara profesional dan netral.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengizinkan kerabat memakai data kontak warga penerima bantuan selama tidak memakai anggaran kantor.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara menegaskan bahwa salah satu asas penyelenggaraan kebijakan dan manajemen ASN adalah netralitas, yakni setiap pegawai ASN tidak berpihak dari segala bentuk pengaruh manapun dan tidak memihak kepada kepentingan siapa pun.\n\nMengapa D benar: Menolak segala bentuk keterlibatan politik praktis (baik di media sosial maupun dalam layanan publik) menjaga profesionalitas, keadilan layanan, dan kepercayaan masyarakat.\n\nMengapa opsi lain salah: Opsi A dan B tetap melanggar ketentuan netralitas ASN; opsi C keliru karena ASN tetap memiliki hak memilih di bilik suara secara rahasia; opsi E melanggar perlindungan data dan penyalahgunaan kewenangan.",
+      "source_ref": "Kurasi Materi TWK Integritas & UU No. 20 Tahun 2023 tentang ASN — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-012",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Integritas",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Seorang staf verifikator program beasiswa daerah menemukan berkas milik kerabat atasannya tidak memenuhi syarat batas penghasilan dan nilai minimum. Atasan tersebut memanggilnya secara pribadi dan meminta agar berkas tetap diloloskan dengan alasan 'membantu sesama pegawai'. Menghadapi dilema antara kepatuhan terhadap pimpinan dan ketentuan peraturan, langkah berintegritas yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak meloloskan berkas secara sopan berdasar kriteria objektif, mendokumentasikan catatan verifikasi, dan melapor ke saluran pengawasan internal jika tekanan berlanjut.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meloloskan berkas tersebut setelah meminta atasan menandatangani surat pernyataan tanggung jawab pribadi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan berkas tersebut ke verifikator lain agar diri sendiri tidak perlu mengambil keputusan yang berisiko.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memviralkan rekaman percakapan atasan ke media sosial publik sebelum mengklarifikasi aturan secara internal.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Meloloskan berkas tersebut sekali saja demi menjaga keharmonisan kerja tim di kantor.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Integritas ASN menuntut nilai keberanian, keadilan, dan kepatuhan pada hukum di atas kepentingan relasi pribadi maupun perintah atasan yang menyalahi aturan (perintah jabatan yang sah tidak mencakup perintah melanggar hukum).\n\nMengapa A benar: Penolakan yang santun dan berbasis data objektif menunjukkan keteguhan moral; pencatatan bukti menjaga akuntabilitas; serta pemanfaatan saluran pengawasan internal (whistleblowing system/APIP) adalah jalur prosedural yang tepat bila intervensi berlanjut.\n\nMengapa opsi lain salah: Opsi B dan E tetap membiarkan ketidakadilan terjadi; opsi C adalah bentuk penghindaran tanggung jawab; opsi D tidak menempuh mekanisme etik dan tata kelola pemerintahan yang benar.",
+      "source_ref": "Generated-2026 (HOTS TWK Integritas & Konflik Kepentingan) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TWK-P1-013",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Berdasarkan Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara serta Pasal 27 ayat (3) UUD NRI Tahun 1945, keikutsertaan warga negara dalam upaya bela negara merupakan hak sekaligus kewajiban. Berikut ini yang termasuk lima nilai dasar bela negara adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Cinta tanah air, penguasaan senjata, loyalitas kelompok, rela berkorban, dan kebebasan mutlak.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Ketahanan fisik, fanatisme daerah, kepatuhan tanpa kritik, kesadaran hukum, dan bela diri.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Cinta tanah air, kesadaran berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Kesadaran berpolitik, wajib militer penuh, penguasaan ekonomi, toleransi, dan gotong royong.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Setia pada pemimpin, menjaga batas wilayah secara sepihak, cinta produk lokal, kerja keras, dan kemandirian.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Lima nilai dasar Bela Negara (sebagaimana ditegaskan pula dalam kisi-kisi KEPMENPANRB No. 674 Tahun 2026 Lampiran I Huruf F.1.a.3) meliputi:\n1. Cinta tanah air\n2. Kesadaran berbangsa dan bernegara\n3. Setia kepada Pancasila sebagai ideologi negara\n4. Rela berkorban untuk bangsa dan negara\n5. Kemampuan awal bela negara.\n\nMengapa C benar: Opsi C menyebutkan kelima nilai dasar bela negara secara tepat dan lengkap.\n\nMengapa opsi lain salah: Opsi A, B, D, dan E mencampurkan unsur yang bukan merupakan rumusan lima nilai dasar bela negara (seperti fanatisme daerah, penguasaan senjata, atau kebebasan mutlak).",
+      "source_ref": "Kurasi Materi TWK Bela Negara ([276] hal. 7 & KEPMENPANRB 674/2026) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-014",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Nilai dasar 'memiliki kemampuan awal bela negara' tidak selalu identik dengan latihan kemiliteran. Bagi seorang warga negara sipil atau calon ASN, contoh nyata pengamalan kemampuan awal bela negara adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan seluruh upaya kesiapsiagaan bencana hanya kepada TNI dan Basarnas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membentuk kelompok patroli bersenjata secara mandiri di lingkungan permukiman.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghafal daftar lengkap pangkat militer tanpa menjaga kebugaran diri.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menolak bekerja sama dengan relawan dari daerah lain ketika terjadi musibah.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Senantiasa menjaga kesehatan jasmani dan rohani, bersikap tanggap, serta mengasah kecakapan sesuai profesi.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Kemampuan awal bela negara adalah potensi dan kesiapan fisik maupun psikis warga negara untuk melakukan aksi bela negara sesuai kemampuan dan profesinya masing-masing.\n\nMengapa E benar: Menjaga kesehatan fisik dan mental, memiliki kecerdasan emosional/spiritual, bersikap siap tanggap, serta terus meningkatkan kompetensi profesi merupakan perwujudan nyata kemampuan awal bela negara bagi masyarakat sipil.\n\nMengapa opsi lain salah: Opsi A bersikap pasif; opsi B melanggar hukum karena warga sipil tidak boleh membentuk milisi bersenjata ilegal; opsi C dan D tidak mencerminkan kesiapan bela negara.",
+      "source_ref": "Kurasi Materi TWK Bela Negara ([276] hal. 7–8) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-015",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Belajar dari pengalaman sejarah lepasnya Pulau Sipadan dan Ligitan berdasarkan prinsip penguasaan efektif (effective occupation) dalam hukum internasional, upaya bela negara strategis yang perlu dilakukan Indonesia terhadap pulau-pulau terluar dan wilayah perbatasan adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memindahkan seluruh penduduk pulau terluar ke kota besar agar lebih aman dari gangguan luar.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menunjukkan kehadiran negara secara nyata melalui pengelolaan wilayah, pembangunan infrastruktur, dan layanan ekonomi-sosial masyarakat perbatasan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menutup seluruh akses perdagangan di wilayah perbatasan agar tidak terjadi interaksi dengan negara tetangga.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan pengelolaan pulau-pulau kecil terluar kepada perusahaan swasta asing agar cepat berkembang.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengutamakan pembangunan di pusat pemerintahan saja karena jumlah penduduknya jauh lebih padat.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Dalam sengketa wilayah antarnegara, bukti pengelolaan berkelanjutan oleh negara (effective occupation)—seperti administrasi pemerintahan, infrastruktur, mercusuar, pelestarian lingkungan, dan pelayanan masyarakat—sangat menentukan legitimasi kedaulatan.\n\nMengapa B benar: Kehadiran negara lewat pembangunan sentra ekonomi, pendidikan, kesehatan, dan tata kelola pemerintahan di wilayah perbatasan menegaskan kedaulatan NKRI sekaligus menyejahterakan warga perbatasan.\n\nMengapa opsi lain salah: Opsi A dan E justru mengosongkan/mengabaikan kawasan perbatasan; opsi C mematikan ekonomi warga perbatasan; opsi D berisiko melemahkan kedaulatan nasional.",
+      "source_ref": "Kurasi Materi TWK Bela Negara ([276] hal. 50 & 58) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-016",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Di era transformasi digital, ancaman terhadap kedaulatan dan keselamatan bangsa tidak hanya berupa serangan fisik, melainkan juga serangan siber seperti kebocoran data instansi publik dan peretasan sistem layanan masyarakat. Sikap bela negara yang tepat bagi seorang pegawai pemerintahan dalam menghadapi ancaman tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghindari seluruh penggunaan aplikasi digital dan kembali ke arsip kertas sepenuhnya.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membagikan kata sandi akun dinas kepada rekan satu ruangan agar pekerjaan cepat selesai.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan tanggung jawab keamanan data sepenuhnya kepada penyedia layanan internet.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mematuhi standar keamanan informasi, menjaga kerahasiaan data negara, serta waspada terhadap tautan penipuan (phishing).",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengunggah dokumen internal kantor ke layanan penyimpanan pribadi tanpa izin agar mudah diakses.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: Ancaman terhadap negara modern mencakup ancaman nir-militer di ruang siber. Bagi aparatur negara, menjaga kerahasiaan informasi dan keamanan sistem pemerintahan merupakan bagian dari kesadaran berbangsa dan rela berkorban melindungi keselamatan negara.\n\nMengapa D benar: Kepatuhan pada protokol keamanan siber (tidak berbagi kredensial, mewaspadai phishing, melindungi data publik) adalah wujud konkret bela negara di lingkungan kerja digital.\n\nMengapa opsi lain salah: Opsi A menghambat efisiensi layanan publik; opsi B dan E justru membuka celah kebocoran data negara; opsi C mengabaikan tanggung jawab individu.",
+      "source_ref": "Generated-2026 (TWK Bela Negara — Ancaman Siber Non-Militer) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-017",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Sesuai Pasal 30 ayat (2) UUD NRI Tahun 1945, usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (Sishankamrata). Ketika terjadi wabah penyakit menular nasional atau bencana alam besar, peran tenaga kesehatan, guru, dan relawan masyarakat dalam kerangka tersebut menunjukkan bahwa ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga negara berperan sebagai kekuatan pendukung bela negara sesuai profesi dan keahliannya masing-masing.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Tugas pertahanan dan keamanan sepenuhnya berpindah dari TNI dan Polri kepada masyarakat sipil.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Bela negara hanya berlaku pada saat negara menyatakan status darurat perang bersenjata.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tenaga kesehatan dan guru harus menggantikan fungsi kepolisian dalam menertibkan masyarakat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Partisipasi masyarakat dalam menghadapi bencana bersifat sukarela tanpa kaitan dengan bela negara.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Pasal 30 ayat (2) UUD NRI Tahun 1945 menetapkan bahwa TNI dan Polri merupakan kekuatan utama dalam usaha pertahanan dan keamanan negara, sedangkan rakyat merupakan kekuatan pendukung.\n\nMengapa A benar: Bela negara bersifat semesta dan sesuai profesi—saat krisis kesehatan atau bencana, tenaga medis yang merawat korban, pendidik yang menjaga kelangsungan belajar, dan relawan yang membantu logistik menjalankan fungsi bela negara sebagai kekuatan pendukung.\n\nMengapa opsi lain salah: Opsi B dan D mengaburkan peran kekuatan utama TNI/Polri; opsi C membatasi bela negara hanya pada masa perang; opsi E keliru karena pengabdian sesuai profesi untuk keselamatan bangsa adalah bagian dari bela negara (UU No. 3 Tahun 2002 Pasal 9).",
+      "source_ref": "Kurasi Materi TWK Bela Negara (UUD 1945 Pasal 30 ayat 2 & [276] hal. 59) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-018",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bela Negara",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Sebuah daerah memiliki kawasan hutan lindung yang menjadi daerah resapan air bagi jutaan penduduk. Namun, muncul desakan dari sekelompok investor untuk mengubah status kawasan tersebut menjadi area tambang terbuka dengan janji pemasukan pendapatan daerah jangka pendek yang sangat besar. Jika pemerintah daerah dan masyarakat menolak alih fungsi ilegal tersebut serta memilih mengembangkan ekowisata berkelanjutan, sikap tersebut mencerminkan prinsip bela negara karena ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak seluruh investasi asing dan domestik agar perekonomian daerah tetap tradisional.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menghindari konflik sosial dengan membiarkan sumber daya alam tidak dimanfaatkan sama sekali.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menjaga kelestarian lingkungan hidup dan kedaulatan sumber daya alam demi keselamatan rakyat lintas generasi sesuai Pasal 33 UUD NRI 1945.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengutamakan keuntungan sektor pariwisata meskipun melanggar kewenangan pemerintah pusat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengalihkan seluruh tanggung jawab pengelolaan hutan kepada organisasi lingkungan internasional.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Salah satu wujud nilai Cinta Tanah Air dalam Bela Negara adalah menjaga dan melestarikan lingkungan hidup. Selain itu, Pasal 33 ayat (3) dan (4) UUD NRI Tahun 1945 menegaskan bahwa kekayaan alam dipergunakan sebesar-besarnya untuk kemakmuran rakyat dengan prinsip berkelanjutan dan berwawasan lingkungan.\n\nMengapa C benar: Kerusakan daerah resapan air akan memicu bencana ekologis (banjir, kekeringan) yang mengancam keselamatan bangsa. Memilih ekowisata berkelanjutan menjaga keseimbangan ekonomi rakyat dan kelestarian ruang hidup NKRI.\n\nMengapa opsi lain salah: Opsi A keliru karena ekowisata tetap membuka aktivitas ekonomi sah; opsi B salah karena sumber daya tetap dimanfaatkan secara lestari; opsi D dan E keliru secara tata kelola dan kedaulatan.",
+      "source_ref": "Generated-2026 (HOTS TWK Bela Negara — Lingkungan & Pasal 33 UUD 1945) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TWK-P1-019",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam pengamalan Pancasila, terdapat tiga tingkatan nilai, yaitu nilai dasar, nilai instrumental, dan nilai praktis. Pengesahan Undang-Undang tentang Perlindungan Data Pribadi untuk menjamin hak asasi warga negara dan keadilan di ruang digital merupakan contoh perwujudan dari ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Nilai dasar Pancasila yang berubah mengikuti perkembangan teknologi informasi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Nilai praktis Pancasila berupa kebiasaan individu dalam bermedia sosial.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Nilai filosofis murni yang tidak memerlukan aturan teknis pelaksanaan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Nilai instrumental Pancasila yang dijabarkan melalui peraturan perundang-undangan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Nilai adat kebiasaan lokal yang berlaku terbatas di wilayah tertentu.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: Pancasila sebagai ideologi terbuka memiliki tiga dimensi nilai:\n1. Nilai Dasar: hakikat kelima sila Pancasila yang bersifat tetap/universal (Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, Keadilan).\n2. Nilai Instrumental: penjabaran nilai dasar ke dalam norma hukum tertulis, seperti UUD NRI 1945, Tap MPR, Undang-Undang, dan Peraturan Pemerintah.\n3. Nilai Praktis: realisasi nilai dasar dan instrumental dalam sikap dan perbuatan nyata sehari-hari.\n\nMengapa D benar: Undang-Undang merupakan produk hukum tertulis yang menjabarkan nilai dasar Pancasila agar dapat dilaksanakan secara konkret, sehingga termasuk nilai instrumental.\n\nMengapa opsi lain salah: Nilai dasar tidak berubah-ubah (opsi A keliru); nilai praktis adalah perilaku sehari-hari, bukan teks undang-undang (opsi B keliru); opsi C dan E tidak tepat.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 8) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-020",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Seorang warga negara menilai terdapat pasal dalam suatu Undang-Undang yang bertentangan dengan hak konstitusionalnya yang dijamin oleh UUD NRI Tahun 1945. Sesuai Pasal 24C ayat (1) UUD NRI Tahun 1945, lembaga negara yang berwenang mengadili pengujian undang-undang tersebut terhadap UUD pada tingkat pertama dan terakhir adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mahkamah Agung (MA)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mahkamah Konstitusi (MK)",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Komisi Yudisial (KY)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Majelis Permusyawaratan Rakyat (MPR)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Dewan Perwakilan Rakyat (DPR)",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Dalam sistem ketatanegaraan Indonesia pasca-amandemen UUD NRI Tahun 1945, kekuasaan kehakiman dijalankan oleh Mahkamah Agung (MA) dan Mahkamah Konstitusi (MK).\n\nMengapa B benar: Pasal 24C ayat (1) UUD NRI 1945 menegaskan bahwa Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar.\n\nMengapa opsi lain salah: MA berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang (Pasal 24A); KY mengawasi perilaku hakim dan mengusulkan hakim agung (Pasal 24B); MPR mengubah/menetapkan UUD (Pasal 3); DPR membentuk UU (Pasal 20).",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 60 & 69, UUD 1945 Pasal 24C) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-021",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam sejarah ketatanegaraan Indonesia, sempat terjadi perubahan bentuk negara menjadi negara serikat (RIS 1949) sebelum akhirnya kembali ke Negara Kesatuan Republik Indonesia (NKRI). Untuk menjaga keutuhan bangsa di masa depan, Pasal 37 ayat (5) UUD NRI Tahun 1945 menegaskan ketentuan penting mengenai perubahan UUD, yaitu ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Sistem pemilihan presiden dapat diubah sewaktu-waktu oleh MPR tanpa syarat kuorum.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Seluruh pasal mengenai otonomi daerah dilarang untuk diubah oleh lembaga mana pun.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Perubahan UUD hanya boleh dilakukan apabila disetujui oleh seluruh gubernur di Indonesia.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Pemerintah pusat berwenang menghapuskan pemerintahan daerah apabila terjadi perbedaan pendapat.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Pasal 1 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' Untuk mengunci komitmen kebangsaan tersebut, hasil amandemen keempat UUD NRI 1945 menambahkan Pasal 37 ayat (5).\n\nMengapa E benar: Pasal 37 ayat (5) secara eksplisit berbunyi: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.' Ini menegaskan NKRI sebagai konsensus final bangsa Indonesia.\n\nMengapa opsi lain salah: Opsi A, B, C, dan D tidak sesuai dengan tata cara perubahan UUD yang diatur dalam Pasal 37 ayat (1)–(4) UUD NRI 1945.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 9 & UUD 1945 Pasal 37 ayat 5) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-022",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Di sebuah kelurahan yang dihuni warga dari berbagai suku dan agama, muncul perbedaan pendapat mengenai jadwal penggunaan balai warga bersama antara kegiatan kesenian daerah dan kegiatan sosial keagamaan. Prinsip penerapan Bhinneka Tunggal Ika yang bersifat konvergen dalam menyelesaikan masalah tersebut diwujudkan melalui ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak perwakilan kedua kelompok bermusyawarah mencari titik temu jadwal yang adil tanpa membesar-besarkan perbedaan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan pemakaian balai sepenuhnya kepada kelompok warga yang jumlahnya paling mayoritas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Melarang seluruh kegiatan budaya maupun keagamaan di balai warga agar tidak muncul gesekan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Meminta kelompok minoritas mengalah secara permanen demi ketertiban lingkungan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengharuskan seluruh warga mengikuti satu bentuk tradisi seragam agar mudah diatur pengurus.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Dalam prinsip implementasi Bhinneka Tunggal Ika dikenal sikap:\n- Common denominator: mencari persamaan dalam perbedaan.\n- Tidak sektarian/inklusif: tidak merasa kelompok sendiri paling benar.\n- Konvergen: tidak memperbesar perbedaan, melainkan mencari titik temu lewat musyawarah terbuka dan toleran.\n\nMengapa A benar: Musyawarah mencari titik temu pengaturan jadwal yang adil mencerminkan prinsip konvergen dan harmonisasi antarwarga.\n\nMengapa opsi lain salah: Opsi B dan D bersifat diskriminatif/sektarian; opsi C dan E justru mematikan ekspresi keberagaman.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 10 & 29) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-023",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Menjelang sidang PPKI tanggal 18 Agustus 1945, muncul keberatan dari wakil masyarakat Indonesia bagian timur terkait tujuh kata pada sila pertama dalam Piagam Jakarta. Melalui pendekatan musyawarah yang dipelopori Mohammad Hatta bersama tokoh Islam seperti Ki Bagoes Hadikusumo dan K.H. Wahid Hasyim, disepakati perubahan rumusan menjadi 'Ketuhanan Yang Maha Esa'. Nilai keteladanan utama dari peristiwa sejarah tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Keputusan kenegaraan harus selalu ditentukan melalui pemungutan suara kelompok terbanyak.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Negara Indonesia memisahkan secara mutlak nilai ketuhanan dari seluruh peraturan hukum nasional.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kebesaran jiwa para pendiri bangsa mengutamakan persatuan dan keutuhan Indonesia di atas kepentingan golongan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Rumusan dasar negara dapat diubah sewaktu-waktu sesuai tuntutan politik jangka pendek.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Aspirasi golongan mayoritas tidak perlu dipertimbangkan dalam perumusan konstitusi negara.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Peristiwa 18 Agustus 1945 merupakan tonggak lahirnya konsensus nasional dalam Pembukaan UUD NRI Tahun 1945 yang mengakomodasi kemajemukan bangsa Indonesia.\n\nMengapa C benar: Para tokoh Islam dan golongan kebangsaan menunjukkan kebesaran jiwa, toleransi, dan semangat musyawarah mufakat dengan mengutamakan persatuan bangsa yang baru merdeka di atas kepentingan kelompok.\n\nMengapa opsi lain salah: Opsi A keliru karena keputusan dicapai lewat lobi dan musyawarah mufakat, bukan voting; opsi B keliru karena sila pertama tetap menjadi dasar moral berketuhanan; opsi D dan E bertentangan dengan fakta sejarah dan sifat Pancasila sebagai dasar negara.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 8 & 59) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-024",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Empat Konsensus Kebangsaan",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam situasi kegentingan yang memaksa, Presiden berhak menetapkan Peraturan Pemerintah Pengganti Undang-Undang (Perppu) sesuai Pasal 22 ayat (1) UUD NRI Tahun 1945. Pada masa persidangan berikutnya, Perppu tersebut harus mendapat persetujuan DPR. Apabila DPR menolak menyetujui Perppu tersebut, akibat hukum yang terjadi sekaligus bukti penerapan prinsip checks and balances adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Perppu otomatis tetap berlaku sebagai Undang-Undang hingga masa jabatan Presiden berakhir.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Presiden dapat membubarkan DPR dan membentuk parlemen baru untuk menyetujui Perppu.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mahkamah Agung langsung membatalkan Perppu tanpa perlu melibatkan Presiden atau DPR.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Perppu tetap berlaku sementara selama lima tahun sebelum diajukan kembali kepada MPR.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Perppu tersebut harus dicabut agar kekuasaan eksekutif tetap terkontrol oleh lembaga legislatif.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Paham konstitusionalisme dan prinsip checks and balances (saling mengawasi dan mengimbangi) mengatur agar tidak ada satu lembaga pun yang memiliki kekuasaan mutlak tanpa pengawasan.\n\nMengapa E benar: Sesuai Pasal 22 ayat (2) dan (3) UUD NRI Tahun 1945, Perppu harus mendapat persetujuan DPR dalam persidangan yang berikut; jika tidak mendapat persetujuan, maka Perppu itu harus dicabut. Mekanisme ini memastikan kewenangan darurat Presiden tetap dikontrol oleh DPR.\n\nMengapa opsi lain salah: Opsi A dan D bertentangan dengan Pasal 22 ayat (3); opsi B melanggar Pasal 7C UUD NRI 1945 (Presiden tidak dapat membekukan dan/atau membubarkan DPR); opsi C bukan mekanisme Pasal 22.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 70 & UUD 1945 Pasal 22) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TWK-P1-025",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Perhatikan penulisan huruf kapital pada kalimat-kalimat berikut!\n(1) Ibu membeli gula Jawa dan jeruk Bali di pasar tradisional.\n(2) Rombongan peneliti akan menyeberangi Selat Sunda menuju Provinsi Lampung.\n(3) Gubernur Jawa Tengah menghadiri peresmian jembatan bersama bupati setempat.\n(4) Setiap hari Senin, seluruh pegawai mengikuti upacara bendera di halaman kantor.\n\nPenulisan huruf kapital yang tepat sesuai kaidah EYD Edisi V ditunjukkan oleh kalimat nomor ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "(1), (2), dan (3)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "(2), (3), dan (4)",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "(1), (3), dan (4)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "(1) dan (4)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "(2) dan (3) saja",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Menurut kaidah EYD Edisi V tentang Huruf Kapital:\n1. Nama geografi yang diikuti nama diri ditulis kapital ('Selat Sunda', 'Provinsi Lampung').\n2. Nama geografi yang dipakai sebagai nama jenis ditulis dengan huruf nonkapital ('gula jawa', 'jeruk bali', 'bika ambon').\n3. Nama jabatan yang diikuti nama wilayah/instansi ditulis kapital ('Gubernur Jawa Tengah'), sedangkan jabatan yang tidak diikuti nama orang/instansi/tempat ditulis nonkapital ('bupati setempat').\n4. Nama hari ditulis kapital ('Senin').\n\nMengapa B benar: Kalimat (2), (3), dan (4) sudah menerapkan aturan EYD V dengan benar. Kalimat (1) salah karena 'gula jawa' dan 'jeruk bali' adalah nama jenis sehingga 'jawa' dan 'bali' seharusnya diawali huruf kecil.",
+      "source_ref": "Kurasi Materi TWK Bahasa Indonesia ([276] hal. 10–11 & EYD V) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TWK-P1-026",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Cermati penggunaan tanda koma pada kalimat-kalimat berikut ini!\n(1) Pelatihan itu tidak ditujukan untuk pegawai senior, melainkan untuk seluruh calon ASN baru.\n(2) Oleh karena itu, peserta wajib mempelajari pedoman pelayanan publik sebelum ujian.\n(3) Agar hasil seleksi transparan panitia mengumumkan nilai secara langsung di layar.\n(4) Semua peserta wajib mematuhi tata tertib, sedangkan pengawas mencatat kehadiran.\n\nKalimat yang penggunaan tanda bacanya BELUM tepat sesuai EYD Edisi V adalah nomor ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "(1)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "(2)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "(1) dan (4)",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "(3)",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "(2) dan (4)",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Konsep Dasar: Menurut EYD Edisi V tentang Tanda Koma:\n- Tanda koma dipakai untuk memisahkan anak kalimat yang mendahului induk kalimat (misalnya diawali kata 'Agar...', 'Ketika...', 'Apabila...').\n- Tanda koma dipakai sebelum kata penghubung pertentangan seperti 'melainkan', 'tetapi', dan 'sedangkan'.\n- Tanda koma dipakai di belakang ungkapan penghubung antarkalimat seperti 'Oleh karena itu,'.\n\nMengapa D benar: Kalimat (3) salah karena anak kalimat 'Agar hasil seleksi transparan' mendahului induk kalimat 'panitia mengumumkan nilai secara langsung di layar', sehingga wajib diberi tanda koma setelah kata 'transparan'.\n\nMengapa opsi lain salah: Kalimat (1), (2), dan (4) sudah menggunakan tanda koma secara tepat sesuai kaidah EYD Edisi V.",
+      "source_ref": "Kurasi Materi TWK Bahasa Indonesia ([276] hal. 11–12 & EYD V) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-027",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Dalam sebuah surat edaran dinas tertulis kalimat berikut:\n\"Bagi para hadirin sekalian dimohon untuk segera menempati kursi yang telah disediakan agar supaya acara dapat segera dimulai.\"\n\nPerbaikan kalimat tersebut agar menjadi kalimat efektif sesuai kaidah bahasa Indonesia yang baik dan benar adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadirin dimohon segera menempati kursi yang telah disediakan agar acara dapat segera dimulai.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Para hadirin dimohon untuk agar segera menempati kursi yang telah disediakan supaya acara dimulai.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kepada para hadirin sekalian dimohon segera menempati kursi yang disediakan agar acara segera dimulai.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Bagi hadirin semuanya diminta menempati kursi yang sudah disediakan supaya agar acara dapat dimulai.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Para hadirin sekalian diharapkan untuk segera menempati kursi yang telah disediakan supaya acara dimulai.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Konsep Dasar: Kalimat efektif dalam bahasa Indonesia resmi harus memiliki subjek yang jelas dan hemat kata (tidak pleonasme atau bermakna ganda).\n\nMengapa A benar:\n1. Menghilangkan preposisi 'Bagi' atau 'Kepada' di awal kalimat karena membuat subjek kalimat menjadi hilang.\n2. Kata 'hadirin' sudah bermakna jamak (orang-orang yang hadir), sehingga tidak perlu ditambah 'para' maupun 'sekalian'/'semuanya'.\n3. Konjungsi 'agar' dan 'supaya' bermakna sama, sehingga cukup dipilih salah satu saja ('agar').\n\nMengapa opsi lain salah: Opsi B, C, D, dan E masih menyisakan pemborosan kata ('para hadirin', 'supaya agar', 'hadirin sekalian') atau kehilangan subjek akibat kata depan 'Bagi'/'Kepada'.",
+      "source_ref": "Generated-2026 (TWK Bahasa Indonesia — Kalimat Efektif & Kehematan) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-028",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Cermati kalimat berikut:\n\"Pemerintah terus berupaya [...] kualitas layanan publik dengan [...] sistem administrasi berbasis digital sehingga [...] jumlah pengguna layanan daring meningkat pesat dibandingkan tahun lalu.\"\n\nPilihan kata berimbuhan baku yang paling tepat untuk melengkapi bagian rumpang tersebut secara berurutan adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "merubah, mensahkan, penambahan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "mengubah, mengesahkan, penambahan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "mengubah, mengesahkan, pertambahan",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "merubah, mengesahkan, pertambahan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "mengubah, mensahkan, penambahan",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Konsep Dasar: Ada dua aturan penting di soal ini—kaidah peluluhan fonem K, T, S, P pada awalan meN- dan ketepatan makna imbuhan ke-/peN- vs per-.\n\nMengapa C benar:\n1. Kata dasar 'ubah' mendapat awalan meN- menjadi 'mengubah' (bukan 'merubah').\n2. Kata dasar 'sah' (satu suku kata) mendapat imbuhan meN-...-kan menjadi 'mengesahkan' (bukan 'mensahkan').\n3. 'Penambahan' berarti perbuatan/proses menambah, sedangkan 'pertambahan' berarti perihal bertambah. Karena subjeknya adalah 'jumlah pengguna layanan daring meningkat', maka bentuk yang tepat adalah 'pertambahan'.\n\nMengapa opsi lain salah: Opsi A dan D memakai bentuk tidak baku 'merubah'; opsi A dan E memakai 'mensahkan'; opsi B salah memilih 'penambahan' alih-alih 'pertambahan'.",
+      "source_ref": "Kurasi Materi TWK Bahasa Indonesia ([276] hal. 13 & KBBI) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TWK-P1-029",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Bacalah paragraf berikut dengan saksama!\n\"Digitalisasi layanan administrasi kependudukan di tingkat daerah terbukti memangkas waktu pengurusan dokumen dari beberapa hari menjadi hitungan jam. Warga tidak lagi harus mengantre panjang sejak subuh hanya untuk mengurus akta kelahiran atau pembaruan kartu keluarga. Meskipun demikian, pemerataan jaringan internet dan pendampingan bagi warga lanjut usia tetap diperlukan agar manfaat teknologi tersebut dapat dirasakan secara adil oleh seluruh lapisan masyarakat.\"\n\nSimpulan yang paling tepat berdasarkan paragraf di atas adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Seluruh warga daerah kini sudah mampu mengurus dokumen kependudukan secara mandiri tanpa kendala.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Layanan administrasi manual sebaiknya dihapuskan total mulai tahun depan di semua kelurahan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Warga lanjut usia merupakan satu-satunya kelompok yang menolak digitalisasi layanan pemerintah.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Kecepatan penerbitan dokumen kependudukan hanya bergantung pada kualitas jaringan internet desa.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Digitalisasi layanan kependudukan mempercepat proses administrasi, tetapi tetap memerlukan pemerataan akses dan pendampingan agar merata bagi semua warga.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Konsep Dasar: Simpulan paragraf yang baik harus merangkum gagasan utama dan gagasan pendukung penting secara utuh tanpa menambahkan asumsi di luar teks atau menyimpang dari isi bacaan.\n\nMengapa E benar: Paragraf terdiri atas dua sisi informasi—manfaat efisiensi waktu dari digitalisasi (kalimat 1–2) dan syarat pendukung agar adil bagi semua warga, yaitu jaringan internet serta pendampingan lansia (kalimat 3). Opsi E merangkum kedua sisi tersebut secara akurat.\n\nMengapa opsi lain salah: Opsi A bertentangan dengan kalimat ke-3; opsi B melampaui isi teks (tidak ada pernyataan penghapusan total); opsi C dan D melakukan generalisasi yang keliru terhadap teks.",
+      "source_ref": "Generated-2026 (HOTS TWK Bahasa Indonesia — Ide Pokok & Simpulan) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TWK-P1-030",
+      "subtest": "TWK",
+      "topic_group": null,
+      "sub_materi": "Bahasa Indonesia",
+      "is_official_2026": true,
+      "package_tag": "paket-1-twk",
+      "question_text": "Bacalah kutipan wacana berikut!\n\"Dalam beberapa tahun terakhir, penggunaan singkatan bahasa asing secara berlebihan dalam pengumuman resmi pelayanan publik kerap membingungkan masyarakat di daerah. Padahal, Undang-Undang Nomor 24 Tahun 2009 menegaskan kewajiban penggunaan bahasa Indonesia dalam komunikasi resmi lembaga negara dan informasi pelayanan umum.\nDi sisi lain, pelestarian bahasa daerah tetap perlu didorong di lingkungan keluarga dan pendidikan lokal. Penggunaan bahasa Indonesia sebagai bahasa negara bukanlah ancaman bagi bahasa daerah, melainkan jembatan komunikasi yang memastikan informasi kenegaraan dipahami secara setara oleh warga dari berbagai latar belakang.\"\n\nEvaluasi dan refleksi yang paling tepat berdasarkan hubungan kedua paragraf di atas adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Bahasa daerah harus menggantikan bahasa Indonesia pada papan informasi layanan publik agar lebih dekat dengan warga.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Instansi pemerintah perlu mengutamakan bahasa Indonesia yang jelas dan komunikatif dalam layanan resmi sebagai wujud ketaatan hukum dan keadilan akses informasi, sembari tetap menghargai pelestarian bahasa daerah.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Penggunaan istilah asing dalam pengumuman resmi tetap dibenarkan selama diikuti terjemahan dalam satu bahasa daerah saja.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Masyarakat daerah yang tidak memahami singkatan bahasa asing dianggap kurang siap mengikuti modernisasi birokrasi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Pelestarian bahasa daerah menjadi penghambat utama penerapan bahasa Indonesia yang baku di ruang publik.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Konsep Dasar: Dalam kisi-kisi SKD 2026 (KEPMENPANRB No. 674/2026), sub-materi Bahasa Indonesia menguji kemampuan memahami, menggunakan, mengevaluasi, dan merefleksi informasi terkait kedudukan bahasa Indonesia sebagai bahasa nasional dan bahasa negara (Pasal 36 UUD NRI 1945 & UU No. 24 Tahun 2009).\n\nMengapa B benar: Opsi B menangkap pesan evaluatif kedua paragraf secara utuh: memperbaiki praktik komunikasi instansi agar memakai bahasa Indonesia yang mudah dipahami masyarakat sesuai amanat undang-undang, sekaligus tidak mempertentangkannya dengan pelestarian bahasa daerah.\n\nMengapa opsi lain salah: Opsi A dan C menyalahi fungsi bahasa Indonesia sebagai bahasa negara dalam layanan resmi; opsi D menyalahkan warga bukan birokrasi; opsi E bertentangan langsung dengan kalimat kedua paragraf kedua.",
+      "source_ref": "Generated-2026 (HOTS TWK Bahasa Indonesia — Evaluasi Wacana & UU No. 24/2009) — Tingkat: HOTS"
+    }
+  ]
+}

@@ -1,0 +1,2031 @@
+{
+  "schema_version": "1.0",
+  "batch_name": "skd-2026-paket-1-tkp",
+  "questions": [
+    {
+      "external_code": "TKP-P1-001",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat Anda bertugas di loket pelayanan terpadu yang antreannya cukup ramai, seorang pemohon lanjut usia tampak kebingungan mengisi formulir pendaftaran berbasis digital di mesin anjungan mandiri. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyapa dengan ramah, membantu memandu pengisian formulir langkah demi langkah hingga tuntas sesuai prosedur, serta memastikan pemohon memahami alur antrean selanjutnya.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan pemohon lansia tersebut untuk pulang terlebih dahulu dan datang kembali besok bersama anggota keluarga yang paham teknologi.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan langkah pengisian secara lisan dengan sopan dari loket lalu memintanya mencoba mengisi sendiri di kursi tunggu agar antrean lain tidak terhambat.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tetap fokus memanggil nomor antrean reguler dan mengarahkan pemohon lansia untuk membaca papan petunjuk yang sudah terpasang di dinding.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Meminta petugas keamanan atau mahasiswa magang di dekat pintu masuk untuk membantu membimbing pemohon lansia tersebut.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — sikap ramah, respons cekatan, kepedulian terhadap kelompok rentan, serta pelayanan tanpa pamrih sesuai standar tugas.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi A menunjukkan pendampingan langsung secara ramah, tuntas, dan inklusif bagi pemohon lansia yang kesulitan teknologi, sehingga masalah pemohon benar-benar terselesaikan tanpa melanggar prosedur. Sementara Opsi C (Skor 4) hanya memberi penjelasan lisan dari jauh yang berisiko tetap menyulitkan pemohon lansia saat mengisi formulir digital.\n\nGradasi skor: A (5: bantu langsung dengan ramah hingga tuntas) > C (4: jelaskan lisan namun dilepas sendiri) > E (3: melimpahkan ke pihak lain) > B (2: menyuruh pulang/tunda layanan) > D (1: abai terhadap kebutuhan khusus pemohon).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Pendampingan Kelompok Rentan) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-002",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Seorang warga mendatangi meja layanan dengan nada tinggi dan emosi karena pengajuan izin usahanya tertunda, padahal ia merasa sudah melengkapi berkas. Setelah dicek, ternyata ada perubahan dokumen persyaratan baru minggu ini yang belum diketahuinya. Tindakan Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta maaf atas ketidaknyamanan yang dialami warga tersebut dan menyarankannya mengisi formulir pengaduan resmi agar dievaluasi pimpinan.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan keluhan dengan tenang dan empati, meminta maaf atas kurang tersampaikannya informasi perubahan syarat, menjelaskan kekurangan berkas dengan ramah, serta memberi arahan solusi tercepat untuk melengkapinya sesuai SOP.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghentikan percakapan sementara dan memanggil petugas keamanan karena warga berbicara dengan nada tinggi di ruang pelayanan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menenangkan warga tersebut dengan sopan lalu menjelaskan secara objektif aturan baru yang berlaku sambil menunjukkan salinan surat edaran resminya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menegaskan bahwa informasi syarat baru sudah diumumkan di situs web resmi sehingga kelalaian pemohon bukan menjadi tanggung jawab petugas.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — pengendalian emosi, respons cekatan dan empatik terhadap keluhan publik, serta orientasi solusi berkesinambungan.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) sudah baik karena tetap tenang dan menjelaskan aturan berbasis bukti resmi, tetapi berhenti pada penjelasan administratif saja. Opsi B (Skor 5) melangkah lebih jauh dengan empati aktif (mendengarkan dan mengakui celah sosialisasi) sekaligus memberikan panduan langkah tercepat agar urusan warga tetap terbantu tanpa melanggar SOP.\n\nGradasi skor: B (5: empatik + solutif + tetap patuh SOP) > D (4: tenang + informatif berbasis aturan) > A (3: sopan namun hanya mengalihkan ke kotak pengaduan) > E (2: defensif/menyalahkan warga) > C (1: reaktif dan menutup komunikasi).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Penanganan Keluhan & Emosi Pemohon) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-003",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Lima menit sebelum jam istirahat kantor dimulai, seorang warga dari desa terpencil datang mengurus rekomendasi layanan kesehatan darurat yang harus diserahkan ke rumah sakit pada hari itu juga. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa kelengkapan berkas dengan cepat dan meminta rekan yang mendapat giliran piket istirahat untuk melanjutkan prosesnya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menolak menerima berkas karena loket sudah bersiap tutup dan memintanya kembali besok pagi lebih awal.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Tetap melayani dengan ramah dan cekatan hingga berkas terverifikasi dan selesai diproses meski sedikit memakan waktu awal istirahat, dengan tetap menjaga ketelitian SOP.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Meminta warga tersebut menunggu di kursi ruang tunggu hingga jam istirahat berakhir agar sesuai dengan ketentuan jam kerja.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menerima berkas pendaftarannya terlebih dahulu dan menjanjikan akan langsung memprosesnya tepat setelah jam istirahat selesai.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — respons cekatan, prioritas kepentingan publik yang mendesak, dan pelayanan tanpa pamrih.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi A (Skor 4):\nKarena layanan bersifat darurat kesehatan bagi warga dari desa terpencil dan waktunya masih dalam jam kerja aktif, menyelesaikan langsung dengan cekatan (Opsi C) memastikan tidak ada jeda atau risiko salah oper informasi yang memperlambat layanan. Opsi A (Skor 4) cukup responsif, namun masih mengalihkan tanggung jawab penyelesaian ke rekan piket.\n\nGradasi skor: C (5: selesaikan langsung dengan tuntas & tanpa pamrih) > A (4: cek awal lalu estafet ke piket) > E (3: terima berkas tapi ditunda) > D (2: kaku pada jam istirahat) > B (1: menolak layanan mendesak).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Urgensi Layanan Tanpa Pamrih) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-004",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat bertugas memverifikasi berkas bantuan sosial, seorang kenalan lama menyelipkan amplop berisi uang ucapan terima kasih dan meminta berkasnya didahulukan dari antrean pemohon lain karena ia terburu-buru. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak amplop uang tersebut secara halus, namun tetap membantu memeriksa berkasnya lebih cepat di sela antrean sebagai rasa empati kepada kenalan.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menolak amplop dengan tegas dan langsung memanggil nomor antrean berikutnya tanpa memberikan penjelasan panjang.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menerima amplop setelah jam pelayanan berakhir sebagai bentuk penghormatan agar tidak menyinggung perasaan kenalan lama.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menolak pemberian secara santun namun tegas, menjelaskan bahwa seluruh pemohon berhak atas antrean yang adil tanpa biaya tambahan, lalu melayani berkasnya sesuai nomor urut.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Meminta rekan kerja lain di loket sebelah untuk memproses berkas kenalan tersebut agar Anda terhindar dari konflik kepentingan.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — integritas layanan, sikap tanpa pamrih (bebas gratifikasi), keadilan bagi seluruh publik, dan komunikasi yang santun.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nBaik Opsi D maupun Opsi B sama-sama menolak gratifikasi dan menjaga antrean. Namun, Opsi D (Skor 5) unggul karena memadukan ketegasan prinsip anti-gratifikasi dengan edukasi yang santun tentang hak kesetaraan pelayanan publik, sekaligus tetap melayani pemohon tersebut secara adil sesuai urutannya.\n\nGradasi skor: D (5: tolak santun + edukasi keadilan layanan + layani sesuai urutan) > B (4: tolak tegas tanpa edukasi) > E (3: menghindar lewat rekan) > A (2: tolak uang tapi tetap melanggar keadilan antrean) > C (1: menerima gratifikasi).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Layanan Tanpa Pamrih & Non-Diskriminatif) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-005",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Evaluasi tiga bulan terakhir menunjukkan rata-rata waktu tunggu layanan loket unit Anda mencapai 90 menit (melebihi target standar pelayanan 30 menit). Penyebab utamanya adalah banyak pemohon harus bolak-balik karena salah mengisi format formulir. Langkah terbaik Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berusaha bekerja lebih cepat di meja layanan masing-masing dan bersedia lembur bila antrean masih menumpuk pada sore hari.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menganggap keterlambatan tersebut wajar karena volume pemohon sedang meningkat dan formulir memang harus diisi dengan cermat.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mencatat seluruh temuan kendala pengisian formulir dalam laporan evaluasi bulanan untuk ditindaklanjuti oleh pimpinan.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memasang pengumuman tambahan di depan pintu loket agar masyarakat membaca syarat secara lebih teliti sebelum mengambil nomor antrean.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menganalisis titik kesalahan pengisian bersama tim, menyusun draf perbaikan berkelanjutan berupa contoh visual formulir yang mudah dipahami serta meja pra-verifikasi singkat, lalu mengusulkannya kepada pimpinan untuk diterapkan.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — upaya memperbaiki kualitas pelayanan secara berkesinambungan (continuous improvement) berbasis akar masalah.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) bersifat pelaporan administratif yang baik, namun pasif menunggu solusi dari atasan. Opsi E (Skor 5) mencerminkan inisiatif perbaikan mutu layanan berkesinambungan secara nyata: memetakan akar masalah bersama tim dan menghadirkan rancangan solusi konkret (panduan visual + pra-verifikasi) sebelum diusulkan ke pimpinan.\n\nGradasi skor: E (5: analisis akar masalah + rancang solusi sistemik) > C (4: lapor evaluasi terstruktur) > A (3: kerja keras individual tanpa ubah sistem) > D (2: himbauan pasif) > B (1: menormalisasi kinerja di bawah standar).",
+      "source_ref": "Generated-2026 (HOTS TKP Pelayanan Publik — Perbaikan Kualitas Layanan Berkelanjutan) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-006",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Seorang pemohon penyandang disabilitas tuli datang seorang diri ke loket pelayanan administrasi kependudukan untuk memperbarui dokumen keluarganya. Sikap Anda dalam melayani pemohon tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyapa dengan ekspresi ramah, memastikan posisi wajah terlihat jelas, berkomunikasi dengan sabar menggunakan media tulisan atau visual yang mudah dipahami, dan mendampingi prosesnya hingga selesai.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan kerja dari unit lain yang sedikit mengenal bahasa isyarat untuk menggantikan posisi Anda sementara di loket.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Meminta pemohon tersebut melalui gerakan tangan agar datang kembali nanti bersama pendamping keluarga supaya tidak terjadi salah paham.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyediakan selembar kertas dan pulpen agar pemohon menuliskan keperluannya, lalu langsung memproses berkasnya sesuai prosedur.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Memproses dokumennya secepat mungkin secara diam agar pelayanan segera selesai dan antrean di belakangnya cepat bergerak.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — aksesibilitas, keramahan tanpa diskriminasi, dan kesabaran memahami kebutuhan pemohon.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) sudah solutif secara teknis menggunakan media tulis, namun kurang menonjolkan aspek komunikasi ramah dan verifikasi pemahaman dua arah. Opsi A (Skor 5) memadukan kesiapan alat bantu komunikasi (tulisan/visual), etika berkomunikasi dengan teman tuli (tatap muka jelas & ramah), dan pendampingan tuntas.\n\nGradasi skor: A (5: ramah + komunikasi aksesibel lengkap + tuntas) > D (4: sediakan alat tulis untuk proses layanan) > B (3: mengalihkan ke rekan lain) > E (2: minim komunikasi) > C (1: menolak tidak langsung).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Layanan Inklusif Disabilitas) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-007",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Seorang pemohon menghubungi layanan telepon kantor karena baru menyadari ada kesalahan ejaan nama pada surat keterangan yang sudah terbit pagi tadi. Setelah Anda periksa di sistem, kesalahan tersebut murni akibat kekeliruan input petugas internal unit Anda. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta maaf dan menyarankan pemohon datang kembali ke loket informasi besok pagi agar langsung diarahkan ke petugas revisi tanpa perlu mengambil nomor antrean reguler.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta maaf secara tulus atas kekeliruan internal, segera memverifikasi ulang data yang benar, memproses perbaikan dan pencetakan ulang tanpa syarat yang menyulitkan, serta mengonfirmasi waktu pengambilan yang pasti kepada pemohon.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa dokumen yang sudah disahkan pejabat tidak dapat diubah langsung sehingga pemohon perlu mengajukan surat permohonan revisi dari awal.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan bahwa pemohon seharusnya memeriksa kembali seluruh rincian data di loket sebelum menandatangani tanda terima dokumen.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mencatat laporan kesalahan tersebut dalam buku log pengaduan dan meneruskannya ke bagian tata usaha untuk dijadwalkan ulang.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — akuntabilitas pelayanan, respons cekatan dalam pemulihan layanan (service recovery), dan tidak membebani masyarakat atas kesalahan internal.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) sudah memberi jalur bebas antre, tetapi masih menunda proses hingga pemohon datang lagi. Opsi B (Skor 5) langsung mengambil tanggung jawab penuh dengan segera memperbaiki dan mencetak ulang dokumen lebih dulu berdasarkan verifikasi data, sehingga pemohon hanya perlu mengambil hasil yang sudah siap.\n\nGradasi skor: B (5: akui keliru + segera proses ulang tuntas + beri kepastian) > A (4: minta maaf + bebas antre saat datang lagi) > E (3: catat dan teruskan saja) > C (2: menyulitkan dengan prosedur ulang) > D (1: menyalahkan pemohon).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Pemulihan Layanan / Service Recovery) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-008",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Ketika Anda sedang melayani antrean masyarakat yang cukup padat di loket pengaduan, ponsel pribadi Anda bergetar terus-menerus karena teman dekat mengirim banyak pesan mengenai rencana reuni akhir pekan. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta pemohon menunggu sekitar satu menit agar Anda dapat membalas pesan teman supaya notifikasi tidak terus berbunyi.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membalas singkat bahwa Anda sedang bertugas melayani masyarakat lalu langsung memasukkan ponsel ke dalam tas.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengaktifkan mode senyap pada ponsel dan memusatkan perhatian sepenuhnya pada pelayanan masyarakat yang ramah serta cekatan hingga jam istirahat tiba.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan loket sebelah menangani antrean Anda sebentar sementara Anda keluar ruangan untuk menelepon teman tersebut.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membaca isi pesan sekilas di sela-sela pergantian nomor antrean agar tidak penasaran dan membalasnya nanti sore.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — fokus, etika kerja di depan publik, serta memprioritaskan pelayanan masyarakat di atas urusan pribadi yang tidak mendesak.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) cukup baik karena berusaha mengakhiri gangguan dengan cepat, namun tetap menyempatkan membuka dan mengetik ponsel di tengah pelayanan publik. Opsi C (Skor 5) lebih profesional karena langsung menonaktifkan suara notifikasi tanpa memutus fokus maupun etika tatap muka kepada pemohon saat melayani.\n\nGradasi skor: C (5: fokus penuh pada layanan & senyapkan ponsel) > B (4: balas singkat lalu simpan) > E (3: curi waktu baca pesan) > A (2: tunda pemohon demi urusan pribadi) > D (1: tinggalkan loket demi telepon non-darurat).",
+      "source_ref": "Generated-2026 (TKP Pelayanan Publik — Etika & Fokus Layanan Tatap Muka) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-009",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Pelayanan Publik",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Pada pagi hari yang sibuk, aplikasi sistem antrean daring dan verifikasi layanan di kantor Anda tiba-tiba mengalami gangguan jaringan, sementara puluhan pemohon yang sudah memesan jadwal daring dan pemohon datang langsung mulai gelisah di ruang tunggu. Tindakan terbaik Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta seluruh pemohon yang mendaftar secara daring untuk menjadwal ulang kedatangan pada hari berikutnya agar ruang tunggu tidak penuh.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menutup loket sementara waktu sampai jaringan pulih sepenuhnya agar pencatatan data tidak berantakan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menenangkan pemohon di ruang tunggu dengan penjelasan sopan sambil segera menghubungi tim TI dan menunggu sistem pulih sebelum membuka loket kembali.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan kendala teknis secara terbuka dan ramah kepada masyarakat, mengoordinasikan tim untuk mengalihkan verifikasi dan antrean secara manual sementara secara tertib agar layanan tetap berjalan, sambil melaporkan gangguan ke tim TI.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Melayani pemohon yang membawa berkas fisik lengkap terlebih dahulu secara manual sambil menunggu arahan resmi pimpinan terkait jadwal pemohon daring.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Pelayanan Publik — ketangguhan layanan (service continuity), komunikasi publik yang menenangkan, dan respons cekatan saat terjadi krisis operasional.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) sudah komunikatif dan sigap melapor ke tim TI, namun membuat masyarakat menunggu tanpa pelayanan selama sistem mati. Opsi D (Skor 5) memastikan layanan kepada publik tidak berhenti melalui mekanisme kontingensi manual yang tertib sambil tetap mendorong pemulihan sistem TI secara paralel.\n\nGradasi skor: D (5: komunikasi transparan + solusi manual berjalan + lapor TI) > C (4: komunikasi sopan + lapor TI tapi layanan berhenti) > E (3: layanan parsial menunggu arahan) > A (2: menyuruh warga pulang) > B (1: menutup loket sepihak).",
+      "source_ref": "Generated-2026 (HOTS TKP Pelayanan Publik — Kontinuitas Layanan Saat Gangguan Sistem) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-010",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda baru dimutasi ke unit kerja baru yang memiliki alur koordinasi berbeda dengan unit sebelumnya dan langsung diikutsertakan dalam penyusunan program kerja lintas subbagian. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempelajari panduan tugas unit baru secara mandiri terlebih dahulu dan mulai berkenalan lebih akrab saat rapat koordinasi perdana digelar.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menunggu rekan kerja di unit baru menyapa dan menjelaskan kebiasaan kerja mereka terlebih dahulu agar tidak terkesan terlalu mencampuri.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Meminta atasan memperkenalkan Anda secara resmi dalam forum apel pagi agar seluruh subbagian mengetahui posisi tugas Anda.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tetap menjalankan tugas sesuai pola efektif dari unit lama selama target pekerjaan individu dapat diselesaikan tepat waktu.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Proaktif memperkenalkan diri, membangun komunikasi terbuka dengan rekan lintas subbagian, mempelajari alur kerja tim baru, dan mengajak berdiskusi guna menyelaraskan kontribusi program kerja.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — inisiatif membangun relasi internal, adaptasi terhadap pola kolaborasi tim baru, dan penyelarasan peran lintas unit.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) menunjukkan kesiapan belajar secara mandiri dan menunggu momen rapat resmi. Opsi E (Skor 5) lebih unggul karena mempercepat terciptanya kepercayaan dan sinergi lintas subbagian melalui langkah proaktif membangun komunikasi dan menyelaraskan peran sejak awal.\n\nGradasi skor: E (5: proaktif bangun komunikasi + pahami alur + selaraskan peran) > A (4: belajar mandiri dulu baru berinteraksi di rapat) > C (3: bergantung pada fasilitasi atasan) > D (2: mempertahankan pola lama secara individual) > B (1: pasif menunggu).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Adaptasi Relasi di Unit Baru) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-011",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Proyek digitalisasi arsip instansi mengalami kemacetan karena dua tim internal (Tim Pengelola Data dan Tim Umum) saling melempar tanggung jawab terkait validasi kelengkapan dokumen fisik sebelum tahap pemindaian. Sebagai anggota tim proyek, langkah terbaik Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berinisiatif mengundang perwakilan kedua tim dalam pertemuan koordinasi singkat untuk memetakan kendala secara objektif, menyepakati batas peran yang jelas, dan membangun kesepakatan alur kerja bersama agar proyek berjalan lagi.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Tetap memindai dokumen yang kebetulan sudah siap di bagian Anda saja agar progres laporan individu tidak ikut terhambat.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghentikan seluruh proses pemindaian sementara waktu karena Anda tidak memiliki kewenangan menentukan siapa yang wajib memvalidasi berkas.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan situasi saling lempar tanggung jawab tersebut secara tertulis kepada pimpinan agar segera diterbitkan instruksi pembagian tugas baru.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Meminta kedua tim menyelesaikan perbedaan pendapat mereka terlebih dahulu dan menghubungi Anda kembali setelah ada kejelasan.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — menjembatani kolaborasi internal, memfasilitasi penyelarasan peran, dan mendorong peran aktif lintas tim demi tujuan organisasi.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) tepat dalam aspek akuntabilitas struktural dengan melapor ke pimpinan, namun berisiko memperpanjang waktu tunggu dan menimbulkan kesan konfrontatif antar-tim. Opsi A (Skor 5) lebih kolaboratif karena langsung memfasilitasi komunikasi konstruktif untuk menemukan titik temu dan pembagian peran yang disepakati bersama.\n\nGradasi skor: A (5: fasilitasi dialog + sepakati alur kerja bersama) > D (4: eskalasi ke pimpinan untuk penegasan tugas) > B (3: jalan sendiri pada bagian parsial) > E (2: lepas tangan menunggu pihak lain) > C (1: menghentikan proyek).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Resolusi Kebuntuan Lintas Tim) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-012",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Instansi Anda ditugaskan menyelenggarakan sosialisasi kebijakan publik berskala kabupaten dalam waktu dua minggu, yang membutuhkan keterlibatan aktif dinas terkait, perangkat desa, dan komunitas warga setempat. Strategi koordinasi yang Anda pilih adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirimkan surat undangan resmi kepada seluruh instansi terkait secepat mungkin lalu memfokuskan tim internal untuk menyiapkan materi paparan.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera memetakan pemangku kepentingan terkait, menjalin komunikasi proaktif dengan dinas, perangkat desa, dan komunitas sejak tahap awal, menyepakati pembagian peran kolaboratif, dan memantau kesiapan bersama secara berkala.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menyiapkan seluruh konsep dan teknis acara secara internal terlebih dahulu, kemudian melibatkan perangkat desa serta komunitas hanya sebagai peserta pada hari pelaksanaan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memprioritaskan koordinasi intensif dengan dinas induk saja agar rantai komando tetap ringkas mengingat waktu persiapan sangat singkat.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membuat grup pesan singkat setelah surat tugas resmi terbit untuk menyepakati jadwal gladi resik beberapa hari menjelang acara.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — membangun kolaborasi eksternal lintas pemangku kepentingan dan mendorong partisipasi aktif berbagai pihak untuk mencapai tujuan bersama.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) menunjukkan ketertiban administrasi dengan mengirim undangan lebih awal, tetapi komunikasi masih satu arah. Opsi B (Skor 5) mencerminkan jejaring kerja yang matang: memetakan mitra, membangun komunikasi dua arah sejak perencanaan, membagi peran agar semua pihak aktif memiliki rasa tanggung jawab, dan memonitor progres bersama.\n\nGradasi skor: B (5: petakan mitra + kolaborasi peran sejak awal + monitor berkala) > A (4: surat resmi awal + fokus internal) > E (3: koordinasi teknis mepet waktu) > D (2: mengabaikan mitra desa/komunitas) > C (1: bekerja eksklusif tanpa kolaborasi).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Kolaborasi Eksternal Lintas Pemangku Kepentingan) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-013",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam rapat penyusunan program pemberdayaan masyarakat, perwakilan mitra eksternal dari lembaga pendamping warga melontarkan kritik cukup tajam bahwa rancangan program unit Anda kurang sesuai dengan kebutuhan riil di lapangan. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengurangi porsi keterlibatan mitra tersebut pada tahap implementasi agar pelaksanaan program nantinya berjalan mulus tanpa banyak perdebatan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mempertahankan rancangan awal secara santun berdasarkan data internal instansi serta meminta mitra memahami keterbatasan anggaran pemerintah.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menanggapi kritik dengan terbuka dan tenang, menggali poin masukan berbasis pengalaman lapangan dari mitra, lalu mengajak bersama-sama menyempurnakan rancangan program agar hasilnya lebih tepat sasaran.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan bahwa kerangka program tersebut sudah disetujui dalam rencana kerja tahunan sehingga sangat sulit diubah pada tahap ini.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mencatat seluruh kritik mitra dengan sopan dalam notulen rapat dan menjanjikan akan membawanya sebagai bahan pertimbangan di rapat internal.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — keterbukaan terhadap umpan balik mitra eksternal, sikap kolaboratif tanpa defensif, dan pelibatan aktif mitra dalam perbaikan program.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi E (Skor 4):\nOpsi E (Skor 4) sudah bersikap sopan dan menampung aspirasi, namun pembahasannya ditarik kembali ke ruang tertutup internal. Opsi C (Skor 5) jauh lebih kolaboratif karena langsung memosisikan mitra sebagai rekan setara untuk berdialog, menggali data lapangan, dan merumuskan penyempurnaan bersama secara konstruktif.\n\nGradasi skor: C (5: terbuka + gali wawasan mitra + sempurnakan bersama) > E (4: catat sopan untuk rapat internal) > B (3: defensif santun dengan data internal) > D (2: menutup ruang perbaikan) > A (1: menyingkirkan mitra kritis).",
+      "source_ref": "Generated-2026 (HOTS TKP Jejaring Kerja — Mengelola Kritik Mitra Eksternal) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-014",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dua hari menjelang batas akhir penyerahan laporan kinerja gabungan, salah satu rekan satu tim mengalami musibah keluarga mendadak sehingga bagian datanya yang menjadi syarat penyusunan laporan akhir belum selesai. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi rekan tersebut untuk menanyakan perkiraan kapan ia bisa menyelesaikan bagiannya agar tim mengetahui kepastian jadwal.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mempercepat penyelesaian tugas bagian Anda sendiri terlebih dahulu lalu membantu mencicil pekerjaan rekan tersebut sesuai kemampuan Anda.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengajukan permohonan perpanjangan tenggat laporan tim kepada pimpinan karena adanya anggota yang berhalangan mendadak.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menunjukkan empati kepada rekan yang tertimpa musibah, segera berkoordinasi dengan anggota tim lain dan atasan untuk membagi sementara porsi tugas mendesak tersebut, serta menyatukan data agar target tim tercapai tepat waktu.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan kondisi rekan tersebut kepada atasan dan menunggu penunjukan personel pengganti resmi sebelum bertindak.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — solidaritas tim, koordinasi kerja sama internal dalam situasi darurat, dan komitmen kolektif pada target organisasi.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) menunjukkan kepedulian pribadi untuk membantu setelah tugas sendiri selesai, tetapi bekerja secara individual berisiko tidak terkejar dalam 2 hari. Opsi D (Skor 5) menggerakkan kolaborasi tim secara terkoordinasi bersama rekan lain dan atasan sehingga beban terbagi merata, rekan yang berduka terbantu, dan target tim tetap aman.\n\nGradasi skor: D (5: empati + koordinasi pembagian beban tim + target tercapai) > B (4: bantu mandiri setelah tugas sendiri selesai) > E (3: pasif menunggu penunjukan atasan) > A (2: sekadar bertanya di saat darurat) > C (1: menyerah pada tenggat).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Solidaritas & Koordinasi Darurat Tim) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-015",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam proyek integrasi data lintas instansi daerah, perwakilan dari salah satu instansi mitra tampak pasif dan terlambat mengirimkan data dukung yang sangat diperlukan untuk sinkronisasi sistem. Tindakan Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirimkan pesan pengingat secara rutin setiap dua hari sekali di grup koordinasi agar perwakilan tersebut merasa terdorong segera mengirim data.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menggunakan data estimasi tahun sebelumnya tanpa menunggu kiriman terbaru dari instansi tersebut agar jadwal integrasi tim tidak mundur.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengirimkan surat pengingat resmi secara berjenjang dengan tembusan pimpinan instansi mitra agar segera ditugaskan percepatan pengiriman data.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mencatat keterlambatan instansi tersebut pada bab kendala laporan akhir agar tim Anda tidak disalahkan atas hasil integrasi yang belum lengkap.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi narahubung mitra secara personal dengan pendekatan bersahabat untuk menggali kendala teknis yang dihadapinya, lalu menawarkan bantuan penyelarasan format atau diskusi singkat agar data segera dapat dikirim.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — memelihara hubungan kolaborasi eksternal yang konstruktif, pendekatan persuasif, serta membantu mitra mengatasi hambatan teknis.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) bersifat formal dan legal-administratif, tetapi langsung menekan lewat jalur atasan mitra bisa membuat relasi menjadi kaku bila ternyata kendalanya hanya persoalan teknis/format data. Opsi E (Skor 5) lebih menjaga keharmonisan jejaring kerja dengan menjalin komunikasi personal yang solutif untuk mendorong partisipasi aktif mitra.\n\nGradasi skor: E (5: komunikasi personal persuasif + bantu selesaikan kendala teknis) > C (4: surat formal berjenjang) > A (3: pengingat di grup saja) > B (2: memakai data tidak valid) > D (1: hanya menyalahkan mitra di laporan).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Mengaktifkan Kembali Mitra Pasif) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-016",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda dipercaya mengoordinasikan tim kerja yang terdiri atas pegawai muda yang terbiasa berkoordinasi cepat melalui kanal digital dan pegawai senior yang lebih nyaman membahas detail program secara tatap muka formal. Cara Anda membangun sinergi tim adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memadukan rapat tatap muka yang terstruktur untuk menyepakati keputusan utama serta ringkasan poin tindak lanjut di kanal digital, sehingga seluruh anggota dari kedua generasi merasa dihargai dan aktif berkolaborasi.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan sepenuhnya gaya koordinasi kepada masing-masing kelompok usia asalkan hasil akhir pekerjaan dikumpulkan pada hari yang ditentukan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengadakan rapat tatap muka penuh sebagaimana kebiasaan selama ini, lalu membagikan foto atau catatan notulennya ke grup pesan singkat.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memisahkan sub-tugas pegawai muda dan pegawai senior ke dalam alur kerja terpisah agar tidak timbul pergesekan gaya komunikasi.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mewajibkan pegawai senior menyesuaikan diri sepenuhnya dengan komunikasi serba digital karena cara tersebut paling efisien bagi organisasi modern.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — merangkul perbedaan gaya kerja dalam kolaborasi internal dan menciptakan jembatan komunikasi agar semua pihak berkontribusi optimal.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) masih cukup baik karena berusaha mendokumentasikan hasil rapat secara digital, namun proses penyusunan keputusannya masih cenderung mengikuti satu pihak saja. Opsi A (Skor 5) secara sadar memadukan keunggulan dua gaya komunikasi (diskusi tatap muka terstruktur + pemantauan cepat via kanal digital) agar semua generasi nyaman dan aktif.\n\nGradasi skor: A (5: sinergikan dua gaya koordinasi secara seimbang) > C (4: ikuti gaya tatap muka + notulen digital) > D (3: pisahkan kerja tim) > E (2: memaksa satu pihak berubah) > B (1: membiarkan tim berjalan terpisah).",
+      "source_ref": "Generated-2026 (TKP Jejaring Kerja — Sinergi Kolaborasi Lintas Generasi) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-017",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Jejaring Kerja",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Kegiatan bakti layanan masyarakat hasil kerja sama antara instansi Anda, perguruan tinggi setempat, dan asosiasi profesi baru saja selesai dilaksanakan dengan sukses dan berdampak luas. Setelah acara berakhir, langkah paling tepat untuk memelihara jejaring kerja adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengucapkan terima kasih di grup koordinasi acara lalu menutup atau mengarsipkan grup tersebut supaya tidak membebani anggota.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan apresiasi resmi atas kontribusi seluruh mitra, membagikan laporan evaluasi serta dampak kegiatan secara transparan, dan menjaga komunikasi positif berkelanjutan untuk membuka peluang kolaborasi berikutnya.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi kembali pihak perguruan tinggi dan asosiasi profesi hanya apabila pada tahun anggaran berikutnya instansi memiliki kegiatan serupa.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengirimkan surat ucapan terima kasih resmi kepada pimpinan masing-masing lembaga mitra dan menyimpan daftar kontak narahubung di arsip divisi.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menganggap hubungan kerja sama selesai secara otomatis setelah berita acara serah terima pertanggungjawaban kegiatan ditandatangani.",
+          "score": 1,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Jejaring Kerja — pemeliharaan hubungan kerja sama jangka panjang (relationship maintenance), transparansi hasil kolaborasi, dan keberlanjutan sinergi.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) telah memenuhi etika kelembagaan berupa ucapan terima kasih tertulis dan pencatatan kontak, namun belum menghidupkan kemitraan berkelanjutan. Opsi B (Skor 5) membangun kepercayaan jangka panjang melalui pelaporan dampak secara transparan dan komunikasi aktif setelah kegiatan usai.\n\nGradasi skor: B (5: apresiasi + berbagi laporan dampak + jaga relasi berkelanjutan) > D (4: surat terima kasih formal + simpan kontak) > A (3: ucapan terima kasih lalu tutup kanal) > C (2: relasi transaksional sesaat) > E (1: memutus hubungan pasca-administrasi).",
+      "source_ref": "Generated-2026 (HOTS TKP Jejaring Kerja — Pemeliharaan Kemitraan Jangka Panjang) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-018",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda lolos seleksi dan ditempatkan di daerah yang bahasa daerah serta adat istiadatnya sangat berbeda dari daerah asal Anda. Di awal penempatan, warga sekitar lingkungan tempat tinggal masih tampak canggung berinteraksi dengan pendatang. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berinteraksi seperlunya saja dengan tetangga supaya terhindar dari kesalahan adat yang berpotensi menyinggung masyarakat setempat.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta masyarakat sekitar membiasakan komunikasi memakai bahasa Indonesia baku karena Anda datang bertugas sebagai aparatur negara.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Bersikap ramah dan proaktif membaur secara santun, mulai mempelajari kosakata serta adat setempat sebagai bentuk penghormatan, dan berpartisipasi aktif dalam kegiatan warga.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Lebih banyak bergaul dengan sesama pegawai perantau yang memiliki kesamaan bahasa dan latar belakang budaya agar merasa nyaman.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menjaga sikap ramah dengan menyapa warga saat berpapasan serta menghadiri kegiatan RT apabila menerima undangan tertulis dari pengurus.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Sosial Budaya — kemampuan beradaptasi terhadap keragaman budaya lokal, membangun hubungan sosial positif, dan integrasi dalam komunitas masyarakat.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi E (Skor 4):\nOpsi E (Skor 4) sudah sopan dan mau hadir bila diundang, tetapi masih bersikap menunggu. Opsi C (Skor 5) menunjukkan inisiatif tulus untuk berintegrasi: aktif membaur, menghargai budaya lokal dengan mempelajari bahasa/adatnya, dan ikut kegiatan warga sehingga jarak sosial cepat mencair.\n\nGradasi skor: C (5: proaktif membaur + pelajari adat/bahasa + ikut kegiatan warga) > E (4: ramah + hadir jika diundang) > A (3: berjarak karena takut salah) > D (2: eksklusif sesama perantau) > B (1: memaksakan standar sendiri tanpa empati budaya).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Adaptasi Budaya di Penempatan Baru) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-019",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat jam istirahat di ruang makan kantor, beberapa rekan kerja menertawakan logat bicara khas daerah milik seorang pegawai baru yang kebetulan duduk di meja sebelah hingga ia terlihat tidak nyaman. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendatangi pegawai baru tersebut secara terpisah setelah jam istirahat untuk menenangkannya agar tidak memasukkan candaan tadi ke hati.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera mengalihkan topik pembicaraan ke hal yang netral dan kemudian mengajak pegawai baru tersebut bergabung dalam obrolan yang hangat.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Ikut tersenyum ringan agar suasana tetap cair karena menganggap hal tersebut sekadar candaan keakraban biasa antarpegawai.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengingatkan rekan-rekan secara santun dan elegan untuk saling menghormati keragaman logat maupun budaya di kantor, lalu merangkul pegawai baru tersebut dalam perbincangan yang setara.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tidak ikut tertawa dan memilih fokus menyelesaikan makan siang lebih cepat agar tidak terlibat dalam suasana canggung tersebut.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Sosial Budaya — penghargaan terhadap keragaman latar belakang etnis/budaya dan keberanian menjaga komunitas kerja yang harmonis serta bebas perundungan.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) mampu mencairkan suasana dengan mengalihkan topik, namun tidak memberi pesan edukatif bahwa menertawakan logat daerah adalah tindakan yang keliru. Opsi D (Skor 5) menyelesaikan dua sisi sekaligus: meluruskan sikap rekan secara santun tanpa mempermalukan dan langsung memulihkan rasa aman pegawai baru.\n\nGradasi skor: D (5: ingatkan santun + rangkul korban secara setara) > B (4: alihkan topik + ajak ngobrol) > A (3: hibur di belakang tanpa hentikan perilaku) > E (2: diam menghindari konflik) > C (1: ikut mewajarkan ejekan budaya).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Menghargai Keragaman Logat & Anti-Perundungan) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-020",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Tim Anda menjadwalkan kegiatan pengabdian sosial kemasyarakatan pada hari Minggu pagi. Namun, beberapa anggota tim dan sejumlah warga menyampaikan bahwa jam tersebut berbenturan dengan jadwal ibadah rutin mereka. Sebagai koordinator kegiatan, sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan kesediaan sukarela siapa saja yang dapat hadir sejak pagi tanpa mengubah susunan jadwal kegiatan yang sudah dibuat.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Tetap mempertahankan jadwal Minggu pagi dan mewajibkan seluruh anggota tim hadir tepat waktu demi menjaga keseriusan kegiatan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengizinkan anggota dan warga yang beribadah untuk menyusul belakangan setelah ibadah selesai, sementara acara dimulai oleh kelompok lain.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan pengunduran jadwal ke hari kerja biasa meskipun sebagian besar warga kemungkinan sedang bekerja mencari nafkah.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengajak tim dan perwakilan warga bermusyawarah untuk menyesuaikan waktu kegiatan atau membagi sesi secara inklusif sehingga semua pihak dapat beribadah dengan tenang dan tetap terlibat dalam kegiatan sosial.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Sosial Budaya — toleransi beragama, musyawarah inklusif, serta membangun partisipasi sosial yang harmonis tanpa mengorbankan hak beribadah siapa pun.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) sudah menunjukkan kelonggaran bagi yang beribadah untuk menyusul, tetapi belum berupaya menciptakan jadwal inklusif bagi seluruh pihak sejak awal. Opsi E (Skor 5) mengedepankan musyawarah terbuka guna menemukan titik temu waktu terbaik agar tidak ada kelompok yang tertinggal dari momen kebersamaan.\n\nGradasi skor: E (5: musyawarah penyesuaian inklusif) > C (4: beri izin menyusul) > A (3: andalkan sukarelawan tanpa solusi jadwal) > D (2: pindah ke hari kerja yang tidak efektif) > B (1: memaksakan jadwal tanpa toleransi).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Toleransi Jadwal Ibadah & Musyawarah Inklusif) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-021",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam kunjungan kerja ke sebuah desa adat, tokoh masyarakat setempat menjamu rombongan Anda dengan hidangan khas tradisional yang dibuat khusus untuk menyambut tamu, namun aroma dan rasanya sangat tidak sesuai dengan selera pribadi Anda. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima jamuan dengan ekspresi ramah dan tulus, mencicipinya secara wajar sebagai bentuk penghormatan atas ketulusan tuan rumah, serta mengapresiasi kekayaan kuliner lokal tersebut.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan terima kasih sambil menjelaskan secara halus bahwa Anda sedang menjalani pola makan tertentu sehingga hanya menyantap air minum.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Meminta pendamping lokal membelikan makanan lain dari luar secara diam-diam karena Anda khawatir tidak kuat memakannya.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengambil porsi sangat sedikit sekadar mencicipi untuk menjaga kesopanan, lalu melanjutkan makan dengan menu pendamping lain yang tersedia.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan hidangan tetap utuh di piring tanpa mencicipinya, namun tetap duduk tersenyum bersama rombongan hingga jamuan selesai.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Sosial Budaya — kepekaan dan penghargaan terhadap adat penyambutan masyarakat serta kemampuan menjalin relasi sosial yang hangat.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) telah berupaya sopan dengan mencicipi sedikit, sedangkan Opsi A (Skor 5) lebih menekankan keterlibatan emosi yang positif—menunjukkan ekspresi menghargai dan apresiasi langsung terhadap karya budaya tuan rumah—yang sangat berarti bagi keharmonisan hubungan sosial di daerah.\n\nGradasi skor: A (5: terima tulus + cicip wajar + apresiasi budaya) > D (4: ambil sedikit demi sopan santun) > B (3: menolak halus dengan alasan diet) > E (2: tidak menyentuh hidangan sama sekali) > C (1: meminta menu dari luar di tengah jamuan adat).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Penghargaan Terhadap Jamuan & Adat Lokal) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-022",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat mendampingi program pengembangan desa wisata, muncul ketegangan antara kelompok pemuda desa yang menginginkan konsep festival modern agar menarik wisatawan muda dan tokoh adat yang khawatir nilai sakral tradisi leluhur akan tergerus. Peran Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung penuh sikap tokoh adat dalam menjaga kemurnian tradisi, sambil menyarankan kelompok pemuda berfokus pada promosi digital saja.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Memfasilitasi dialog inklusif antara kelompok pemuda dan tokoh adat untuk saling memahami kekhawatiran masing-masing, lalu merumuskan konsep kolaboratif yang memadukan kemasan menarik tanpa melanggar pakem adat setempat.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menunda pelaksanaan seluruh program desa wisata hingga kedua kelompok masyarakat dapat berdamai dengan sendirinya.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan mekanisme pemungutan suara terbanyak dalam rapat desa agar keputusan segera final dan proyek tetap berjalan.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Memilih konsep festival modern secara sepihak karena potensi pendapatan ekonomi bagi desa jauh lebih besar dibandingkan konsep tradisional.",
+          "score": 1,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Sosial Budaya — kemampuan memediasi perbedaan nilai antar-kelompok masyarakat dan menjaga harmoni antara pelestarian budaya serta inovasi pembangunan.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) menghargai kelestarian tradisi, namun membatasi aspirasi kreatif generasi muda. Opsi B (Skor 5) menciptakan jembatan integrasi sosial: mempertemukan kedua kelompok melalui dialog terbuka dan melahirkan solusi sinergis (kemasan kreatif tetap berjalan dalam koridor menghormati pakem adat).\n\nGradasi skor: B (5: mediasi inklusif + sintesis inovasi dan pelestarian adat) > A (4: lindungi adat + batasi peran pemuda) > D (3: voting mayoritas yang berisiko memecah belah) > C (2: menunda tanpa fasilitasi) > E (1: memihak sepihak demi ekonomi semata).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Harmoni Tradisi & Inovasi Masyarakat) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-023",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Seorang tetangga di kompleks perumahan yang memiliki latar belakang budaya berbeda dan jarang mengikuti rapat warga tiba-tiba menyampaikan keluhan bernada curiga di grup pesan RT mengenai penggunaan dana iuran kegiatan sosial lingkungan. Sikap Anda sebagai warga sekaligus bagian dari pengurus lingkungan adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan kepada ketua RT agar keluhan tersebut dijawab secara kolektif dalam agenda rapat bulanan warga berikutnya.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membiarkan pesan tersebut berlalu di grup karena ia sendiri selama ini jarang berpartisipasi dalam kerja bakti lingkungan.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi atau menyapanya secara personal dengan ramah, mendengarkan kekhawatirannya tanpa prasangka, menjelaskan transparansi penggunaan dana secara jernih, dan mengajaknya terlibat pada pertemuan warga berikutnya.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membalas pesannya secara tegas di grup RT agar ia tidak mudah menyebarkan tuduhan tanpa pernah hadir dalam musyawarah warga.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menuliskan penjelasan faktual beserta rincian singkat penggunaan dana di grup pesan RT dengan bahasa yang sopan agar tidak memicu salah paham warga lain.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Sosial Budaya — membangun hubungan bertetangga yang positif, meredam kesalahpahaman sosial secara empatik, dan mendorong integrasi warga.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi E (Skor 4):\nOpsi E (Skor 4) tepat dalam aspek transparansi publik secara santun di grup, namun belum menjangkau kebutuhan pendekatan personal kepada tetangga yang mungkin merasa terasing atau kurang terinformasi. Opsi C (Skor 5) memulihkan kepercayaan sosial lewat sapaan personal yang hangat, transparansi data, serta ajakan inklusif agar ia merasa menjadi bagian dari komunitas.\n\nGradasi skor: C (5: pendekatan personal ramah + transparan + ajak terlibat) > E (4: klarifikasi sopan & faktual di grup) > A (3: tunda sampai rapat bulanan) > B (2: mengabaikan warga) > D (1: membalas keras yang memicu polarisasi).",
+      "source_ref": "Generated-2026 (TKP Sosial Budaya — Komunikasi Inklusif & Harmoni Lingkungan) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-024",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda ditunjuk menjadi ketua panitia perayaan hari jadi instansi yang pegawainya berasal dari beragam suku dan daerah di Indonesia. Beberapa kelompok pegawai mengusulkan agar unsur budaya daerah asalnya masing-masing turut ditampilkan dalam acara. Keputusan terbaik Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memilih konsep acara serba modern dan netral tanpa menampilkan unsur budaya daerah mana pun supaya tidak memicu kecemburuan sosial.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyediakan slot panggung bergiliran bagi beberapa perwakilan daerah yang paling siap tampil dalam batas durasi acara yang tersedia.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menampilkan dua budaya daerah dari kelompok dengan jumlah pegawai terbanyak saja karena keterbatasan waktu dan anggaran.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Merancang tema besar 'Harmoni Nusantara' yang melibatkan seluruh perwakilan pegawai secara kreatif dan terpadu—misalnya melalui busana, kuliner, atau pertunjukan kolaborasi lintas budaya—sehingga semua latar belakang merasa dihargai dan terintegrasi.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Hanya menampilkan budaya daerah tempat kantor instansi berdiri sebagai wujud penghormatan terhadap tuan rumah wilayah setempat.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Sosial Budaya — merayakan keragaman latar belakang sosial budaya secara adil dan kreatif untuk mewujudkan komunitas kerja yang harmonis dan terintegrasi.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) telah membuka ruang ekspresi budaya, namun berpotensi hanya menampung daerah yang paling siap saja secara terpisah-pisah. Opsi D (Skor 5) menyatukan keberagaman menjadi konsep kolaboratif yang inklusif dan efisien (melibatkan semua latar belakang melalui beragam format acara) sehingga menumbuhkan rasa memiliki bersama.\n\nGradasi skor: D (5: konsep terpadu merangkul semua budaya secara adil) > B (4: slot bergiliran bagi yang siap) > E (3: hanya budaya daerah kantor) > A (2: menghapus seluruh ekspresi budaya) > C (1: diskriminatif hanya pilih mayoritas).",
+      "source_ref": "Generated-2026 (HOTS TKP Sosial Budaya — Integrasi Keberagaman di Instansi) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-025",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Sosial Budaya",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Unit kerja Anda baru saja menerima dua CPNS baru dari formasi khusus—seorang penyandang disabilitas daksa dan seorang putra daerah dari wilayah timur Indonesia. Pada pekan pertama, keduanya tampak masih canggung saat diskusi santai tim karena perbedaan latar belakang. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memastikan seluruh hak aksesibilitas fasilitas dan pembagian beban kerja mereka berjalan sesuai aturan kepegawaian kantor.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Berusaha sangat berhati-hati dan menjaga jarak ucapan saat berbincang agar tidak secara tidak sengaja menyinggung perasaan mereka.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Memberi mereka ruang waktu selama beberapa minggu pertama untuk beradaptasi sambil sesekali menanyakan kendala pekerjaan.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan keduanya menyesuaikan diri secara alami seperti pegawai baru pada umumnya agar tidak menimbulkan kesan perlakuan istimewa.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Proaktif menyapa dengan hangat, melibatkan keduanya secara setara dalam diskusi kerja maupun kebersamaan tim sambil tetap memperhatikan kenyamanan aksesibilitas, sehingga tercipta lingkungan kerja yang inklusif dan harmonis.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Sosial Budaya — penerimaan tulus terhadap keragaman fisik maupun latar belakang geografis-budaya, menciptakan interaksi setara, dan membangun komunitas kerja yang terintegrasi.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) fokus pada pemenuhan hak administratif dan fasilitas fisik yang memang wajib dipenuhi, tetapi belum menyentuh aspek kehangatan relasi sosial di dalam tim. Opsi E (Skor 5) memadukan dukungan aksesibilitas dengan penerimaan sosial yang setara, hangat, dan aktif mengajak berbaur.\n\nGradasi skor: E (5: aktif rangkul setara + perhatikan aksesibilitas + hangat) > A (4: penuhi hak fasilitas & tugas sesuai aturan) > C (3: pasif menunggu beberapa minggu) > B (2: canggung dan menjaga jarak berlebihan) > D (1: membiarkan tanpa dukungan integrasi).",
+      "source_ref": "Generated-2026 (HOTS TKP Sosial Budaya — Inklusivitas Sosial di Lingkungan Kerja) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-026",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Instansi tempat Anda bekerja resmi menerapkan aplikasi tanda tangan elektronik (TTE) dan disposisi persuratan daring untuk menggantikan tanda tangan basah pada seluruh dokumen dinas, sementara Anda belum terbiasa menggunakan sistem baru tersebut. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera mempelajari panduan aplikasi TTE secara mandiri maupun berkonsultasi dengan pengelola TI hingga mahir, lalu menerapkannya secara konsisten pada seluruh persuratan dinas.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan kerja yang lebih paham membantu memproses pengajuan TTE dokumen Anda pada minggu pertama sambil Anda mengamati caranya.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan kepada pimpinan agar unit Anda sementara diberi pengecualian tetap memakai tanda tangan basah demi menghindari kesalahan teknis.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menunggu dan mengikuti jadwal bimbingan teknis resmi yang disiapkan instansi serta mencatat setiap langkah prosedurnya dengan teliti.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tetap memakai tanda tangan basah untuk surat-surat mendesak sambil sesekali mencoba aplikasi baru apabila pekerjaan sedang senggang.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — keterbukaan menerima pembaruan teknologi kerja dan kemampuan beradaptasi secara cepat serta mandiri guna mempermudah penyelesaian tugas.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) menunjukkan kemauan belajar yang tertib mengikuti jadwal pelatihan kantor, namun sifatnya masih menunggu jadwal resmi. Opsi A (Skor 5) lebih unggul karena memperlihatkan inisiatif proaktif untuk segera menguasai teknologi baru melalui panduan dan koordinasi TI sehingga percepatan layanan dinas langsung berjalan.\n\nGradasi skor: A (5: proaktif belajar hingga mahir + terapkan konsisten) > D (4: ikut pelatihan resmi dengan tekun) > B (3: mengandalkan bantuan rekan di awal) > E (2: setengah hati masih pakai cara manual) > C (1: menolak adaptasi teknologi).",
+      "source_ref": "Generated-2026 (TKP Adaptasi TIK — Implementasi Tanda Tangan Elektronik) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-027",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda menerima surel (email) yang mengatasnamakan pusat layanan kepegawaian dan meminta Anda segera mengklik tautan eksternal serta memasukkan kata sandi akun portal ASN untuk pembaruan data tunjangan kinerja. Tindakan Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera mengisi data dan kata sandi pada tautan tersebut karena pengirim mencantumkan logo resmi serta batas waktu verifikasi yang mendesak.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Tidak mengklik tautan maupun membagikan kredensial, mengecek kebenaran informasi lewat kanal resmi instansi, lalu segera melaporkan indikasi phishing tersebut ke tim keamanan siber/TI dan mengingatkan rekan sekantor agar waspada.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghapus surel tersebut dari kotak masuk dan mengonfirmasi secara langsung ke bagian kepegawaian kantor apakah ada program pembaruan data.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membuka tautan tersebut terlebih dahulu menggunakan ponsel pribadi untuk melihat tampilannya sebelum memutuskan akan mengisi data atau tidak.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan saja surel tersebut di kotak masuk tanpa mengklik tautannya agar terhindar dari risiko pencurian akun.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — literasi keamanan siber (cybersecurity awareness), kehati-hatian menjaga kredensial sistem instansi, dan perlindungan kolektif lingkungan kerja.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) sudah aman secara pribadi dan mengonfirmasi ke bagian kepegawaian, namun bukti phishing terhapus sebelum tim TI dapat melakukan pencegahan/pemblokiran domain. Opsi B (Skor 5) melindungi diri sekaligus organisasi dengan melaporkan indikasi serangan siber kepada tim TI dan memperingatkan rekan lain.\n\nGradasi skor: B (5: hindari tautan + verifikasi resmi + lapor TI & ingatkan rekan) > C (4: hapus & konfirmasi kepegawaian) > E (3: abaikan saja) > D (2: tetap berisiko membuka tautan berbahaya) > A (1: menyerahkan kredensial ke pelaku phishing).",
+      "source_ref": "Generated-2026 (TKP Adaptasi TIK — Keamanan Informasi & Pencegahan Phishing) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-028",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam penyusunan naskah telaahan kebijakan, beberapa rekan kerja mulai terbiasa menyalin mentah-mentah teks hasil kecerdasan buatan (AI) generatif langsung ke dokumen resmi tanpa memeriksa akurasi data maupun kebenaran dasar hukumnya. Sikap Anda dalam memanfaatkan teknologi tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun seluruh naskah secara manual dari awal berdasarkan dokumen peraturan resmi lalu menggunakan AI hanya sekadar untuk memeriksa tanda baca.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti pola menyalin hasil AI agar target penyelesaian dokumen mingguan tim dapat dipenuhi lebih cepat.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Memanfaatkan AI secara bijak dan etis sebagai alat bantu kerangka atau penyuntingan, selalu memverifikasi seluruh fakta dan regulasi dari sumber primer resmi tanpa mengunggah data rahasia instansi, serta mengajak rekan menerapkan standar verifikasi yang sama.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tetap memakai keluaran AI apabila susunan kalimatnya sudah terlihat meyakinkan sambil mengoreksi angka yang tampak ganjil saja.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan kepada pimpinan agar penggunaan seluruh aplikasi AI dilarang total di lingkungan kantor karena rentan menghasilkan informasi keliru.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — pemanfaatan TIK mutakhir (termasuk AI) secara bijak untuk produktivitas tugas dengan tetap mematuhi prinsip etika, akurasi, dan kerahasiaan data.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) menjamin akurasi dan etika kerja pribadi, tetapi membatasi pemanfaatan AI hanya pada tanda baca dan belum mendorong budaya kerja yang sehat bagi rekan lain. Opsi C (Skor 5) memanfaatkan kapabilitas AI secara optimal dengan pagar pengaman yang lengkap (verifikasi sumber primer, larangan unggah data rahasia, dan edukasi etika ke tim).\n\nGradasi skor: C (5: pakai AI bijak + verifikasi primer + jaga data rahasia + ajak tim) > A (4: manual + AI sekadar ejaan) > D (3: kurang ketat memverifikasi regulasi) > E (2: anti-teknologi melarang total) > B (1: menyalin mentah tanpa tanggung jawab).",
+      "source_ref": "Generated-2026 (TKP Adaptasi TIK — Pemanfaatan AI Secara Etis & Akuntabel) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-029",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat menyiapkan laporan penyaluran bantuan sosial, seorang rekan tim hendak mengirimkan fail daftar penerima berisi NIK, nomor telepon, dan alamat lengkap warga melalui grup percakapan umum yang beranggotakan pihak eksternal. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera mengunduh fail tersebut saat dikirim ke grup agar Anda memiliki arsip cadangan apabila sewaktu-waktu diminta pimpinan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan tersebut mengirimkan fail daftar penerima langsung lewat pesan pribadi kepada atasan saja.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena daftar penerima bantuan pemerintah dianggap bagian dari informasi yang memang perlu diketahui oleh masyarakat luas.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengingatkan rekan secara sopan mengenai etika perlindungan data pribadi warga, lalu mengarahkan agar fail dikirim melalui kanal resmi internal instansi dengan pengaturan hak akses terbatas.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan rekan untuk menarik kembali pesan fail tersebut setelah dibaca oleh seluruh anggota grup yang membutuhkan.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — kepatuhan terhadap prinsip etis dan regulasi perlindungan data pribadi dalam pertukaran dokumen digital.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) mencegah penyebaran ke pihak luar di grup umum, tetapi pengiriman dokumen sensitif melalui aplikasi pesan pribadi tetap belum memenuhi standar keamanan repositori instansi. Opsi D (Skor 5) mengedukasi etika perlindungan data pribadi sekaligus memastikan data sensitif dikirim via kanal resmi dengan kontrol akses yang tepat.\n\nGradasi skor: D (5: edukasi perlindungan data + pakai kanal resmi berizin akses) > B (4: kirim japri ke atasan) > E (3: hapus setelah telanjur tersebar) > C (2: tidak paham perbedaan informasi publik vs data pribadi) > A (1: ikut mengunduh tanpa pengamanan).",
+      "source_ref": "Generated-2026 (TKP Adaptasi TIK — Etika Perlindungan Data Pribadi Digital) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-030",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Setiap akhir bulan, proses rekapitulasi laporan kinerja dari puluhan unit kecamatan masih dilakukan dengan menyalin angka satu per satu dari banyak fail terpisah secara manual, sehingga kerap terjadi kesalahan hitung dan keterlambatan pelaporan. Langkah inovatif terbaik Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambahkan rumus pengecekan kesalahan pada lembar kerja kompilasi pribadi Anda agar hasil rekapitulasi akhir bebas dari salah hitung.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Meminta seluruh unit kecamatan mengirimkan fail laporan tiga hari lebih awal supaya tim Anda punya waktu lebih panjang untuk menyalin data.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan dalam rapat evaluasi anggaran agar instansi segera membeli sistem perangkat lunak pelaporan komersial dari vendor luar.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tetap menjalankan metode salin manual sebagaimana biasa karena cara tersebut sudah dipahami dan digunakan sejak lama.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Merancang templat pelaporan daring terstandar atau dasbor kompilasi otomatis sederhana yang mudah diisi tiap kecamatan, mengujicobakannya bersama tim, lalu mengusulkannya kepada pimpinan untuk diterapkan guna memangkas waktu dan galat.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — inisiatif memanfaatkan TIK untuk menyederhanakan proses bisnis, meningkatkan akurasi, dan mempermudah penyelesaian tugas tim.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) hanya memvalidasi lembar kerja di sisi individu saja, sementara proses input manual dari puluhan kecamatan tetap memakan waktu lama. Opsi E (Skor 5) menyelesaikan masalah dari hulu ke hilir melalui digitalisasi templat daring terstandar dan kompilasi otomatis yang menguntungkan seluruh unit kerja.\n\nGradasi skor: E (5: rancang otomatisasi templat daring + uji coba + usulkan penerapan) > A (4: validasi rumus di lembar kerja pribadi) > C (3: langsung usul beli sistem mahal tanpa solusi cepat) > B (2: tetap manual hanya memajukan tenggat) > D (1: enggan berinovasi).",
+      "source_ref": "Generated-2026 (HOTS TKP Adaptasi TIK — Otomatisasi & Efisiensi Pelaporan Digital) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-031",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat Anda mengelola publikasi layanan di akun media sosial resmi instansi, muncul komentar berisi tautan informasi palsu (hoaks) tentang tarif layanan kantor yang mulai membuat warganet resah dan salah paham. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap tenang dan tidak terpancing berdebat emosional, segera berkoordinasi dengan tim humas atau pimpinan untuk menyiapkan konten klarifikasi resmi berbasis data yang jelas dan santun, lalu menayangkannya di kanal resmi.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera menghapus komentar berisi tautan palsu tersebut tanpa komentar tambahan agar tidak dibaca oleh pengguna media sosial lainnya.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membalas komentar tersebut dengan kalimat keras dan menyindir pengirimnya supaya memberikan efek jera bagi penyebar hoaks.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membalas langsung kolom komentar secara sopan dengan menuliskan tarif layanan sebenarnya beserta tautan dokumen peraturan resminya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan komentar tersebut berlalu dengan keyakinan bahwa masyarakat akan mampu membedakan sendiri mana informasi resmi dan bukan.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — pengelolaan komunikasi digital publik yang bijak, etis, terkontrol secara kelembagaan, dan sigap menangkal disinformasi.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) cepat dan santun dalam menjawab di kolom komentar, tetapi jangkauan klarifikasinya terbatas pada pembaca komentar itu saja dan belum melalui koordinasi tim humas. Opsi A (Skor 5) memadukan ketenangan etis, koordinasi kelembagaan, serta publikasi klarifikasi resmi yang luas untuk meluruskan keresahan publik.\n\nGradasi skor: A (5: koordinasi resmi + publikasi klarifikasi luas & santun) > D (4: balas komentar sopan berdasar aturan) > B (3: hapus komentar tanpa meluruskan hoaks yang telanjur beredar) > E (2: membiarkan disinformasi) > C (1: merespons emosional dan tidak etis).",
+      "source_ref": "Generated-2026 (TKP Adaptasi TIK — Etika Media Sosial Resmi & Klarifikasi Hoaks) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-032",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Teknologi Informasi dan Komunikasi",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam sebuah rapat koordinasi daring yang juga dihadiri mitra eksternal, Anda selaku moderator melihat pemateri dari internal kantor tidak sengaja menampilkan dokumen data kepegawaian internal saat berbagi layar (screen share). Langkah paling tepat yang Anda lakukan adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berpura-pura tidak melihat kejadian tersebut dan membiarkan pemateri menyadarinya sendiri agar ia tidak merasa dipermalukan di hadapan mitra.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera menghentikan fitur berbagi layar melalui kontrol host atau memberi tahu pemateri secara cepat melalui pesan pribadi agar tampilan segera ditutup, lalu mengevaluasi prosedur kesiapan rapat daring agar kejadian serupa tidak terulang.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Memutus sambungan rapat seluruh peserta seketika dengan alasan gangguan teknis, lalu menelepon pemateri setelahnya.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengambil tangkapan layar insiden tersebut diam-diam sebagai barang bukti untuk melaporkan kelalaian pemateri kepada pengawas internal.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan pemateri secara lisan melalui mikrofon rapat dengan nada sopan agar segera mengganti jendela tayangan presentasinya.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Teknologi Informasi dan Komunikasi — penguasaan fitur pengendalian ruang rapat digital, respons cekatan menjaga kerahasiaan data, dan evaluasi pencegahan insiden.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi E (Skor 4):\nJika hanya mengingatkan lewat mikrofon (Opsi E, Skor 4), dokumen rahasia masih sempat terbaca oleh peserta eksternal selama beberapa detik hingga pemateri bereaksi. Opsi B (Skor 5) memutus paparan data secara instan lewat kontrol host dengan cara yang menjaga wibawa pemateri, sekaligus membangun perbaikan prosedur rapat.\n\nGradasi skor: B (5: hentikan seketika via kontrol host + jaga etika + evaluasi SOP) > E (4: ingatkan lisan sopan) > C (3: bubarkan rapat yang terlalu mengganggu alur) > A (2: membiarkan kebocoran data) > D (1: merekam data sensitif tanpa membantu mencegah).",
+      "source_ref": "Generated-2026 (HOTS TKP Adaptasi TIK — Pengamanan Data Pada Rapat Daring) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-033",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Pada pagi hari di meja kerja Anda terdapat tiga pekerjaan sekaligus: penyusunan koreksi bahan paparan rapat pimpinan siang ini, verifikasi surat rutin harian, dan pengarsipan laporan bulanan yang tenggatnya minggu depan. Cara Anda menanganinya adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta izin kepada atasan untuk menunda seluruh surat rutin hari ini agar bisa berfokus penuh pada bahan paparan rapat siang.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menitipkan separuh pekerjaan rutin Anda kepada rekan kerja yang tampak senggang supaya seluruh berkas bisa rampung sebelum makan siang.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menyusun skala prioritas berdasarkan urgensi dan dampak: menyelesaikan bahan paparan rapat siang dengan cermat terlebih dahulu, melanjutkan surat rutin tepat waktu, lalu menjadwalkan pengarsipan bulanan secara terstruktur.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyelesaikan verifikasi surat rutin harian dan arsip bulanan lebih dulu agar pekerjaan di meja berkurang, baru mengerjakan bahan paparan rapat.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan ketiga pekerjaan tersebut secara bergantian setiap setengah jam agar seluruh tugas mengalami kemajuan yang seimbang.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Profesionalisme — manajemen waktu, ketepatan menyusun prioritas berdasarkan urgensi dan dampak organisasi, serta akuntabilitas penyelesaian seluruh tugas.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) sudah sadar prioritas rapat siang, tetapi langsung meminta penundaan tugas rutin harian. Opsi C (Skor 5) lebih profesional dan mandiri dalam mengelola beban kerja: menuntaskan tugas mendesak dengan kualitas baik tanpa mengabaikan target pekerjaan rutin maupun rencana arsip.\n\nGradasi skor: C (5: prioritas tepat + seluruh tugas terkelola tuntas) > A (4: prioritaskan rapat tapi menunda tugas rutin) > E (3: multitasking bergantian yang kurang efektif) > D (2: salah urutan prioritas) > B (1: melimpahkan tanggung jawab pribadi).",
+      "source_ref": "Generated-2026 (TKP Profesionalisme — Manajemen Prioritas & Tenggat Kerja) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-034",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Setelah menyerahkan dokumen kajian analisis anggaran kepada atasan untuk bahan rapat pimpinan keesokan harinya, Anda baru menyadari adanya kekeliruan perhitungan pada salah satu tabel utama yang belum diketahui oleh atasan. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan senior mengecek kembali tabel tersebut untuk menimbang apakah selisih angkanya cukup signifikan atau masih bisa ditoleransi.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera memperbaiki tabel yang keliru lalu mengganti fail dokumen di meja atau surel atasan dengan versi revisi tanpa menyinggung kesalahan sebelumnya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membiarkannya karena selisih angka tersebut tidak mudah terlihat apabila tidak dibandingkan langsung dengan data mentah.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Secara jujur dan bertanggung jawab segera melapor kepada atasan sebelum rapat dimulai, membawa hasil perbaikan data yang sudah terverifikasi, dan melakukan pengecekan ulang agar tidak terulang.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menunggu hingga atasan menelaah dokumen dan baru menjelaskan serta memperbaiki apabila beliau menemukan kejanggalan saat rapat.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Profesionalisme — integritas, keberanian mengakui kekeliruan secara akuntabel, dan tanggung jawab menghadirkan perbaikan sebelum merugikan keputusan organisasi.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) sigap memperbaiki data, namun mengganti fail secara diam-diam berisiko membuat atasan masih memegang atau membaca angka lama yang salah. Opsi D (Skor 5) menjunjung akuntabilitas penuh: berterus terang lebih awal disertai solusi koreksi yang siap pakai sehingga pimpinan tidak salah mengambil keputusan.\n\nGradasi skor: D (5: jujur melapor awal + bawa revisi terverifikasi) > B (4: perbaiki cepat tapi diam-diam) > A (3: ragu menunda ke rekan lain) > E (2: pasif menunggu ketahuan) > C (1: menyembunyikan kesalahan).",
+      "source_ref": "Generated-2026 (TKP Profesionalisme — Akuntabilitas & Koreksi Kesalahan Kerja) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-035",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Beberapa kali seorang rekan satu tim pulang 30 menit lebih awal sebelum jam kerja berakhir dengan alasan menghindari kemacetan, lalu meminta Anda mengonfirmasi kehadirannya atau menutup-nutupi kepergiannya jika ditanya atasan. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap bekerja disiplin hingga jam pulang berakhir tanpa perlu mencampuri urusan kepulangan rekan kerja tersebut.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Membantu menutupi kepulangannya sekali-sekali demi menjaga kekompakan serta keakraban pertemanan di dalam satu ruangan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menolak secara sopan permintaan menutupi ketidakhadirannya dan tetap menjalankan pekerjaan Anda sesuai jam kerja resmi.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membantu menyelesaikan sisa tugas ringannya agar tidak menumpuk dengan syarat ia mengajukan izin lisan kepada Anda.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menjaga kedisiplinan jam kerja pribadi, menolak dengan tegas namun santun permintaan menutupi absensi karena melanggar integritas ASN, serta mengingatkan rekan agar berkomitmen menaati ketentuan jam kerja.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Profesionalisme — integritas pribadi, kepatuhan pada kode etik dan disiplin ASN, serta ketegasan menjaga standar profesionalitas di lingkungan kerja.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) telah menolak berkompromi terhadap pelanggaran disiplin, sementara Opsi E (Skor 5) melangkah lebih utuh dengan turut memberikan pengingat konstruktif dan santun kepada rekan agar budaya disiplin dan integritas organisasi tetap terjaga bersama.\n\nGradasi skor: E (5: disiplin pribadi + tolak tegas santun + ingatkan rekan) > C (4: tolak sopan + disiplin pribadi) > A (3: diam saja tanpa menegur) > D (2: memfasilitasi pelanggaran) > B (1: berbohong/menutupi pelanggaran).",
+      "source_ref": "Generated-2026 (TKP Profesionalisme — Integritas & Disiplin Jam Kerja) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-036",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda ditugaskan mengikuti pelatihan peningkatan kompetensi teknis di luar kota selama lima hari kerja. Pada hari terakhir, kegiatan resmi berakhir setengah hari lebih awal dan pihak penyelenggara menawarkan tur wisata opsional tanpa biaya bagi peserta. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menuntaskan seluruh rangkaian pelatihan secara serius, melaporkan selesainya kegiatan kepada atasan untuk kembali bertugas sesuai ketentuan, serta menyusun ringkasan materi untuk dibagikan kepada rekan satu unit.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti tur wisata tersebut bersama peserta instansi lain setelah kelas resmi selesai karena jadwal tiket pulang masih sore hari.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Meminta izin meninggalkan sesi penutupan lebih awal supaya sempat mencari buah tangan sebelum menuju bandara atau stasiun.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti seluruh kelas dengan tekun, merapikan catatan materi pelatihan, dan tidak mengikuti tur wisata sambil menunggu jadwal kepulangan di penginapan.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tetap berada di ruang pelatihan membaca ulang modul yang dibagikan sampai jadwal penjemputan kepulangan resmi tiba.",
+          "score": 3,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Profesionalisme — akuntabilitas penggunaan waktu dan anggaran dinas, komitmen pada tujuan tugas pengembangan diri, dan kontribusi balik bagi organisasi.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) sudah berintegritas dengan tidak memanfaatkan waktu dinas untuk wisata, tetapi berhenti pada pencapaian pribadi. Opsi A (Skor 5) menampilkan akuntabilitas tertinggi kepada atasan sekaligus komitmen kontribusi nyata dengan menyiapkan transfer pengetahuan (knowledge sharing) bagi unit kerja.\n\nGradasi skor: A (5: tuntas + lapor atasan + siapkan knowledge sharing ke unit) > D (4: tekun & tolak wisata) > E (3: belajar mandiri menunggu jadwal) > B (2: memakai sisa waktu dinas untuk wisata) > C (1: meninggalkan agenda resmi lebih awal).",
+      "source_ref": "Generated-2026 (HOTS TKP Profesionalisme — Akuntabilitas Tugas Dinas & Knowledge Sharing) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-037",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Atasan memercayakan kepada Anda sebuah penugasan analisis kebijakan di bidang teknis baru yang belum pernah Anda tangani sebelumnya dengan batas waktu dua minggu, karena tidak ada pegawai lain yang tersedia. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kelonggaran waktu beberapa hari untuk membaca bahan awalnya terlebih dahulu sebelum memutuskan sanggup atau tidaknya menerima tugas.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menerima amanah tersebut dengan penuh komitmen, segera mempelajari regulasi dan referensi teknis terkait, berkonsultasi dengan rekan berpengalaman atau ahli, serta menyusun rencana kerja terukur agar hasilnya berkualitas.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menerima penugasan tersebut dan meminta atasan memberikan petunjuk teknis secara terperinci tahap demi tahap agar Anda tidak keliru.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan penolakan secara halus dan mengusulkan agar pekerjaan tersebut diserahkan kepada konsultan luar karena di luar keahlian Anda.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakannya sebatas pemahaman umum yang sudah Anda kuasai dan menyerahkan penyempurnaan substansinya saat proses koreksi atasan.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Profesionalisme — kemauan mengembangkan keahlian bidang, ketangguhan menghadapi tantangan tugas baru, dan komitmen menjaga mutu hasil kerja.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) menunjukkan kesediaan menerima tanggung jawab, namun masih bergantung penuh pada arahan detail atasan. Opsi B (Skor 5) mencerminkan kemandirian profesional yang matang: aktif belajar, menggali wawasan ahli secara tepat, dan merancang eksekusi terukur demi hasil terbaik.\n\nGradasi skor: B (5: terima amanah + belajar aktif + konsultasi ahli + rencana terukur) > C (4: terima + bergantung pada arahan detail) > A (3: ragu menunda kepastian) > E (2: kerja ala kadarnya) > D (1: menolak tantangan tugas).",
+      "source_ref": "Generated-2026 (TKP Profesionalisme — Kesiapan Menghadapi Tantangan Bidang Baru) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-038",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat menyelesaikan audit berkas pengadaan barang dan jasa dengan tenggat waktu ketat, seorang perwakilan penyedia mengirimkan voucer belanja bernilai cukup besar ke meja Anda sebagai 'ucapan terima kasih atas kerja cepat' tanpa meminta imbalan apa pun. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan perwakilan penyedia tersebut menyumbangkan voucer ke panti asuhan atau kegiatan sosial atas nama panitia pengadaan.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menerimanya karena yakin pemberian tersebut murni ucapan terima kasih dan tidak memengaruhi objektivitas penilaian Anda.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menolak pemberian voucer secara tegas dan santun dengan berpegang pada kode etik serta komitmen anti-gratifikasi ASN, lalu tetap melanjutkan audit pengadaan secara objektif dan profesional.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menerima titipan voucer di meja tanpa berdebat dan berencana menyerahkannya nanti kepada Unit Pengendalian Gratifikasi (UPG) bila sempat.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menolak voucer dengan sopan dan memutuskan menghentikan seluruh komunikasi apa pun dengan penyedia tersebut hingga masa kontrak selesai.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Profesionalisme — integritas tinggi, penolakan tegas terhadap segala bentuk gratifikasi terkait jabatan, dan objektivitas kerja.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi E (Skor 4):\nOpsi E (Skor 4) tegas menolak gratifikasi, tetapi memutus seluruh komunikasi (termasuk komunikasi profesional terkait klarifikasi berkas pengadaan) dapat menghambat tugas audit. Opsi C (Skor 5) memadukan penolakan tegas nan santun berdasarkan kode etik ASN dengan kelanjutan pelaksanaan tugas secara objektif dan profesional.\n\nGradasi skor: C (5: tolak santun berprinsip + lanjutkan audit objektif) > E (4: tolak sopan tapi memutus semua komunikasi) > D (3: masih menerima dulu secara pasif) > A (2: mengarahkan penyaluran hadiah dari vendor) > B (1: menerima gratifikasi).",
+      "source_ref": "Generated-2026 (TKP Profesionalisme — Integritas & Penolakan Gratifikasi) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-039",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Profesionalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda mencermati adanya alur berlapis dalam SOP verifikasi dokumen internal yang berulang kali membuat rekan satu divisi kewalahan setiap akhir triwulan, meskipun bagian tugas pribadi Anda sendiri selalu selesai tepat waktu. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan keluhan menumpuknya beban kerja rekan tim dalam rapat evaluasi triwulan agar pimpinan meninjau ulang SOP yang berlaku.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Sering ikut lembur membantu rekan menyelesaikan verifikasi dokumen setiap akhir triwulan agar target divisi tidak tertinggal.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan alur tersebut tetap berjalan karena penyusunan serta revisi SOP sepenuhnya merupakan wewenang dan tanggung jawab pimpinan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mendokumentasikan titik hambatan SOP beserta data pendukungnya, berdiskusi dengan tim untuk merumuskan usulan penyederhanaan alur yang tetap akuntabel, lalu menyampaikannya secara konstruktif kepada pimpinan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menyusun trik atau alur ringkas versi pribadi untuk Anda gunakan sendiri saat mengerjakan bagian tugas Anda agar lebih cepat.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Profesionalisme — komitmen berkontribusi bagi perbaikan kinerja organisasi secara sistemik, berbasis data, dan akuntabel.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) peduli terhadap kondisi tim dengan menyampaikan masalah dalam rapat, namun belum menawarkan rancangan penyelesaiannya. Opsi D (Skor 5) menunjukkan kontribusi profesional berkelas tinggi: mengidentifikasi masalah berbasis bukti, menggali masukan tim, dan menghadirkan usulan perbaikan SOP yang akuntabel kepada pimpinan.\n\nGradasi skor: D (5: catat data hambatan + rancang usulan perbaikan akuntabel bersama tim) > A (4: sampaikan masalah di rapat evaluasi) > B (3: kerja lembur tambal sulam) > E (2: jalan pintas pribadi tanpa ubah SOP resmi) > C (1: apatis terhadap masalah organisasi).",
+      "source_ref": "Generated-2026 (HOTS TKP Profesionalisme — Kontribusi Perbaikan Sistem Kerja) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-040",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Seorang pegawai di grup diskusi internal unit mulai sering mengunggah kutipan yang mendiskreditkan rekan kerja berkeyakinan berbeda serta menyatakan bahwa aturan dasar negara boleh diabaikan apabila bertentangan dengan tafsir kelompoknya. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak rekan kerja lain di ruangan untuk mengabaikan unggahan tersebut supaya tidak memancing perdebatan berkepanjangan di grup.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menghubungi pegawai tersebut secara pribadi untuk berdiskusi dan meluruskan pemahamannya tentang komitmen ASN terhadap ideologi negara.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghapus riwayat pesan tersebut dari ponsel Anda dan membatasi pergaulan dengannya di luar urusan pekerjaan kantor.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membalas unggahan tersebut di grup dengan kata-kata keras dan menuduhnya pengkhianat negara di hadapan seluruh anggota unit.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Bersikap bijak dan tegas menolak narasi intoleran maupun pengingkaran konstitusi secara santun di forum, meneguhkan komitmen kesetiaan ASN pada Pancasila dan UUD 1945, serta melaporkannya kepada atasan/pembina kepegawaian sesuai prosedur.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — ketegasan menolak pemaksaan keyakinan pribadi yang mengancam toleransi serta ideologi negara secara bijak, santun, dan melalui mekanisme pelaporan berwenang.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) berusaha meluruskan secara persuasif lewat jalur pribadi, namun membiarkan narasi intoleran dan anti-konstitusi yang beredar di grup terbuka tidak diklarifikasi serta tidak tercatat oleh pimpinan yang berwenang melakukan pembinaan ideologi ASN. Opsi E (Skor 5) meluruskan ruang publik secara santun sekaligus memastikan tindak lanjut pembinaan resmi.\n\nGradasi skor: E (5: tolak santun di forum + teguhkan Pancasila + lapor jalur resmi) > B (4: tegur pribadi secara baik-baik) > A (3: abaikan saja) > C (2: menghindar secara pasif) > D (1: membalas kasar dan memicu konflik terbuka).",
+      "source_ref": "Generated-2026 (TKP Anti Radikalisme — Sikap Atas Narasi Intoleran & Anti-Konstitusi ASN) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-041",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Dalam forum konsultasi publik layanan daerah, sekelompok peserta memaksakan kehendak agar fasilitas umum yang sedang dibangun hanya boleh digunakan oleh golongan aliran tertentu, disertai ancaman akan mengerahkan massa jika tuntutan mereka tidak dipenuhi. Sikap Anda sebagai fasilitator rapat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Bersikap tenang, bijak, dan tegas menolak segala bentuk pemaksaan kehendak maupun ancaman kekerasan, menegaskan bahwa fasilitas publik wajib melayani seluruh warga secara adil sesuai konstitusi, serta mengawal forum tetap berlangsung tertib.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menyetujui sebagian tuntutan kelompok tersebut sebagai langkah kompromi sementara agar rapat tidak berubah menjadi kericuhan.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menunda pengambilan keputusan rapat sambil berkoordinasi dengan pimpinan dan aparat keamanan guna mengantisipasi ancaman pengerahan massa.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Mencatat seluruh tuntutan kelompok tersebut dalam notulen rapat sebagai bagian dari aspirasi peserta untuk diteruskan ke pimpinan.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Membubarkan forum seketika dan meninggalkan ruangan karena merasa tidak aman menghadapi tekanan kelompok tersebut.",
+          "score": 1,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — menolak segala bentuk perilaku kekerasan/ancaman dan pemaksaan kehendak atas keyakinan kelompok tertentu, serta menjaga prinsip konstitusional.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi C (Skor 4):\nOpsi C (Skor 4) mengutamakan mitigasi keamanan dengan menunda keputusan dan berkoordinasi dengan aparat, namun belum menyatakan sikap prinsipil di forum bahwa intimidasi serta diskriminasi fasilitas publik tidak dapat dibenarkan. Opsi A (Skor 5) memadukan ketegasan prinsip tanpa kekerasan, ketenangan fasilitator, dan penjagaan ketertiban musyawarah.\n\nGradasi skor: A (5: tolak ancaman & pemaksaan + tegaskan prinsip keadilan konstitusi) > C (4: tunda keputusan + koordinasi keamanan) > D (3: catat tuntutan eksklusif seperti aspirasi biasa) > B (2: berkompromi pada diskriminasi) > E (1: meninggalkan forum tanpa kendali).",
+      "source_ref": "Generated-2026 (TKP Anti Radikalisme — Menolak Ancaman Kekerasan & Pemaksaan Kehendak) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-042",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Saat mendampingi program pembinaan pemuda mitra instansi, Anda mendapati salah seorang anggota mulai mengajak rekan sebayanya mengikuti pertemuan tertutup yang membenarkan aksi perusakan fasilitas pemerintah sebagai cara menyuarakan protes. Tindakan Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Memanggil anggota tersebut secara langsung dan memberikan teguran keras agar ia berhenti menyebarkan ajakan kekerasan di dalam program binaan.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Segera mencegah penyebaran ajakan kekerasan tersebut secara bijak, membekali para pemuda pemahaman tentang penyampaian aspirasi yang damai dan sah menurut hukum, serta melaporkan temuan indikasi radikalisme kepada pimpinan instansi dan pihak berwenang untuk penanganan pembinaan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menganggap hal itu sebatas ekspresi kritik anak muda selama belum ada fasilitas pemerintah yang benar-benar dirusak di lapangan.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membekukan sementara jadwal kegiatan pembinaan pemuda sambil mencari kebenaran kabar tentang pertemuan tertutup tersebut.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menasihati beberapa pemuda terdekat secara diam-diam agar menolak ajakan itu tanpa perlu menegur pihak yang mengajak.",
+          "score": 2,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — deteksi dini dan pencegahan ajakan perilaku kekerasan/perusakan, edukasi penyaluran aspirasi damai, serta pelaporan berjenjang.\n\nMengapa Opsi B (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) telah berani menegur penyebar ajakan kekerasan secara langsung, tetapi belum membentengi pemuda lain melalui edukasi penyampaian aspirasi damai maupun melaporkan ke pihak berwenang untuk mitigasi lanjutan. Opsi B (Skor 5) mencakup pencegahan, edukasi ideologi damai, dan koordinasi kelembagaan secara menyeluruh.\n\nGradasi skor: B (5: cegah bijak + edukasi jalur damai + lapor berwenang) > A (4: tegur langsung pelaku) > D (3: bekukan kegiatan sementara) > E (2: nasihat sembunyi-sembunyi) > C (1: meremehkan ajakan kekerasan).",
+      "source_ref": "Generated-2026 (TKP Anti Radikalisme — Pencegahan Radikalisme di Komunitas Pemuda) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TKP-P1-043",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Memasuki masa pasca-pemilihan umum, suasana kerja di kantor sempat memanas karena perbedaan pandangan politik membuat beberapa rekan kerja saling melabeli kelompok lain dengan cap ekstrem yang dapat memecah belah persatuan. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengalihkan pembicaraan ke topik pekerjaan setiap kali obrolan mengenai pilihan politik mulai terdengar di ruang kerja.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti pandangan politik yang didukung pimpinan langsung demi menjaga kelancaran komunikasi dan posisi kerja di unit.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menjadi penyejuk yang bijak dengan mengajak rekan menghormati perbedaan pilihan politik yang sah dalam demokrasi, menolak pelabelan ekstrem yang memecah belah, serta mengembalikan fokus bersama pada netralitas ASN dan persatuan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan kepada salah satu kelompok bahwa pilihan politik mereka memang lebih berisiko memicu perpecahan di lingkungan kantor.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Menjaga sikap netral secara pribadi dan menolak ikut melabeli rekan kerja lain walaupun diajak oleh teman dekat.",
+          "score": 4,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — menerima perbedaan pandangan politik yang tidak bertentangan dengan ideologi bangsa, menolak stigmatisasi ekstrem, dan merawat persatuan.\n\nMengapa Opsi C (Skor 5) lebih baik daripada Opsi E (Skor 4):\nOpsi E (Skor 4) sudah menjaga netralitas diri sendiri dengan baik, sedangkan Opsi C (Skor 5) berperan aktif sebagai agen perekat persatuan di ruang kerja—meredam pelabelan ekstrem secara bijak serta mengingatkan kembali kedudukan netral ASN dan nilai demokrasi Pancasila.\n\nGradasi skor: C (5: penyejuk aktif + hargai beda pilihan sah + tolak pelabelan ekstrem) > E (4: jaga netralitas pribadi) > A (3: alihkan topik tanpa meluruskan sikap) > D (2: memihak dan menyalahkan) > B (1: melanggar netralitas ASN).",
+      "source_ref": "Generated-2026 (TKP Anti Radikalisme — Menerima Perbedaan Pandangan Politik Secara Bijak) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TKP-P1-044",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Anda mendapati informasi valid bahwa seorang pegawai berprestasi di divisi lain yang kesehariannya sangat santun ternyata mengelola akun media sosial anonim yang rutin menyebarkan ujaran kebencian SARA serta membenarkan aksi kekerasan terhadap kelompok tertentu. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Berdiskusi dengan beberapa rekan senior yang Anda percaya terlebih dahulu untuk memastikan apakah temuan tersebut aman untuk dilaporkan.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Menegur pegawai tersebut secara empat mata agar segera menghapus akun anonimnya sebelum diketahui pimpinan dan merusak kariernya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Mengirim pesan peringatan secara anonim pula ke akun media sosial tersebut supaya pengelolanya merasa diawasi dan berhenti.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tetap objektif tanpa terpengaruh pencitraan kinerja hariannya, mendokumentasikan bukti temuan secara bertanggung jawab tanpa main hakim sendiri, dan melaporkannya melalui jalur resmi kepada pimpinan atau unit kepatuhan internal berwenang guna mencegah bahaya radikalisme ASN.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tidak mencampuri persoalan tersebut karena kinerja profesionalnya di kantor sangat baik dan aktivitas media sosial berada di luar jam dinas.",
+          "score": 1,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — kewaspadaan objektif terhadap penyebaran kebencian dan pembenaran kekerasan, tidak main hakim sendiri, serta pelaporan melalui jalur resmi yang berwenang.\n\nMengapa Opsi D (Skor 5) lebih baik daripada Opsi B (Skor 4):\nOpsi B (Skor 4) bermaksud menghentikan tindakan secara persuasif, tetapi penyebaran ujaran kebencian SARA dan pembenaran kekerasan oleh ASN merupakan pelanggaran berat ideologi dan disiplin yang wajib ditangani pejabat berwenang agar tidak sekadar bersembunyi lebih dalam. Opsi D (Skor 5) menjamin penanganan berbasis bukti melalui mekanisme resmi.\n\nGradasi skor: D (5: objektif + kumpulkan bukti sah + lapor jalur resmi berwenang) > B (4: tegur pribadi) > A (3: berpotensi menyebarkan rumor sebelum melapor) > C (2: main kucing-kucingan anonim) > E (1: abai terhadap ancaman radikalisme).",
+      "source_ref": "Generated-2026 (HOTS TKP Anti Radikalisme — Penanganan Indikasi Radikalisme Terselubung) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TKP-P1-045",
+      "subtest": "TKP",
+      "topic_group": null,
+      "sub_materi": "Anti Radikalisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tkp",
+      "question_text": "Di lingkungan tempat tinggal Anda, muncul penolakan keras dari sekelompok warga terhadap rencana pembukaan pos pelayanan masyarakat terpadu semata-mata karena pengurusnya berasal dari kelompok keyakinan dan aliran sosial yang berbeda, bahkan beredar seruan untuk membubarkan rencana itu secara paksa. Sikap Anda adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan pendapat secara sopan di forum RT bahwa pos pelayanan tersebut bermanfaat bagi semua warga tanpa membedakan latar belakang pengurusnya.",
+          "score": 4,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti sikap sebagian besar warga yang menolak demi menjaga hubungan baik Anda dengan tetangga sekitar.",
+          "score": 1,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan rencana pembubaran paksa tersebut langsung kepada pihak kelurahan tanpa ikut berbicara di tingkat warga supaya posisi Anda aman.",
+          "score": 3,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Memilih bersikap pasif dengan tidak ikut menandatangani surat penolakan maupun menyatakan dukungan terhadap pembukaan pos tersebut.",
+          "score": 2,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Bersikap bijak dan aktif mendorong penyelesaian melalui musyawarah damai bersama tokoh masyarakat serta perangkat setempat, menolak tegas segala bentuk intimidasi dan pembubaran paksa, serta mengajak warga menerima perbedaan yang sah dalam bingkai konstitusi demi kepentingan umum.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Indikator kompetensi: Anti Radikalisme — menolak segala bentuk perilaku kekerasan/pembubaran paksa atas dasar keyakinan pribadi serta membangun penerimaan atas perbedaan yang sah demi harmoni bersama.\n\nMengapa Opsi E (Skor 5) lebih baik daripada Opsi A (Skor 4):\nOpsi A (Skor 4) telah menyuarakan sikap inklusif dengan santun dalam rapat RT, namun belum mengantisipasi ancaman aksi pembubaran paksa secara terstruktur. Opsi E (Skor 5) menggabungkan musyawarah damai bersama tokoh dan perangkat resmi, penolakan tegas terhadap intimidasi, serta penguatan kesadaran konstitusional.\n\nGradasi skor: E (5: musyawarah damai + tolak intimidasi paksa + tegakkan konstitusi) > A (4: suarakan toleransi di forum RT) > C (3: lapor atas tanpa keterlibatan sosial) > D (2: apatis di tengah ancaman intoleransi) > B (1: ikut mendukung penolakan intoleran).",
+      "source_ref": "Generated-2026 (HOTS TKP Anti Radikalisme — Mencegah Intimidasi Sosial Berbasis Keyakinan) — Tingkat: HOTS"
+    }
+  ]
+}

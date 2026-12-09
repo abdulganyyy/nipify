@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PROTECTED_PATHS = ["/dashboard"];
+const PROTECTED_PATHS = ["/dashboard", "/belajar"];
 const AUTH_PATHS = ["/login", "/register"];
 
 function matchesPrefix(pathname: string, prefixes: string[]) {

@@ -1,0 +1,1581 @@
+{
+  "schema_version": "1.0",
+  "batch_name": "skd-2026-paket-1-tiu",
+  "questions": [
+    {
+      "external_code": "TIU-P1-001",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analogi Verbal",
+      "is_official_2026": false,
+      "package_tag": "paket-1-tiu",
+      "question_text": "STETOSKOP : DOKTER = ... : ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasien : Perawat",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Guru : Kapur",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kompas : Nakhoda",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Rumah sakit : Apoteker",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Obat : Resep",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Identifikasi pola hubungan ruas kiri:\nHubungan antara STETOSKOP dan DOKTER adalah hubungan ALAT KERJA dan PROFESI PENGGUNANYA. Stetoskop adalah alat kerja utama yang digunakan oleh dokter.\n\nLangkah 2 — Pastikan arah hubungan searah (Alat → Profesi):\n- Opsi A (Pasien : Perawat): objek yang dirawat : profesi (salah hubungan).\n- Opsi B (Guru : Kapur): profesi : alat (arah hubungannya terbalik!).\n- Opsi C (Kompas : Nakhoda): Kompas adalah alat kerja utama yang digunakan oleh nakhoda untuk menentukan arah pelayaran. Pola dan arahnya sama persis (Alat → Profesi).\n- Opsi D (Rumah sakit : Apoteker): tempat kerja : profesi.\n- Opsi E (Obat : Resep): benda : dokumen pemberian.\n\nJadi, jawaban yang tepat adalah C.",
+      "source_ref": "Kurasi Materi TIU Analogi Verbal ([277] hal. 1–7 & TIU - ANALOGI) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-002",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analogi Verbal",
+      "is_official_2026": false,
+      "package_tag": "paket-1-tiu",
+      "question_text": "CUACA : METEOROLOGI = ... : ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Gunung berapi : Vulkanologi",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Geologi : Batuan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Penyakit : Apotek",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Bintang : Teleskop",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Fosil : Sejarawan",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Identifikasi pola hubungan ruas kiri:\nCUACA adalah objek kajian yang dipelajari dalam cabang ilmu METEOROLOGI (Objek Kajian → Cabang Ilmu).\n\nLangkah 2 — Uji setiap opsi dengan kalimat penghubung '... dipelajari dalam cabang ilmu ...':\n- Opsi A: GUNUNG BERAPI dipelajari dalam cabang ilmu VULKANOLOGI. Tepat dan searah!\n- Opsi B: Geologi : Batuan arahnya terbalik (Cabang Ilmu → Objek Kajian).\n- Opsi C: Apotek adalah tempat penyediaan obat, bukan ilmu tentang penyakit (ilmunya adalah patologi).\n- Opsi D: Teleskop adalah alat pengamat bintang, bukan ilmu (ilmunya adalah astronomi).\n- Opsi E: Sejarawan adalah pelaku/profesi, bukan cabang ilmu.\n\nJadi, jawaban yang tepat adalah A.",
+      "source_ref": "Kurasi Materi TIU Analogi Verbal ([277] hal. 15 & 22) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-003",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analogi Verbal",
+      "is_official_2026": false,
+      "package_tag": "paket-1-tiu",
+      "question_text": "RETAK : PECAH = ... : ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hangat : Dingin",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Banjir : Gerimis",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Hancur : Utuh",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Kering : Basah",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Bengkok : Patah",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Identifikasi pola hubungan ruas kiri:\nRETAK adalah kondisi kerusakan ringan/awal sebelum menjadi PECAH (Kerusakan Awal → Kerusakan Lebih Parah).\n\nLangkah 2 — Uji setiap opsi:\n- Opsi A (Hangat : Dingin), C (Hancur : Utuh), dan D (Kering : Basah) adalah hubungan lawan kata (antonim), bukan tahapan kerusakan.\n- Opsi B (Banjir : Gerimis) arahnya terbalik dan bukan urutan kerusakan benda yang sama.\n- Opsi E (Bengkok : Patah): BENGKOK adalah kondisi kerusakan ringan/awal sebelum menjadi PATAH. Pola dan tingkat intensitasnya sejajar.\n\nJadi, jawaban yang tepat adalah E.",
+      "source_ref": "Kurasi Materi TIU Analogi Verbal (TIU - ANALOGI soal 99) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-004",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analogi Verbal",
+      "is_official_2026": false,
+      "package_tag": "paket-1-tiu",
+      "question_text": "PENA : TINTA : KERTAS = ... : ... : ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Mobil : Jalan : Bensin",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Kuas : Cat : Dinding",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kapur : Penghapus : Papan tulis",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Sendok : Garpu : Piring",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Kompor : Wajan : Api",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Identifikasi pola hubungan tiga kata di ruas kiri:\nPENA (alat) membutuhkan TINTA (bahan cairan yang dioleskan/ditorehkan) untuk menulis di atas KERTAS (permukaan/media). Polanya adalah: Alat → Bahan → Media Permukaan.\n\nLangkah 2 — Uji masing-masing opsi dengan pola yang sama:\n- Opsi A: Mobil (alat) : Jalan (media) : Bensin (bahan) → urutannya tertukar antara media dan bahan.\n- Opsi B: KUAS (alat) membutuhkan CAT (bahan cairan yang dioleskan) untuk mengecat pada DINDING (permukaan/media). Tepat dan searah!\n- Opsi C: Penghapus bukan bahan yang dipakai oleh kapur, melainkan alat pembersih.\n- Opsi D: Sendok dan garpu adalah dua alat makan sejajar.\n- Opsi E: Wajan adalah wadah masak dan api adalah sumber panas, tidak mengikuti urutan Alat → Bahan → Media.\n\nJadi, jawaban yang tepat adalah B.",
+      "source_ref": "Kurasi Materi TIU Analogi Verbal ([277] hal. 4 & TIU - ANALOGI soal 82) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-005",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analogi Verbal",
+      "is_official_2026": false,
+      "package_tag": "paket-1-tiu",
+      "question_text": "... berhubungan dengan SUHU, sebagaimana BAROMETER berhubungan dengan ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Derajat — Udara",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Higrometer — Kelembapan",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Anemometer — Angin",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Termometer — Tekanan udara",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Kalorimeter — Curah hujan",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Pahami struktur kalimat analogi rumpang dua sisi:\nFormat '[Kata 1] berhubungan dengan SUHU, sebagaimana BAROMETER berhubungan dengan [Kata 2]' menuntut hubungan yang sama pada kedua sisi.\n\nLangkah 2 — Tentukan fungsi BAROMETER di ruas kanan:\nBAROMETER adalah ALAT UKUR untuk mengukur TEKANAN UDARA (Alat Ukur → Besaran yang Diukur).\n\nLangkah 3 — Terapkan hubungan yang sama pada ruas kiri:\nAlat ukur untuk mengukur SUHU adalah TERMOMETER.\n\nLangkah 4 — Verifikasi opsi lain:\n- Derajat adalah satuan ukur suhu, bukan alat ukurnya.\n- Higrometer adalah alat ukur kelembapan udara.\n- Anemometer adalah alat ukur kecepatan angin.\n- Kalorimeter mengukur kalor/panas reaksi, sedangkan curah hujan diukur dengan ombrometer/penakar hujan.\n\nJadi, pasangan yang paling tepat adalah Termometer — Tekanan udara (Opsi D).",
+      "source_ref": "Generated-2026 (HOTS TIU Analogi Verbal — Kalimat Rumpang Ganda) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-006",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Semua pegawai di Instansi X wajib mengikuti pelatihan keamanan data.\nSebagian pegawai di Instansi X adalah tenaga analis kebijakan.\nSimpulan yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua tenaga analis kebijakan wajib mengikuti pelatihan keamanan data.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pegawai di Instansi X adalah tenaga analis kebijakan yang wajib mengikuti pelatihan keamanan data.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Sebagian tenaga analis kebijakan di Instansi X tidak wajib mengikuti pelatihan keamanan data.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Semua pegawai yang mengikuti pelatihan keamanan data adalah tenaga analis kebijakan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tenaga analis kebijakan yang tidak mengikuti pelatihan keamanan data adalah pegawai Instansi X.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Kenali jenis premis:\n- Premis 1 (Umum/Universal): Semua pegawai Instansi X → wajib ikut pelatihan keamanan data.\n- Premis 2 (Partikular/Sebagian): Sebagian pegawai Instansi X → tenaga analis kebijakan.\n\nLangkah 2 — Terapkan aturan kuantor:\nJika ada satu premis umum dan satu premis partikular ('sebagian'), maka kesimpulan yang sah harus berbentuk partikular ('sebagian').\n\nLangkah 3 — Tarik kesimpulan logis:\nKarena semua pegawai Instansi X tanpa terkecuali wajib ikut pelatihan, maka sebagian pegawai Instansi X yang merupakan tenaga analis kebijakan pasti juga wajib mengikuti pelatihan keamanan data.\n\nMengapa opsi lain salah:\n- Opsi A keliru karena membicarakan 'semua tenaga analis kebijakan' secara umum (bisa saja ada analis kebijakan dari instansi lain).\n- Opsi C dan E bertentangan langsung dengan Premis 1.\n- Opsi D membalik pernyataan 'Semua A adalah B' menjadi 'Semua B adalah A' (tidak sah dalam logika).\n\nJadi, jawaban yang tepat adalah B.",
+      "source_ref": "Kurasi Materi TIU Verbal Silogisme ([277] hal. 27–28 & Peringkat 1 hal. 43) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-007",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Jika berkas pendaftaran lengkap, maka pelamar lolos seleksi administrasi.\nJika pelamar lolos seleksi administrasi, maka pelamar berhak mencetak kartu ujian CAT.\nRaka tidak berhak mencetak kartu ujian CAT.\nSimpulan yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Raka lolos seleksi administrasi, tetapi lupa mencetak kartu ujian.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Berkas pendaftaran Raka lengkap, namun kuota ujian sudah penuh.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Raka tetap dapat mengikuti ujian CAT meskipun tidak mencetak kartu ujian.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Berkas pendaftaran Raka tidak lengkap.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Pelamar yang tidak berhak mencetak kartu ujian pasti tidak mendaftar seleksi.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Ubah pernyataan ke dalam simbol logika:\nMisalkan:\n- p = berkas pendaftaran lengkap\n- q = lolos seleksi administrasi\n- r = berhak mencetak kartu ujian CAT\n\nPremis 1: p → q\nPremis 2: q → r\nPremis 3: ~r (Raka tidak berhak mencetak kartu ujian CAT)\n\nLangkah 2 — Gunakan Silogisme Hipotetis (gabungkan Premis 1 dan 2):\nDari p → q dan q → r, diperoleh kesimpulan sementara: p → r (Jika berkas lengkap, maka berhak mencetak kartu ujian CAT).\n\nLangkah 3 — Gunakan Modus Tollens (gabungkan p → r dengan Premis 3):\n- p → r\n- ~r\nKesimpulan sah: ~p (Berkas pendaftaran Raka tidak lengkap).\n\nMengapa opsi lain salah: Opsi A dan B bertentangan dengan fakta logis (~q dan ~p), sedangkan opsi C dan E menambahkan asumsi di luar informasi premis.\n\nJadi, jawaban yang tepat adalah D.",
+      "source_ref": "Kurasi Materi TIU Verbal Silogisme ([277] hal. 25–26 & 29) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-008",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Semua peserta yang dinyatakan lulus SKD memenuhi nilai ambang batas dan masuk peringkat tiga kali jumlah formasi.\nBudi memenuhi nilai ambang batas, tetapi tidak masuk peringkat tiga kali jumlah formasi.\nSimpulan yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Budi tidak dinyatakan lulus SKD meskipun memenuhi nilai ambang batas.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Budi dinyatakan lulus SKD karena sudah memenuhi nilai ambang batas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Budi tetap berhak mengikuti tahap seleksi berikutnya tanpa peringkat formasi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Semua peserta yang memenuhi nilai ambang batas pasti lulus SKD.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Budi tidak memenuhi nilai ambang batas dan tidak masuk peringkat tiga kali jumlah formasi.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Perhatikan kata hubung syarat ('dan'):\nUntuk dinyatakan lulus SKD, peserta harus memenuhi DUA syarat sekaligus:\n(1) memenuhi nilai ambang batas, DAN\n(2) masuk peringkat tiga kali jumlah formasi.\n\nDalam logika: Lulus → (Syarat 1 ∧ Syarat 2).\n\nLangkah 2 — Gunakan prinsip ingkaran konjungsi (kontraposisi):\nJika SALAH SATU syarat saja tidak terpenuhi (~Syarat 1 ∨ ~Syarat 2), maka akibatnya tidak terpenuhi (~Lulus).\n\nLangkah 3 — Evaluasi kondisi Budi:\nBudi memenuhi Syarat 1 (nilai ambang batas), tetapi TIDAK memenuhi Syarat 2 (peringkat). Karena syaratnya memakai kata 'dan', Budi tidak dinyatakan lulus SKD.\n\nMengapa opsi E salah: Opsi E menyebut Budi tidak memenuhi nilai ambang batas, padahal soal menyatakan Budi memenuhi nilai ambang batas.\n\nJadi, jawaban yang tepat adalah A.",
+      "source_ref": "Kurasi Materi TIU Verbal Silogisme ([277] hal. 28 & 47) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-009",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Jika jaringan server pusat mengalami gangguan, maka layanan pendaftaran daring dihentikan sementara atau dialihkan ke server cadangan.\nTernyata layanan pendaftaran daring tidak dihentikan sementara dan tidak dialihkan ke server cadangan.\nSimpulan yang paling tepat adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Jaringan server pusat mengalami gangguan ringan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Layanan pendaftaran daring hanya dibuka untuk pengguna server cadangan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Server cadangan mengalami kerusakan sehingga tidak dapat digunakan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Jaringan server pusat mengalami gangguan, tetapi teknisi berhasil mengatasinya.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Jaringan server pusat tidak mengalami gangguan.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Ubah premis menjadi simbol logika:\nMisalkan:\n- p = jaringan server pusat mengalami gangguan\n- q = layanan dihentikan sementara\n- r = layanan dialihkan ke server cadangan\n\nPremis 1: p → (q ∨ r)   [kata hubung 'atau']\nPremis 2: ~q ∧ ~r       [tidak q DAN tidak r]\n\nLangkah 2 — Terapkan Hukum De Morgan pada Premis 2:\nIngkaran dari (q ∨ r) adalah (~q ∧ ~r).\nArtinya, Premis 2 (~q ∧ ~r) persis merupakan ingkaran dari keseluruhan akibat (q ∨ r), yaitu ~(q ∨ r).\n\nLangkah 3 — Terapkan Modus Tollens:\n- Premis 1: p → (q ∨ r)\n- Premis 2: ~(q ∨ r)\nKesimpulan sah: ~p, yaitu 'Jaringan server pusat tidak mengalami gangguan.'\n\nMengapa opsi C salah: Kerusakan server cadangan adalah asumsi tambahan di luar informasi premis.\n\nJadi, jawaban yang tepat adalah E.",
+      "source_ref": "Generated-2026 (TIU Verbal Silogisme — Hukum De Morgan & Modus Tollens) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-010",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Silogisme",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Semua arsiparis yang tersertifikasi memahami tata naskah dinas elektronik.\nSebagian pegawai di bagian umum adalah arsiparis yang tersertifikasi.\nTidak ada pegawai yang memahami tata naskah dinas elektronik melakukan pengarsipan secara manual.\nSimpulan yang paling tepat dan pasti benar adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua pegawai di bagian umum tidak melakukan pengarsipan secara manual.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Semua pegawai di bagian umum memahami tata naskah dinas elektronik.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Sebagian pegawai di bagian umum tidak melakukan pengarsipan secara manual.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Pegawai yang melakukan pengarsipan secara manual pasti bekerja di bagian umum.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Sebagian arsiparis yang tersertifikasi masih melakukan pengarsipan secara manual.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Gabungkan Premis 1 dan Premis 3:\n- Premis 1: Semua arsiparis tersertifikasi → memahami tata naskah dinas elektronik.\n- Premis 3: Semua yang memahami tata naskah dinas elektronik → TIDAK melakukan pengarsipan manual.\nKesimpulan 1: Semua arsiparis tersertifikasi TIDAK melakukan pengarsipan manual.\n\nLangkah 2 — Gabungkan dengan Premis 2:\n- Premis 2: Sebagian pegawai bagian umum adalah arsiparis tersertifikasi.\nKarena terdapat kuantor partikular ('sebagian'), kesimpulan yang dijamin pasti benar juga harus memakai 'sebagian':\nSebagian pegawai di bagian umum adalah arsiparis tersertifikasi, sehingga sebagian pegawai di bagian umum tersebut TIDAK melakukan pengarsipan secara manual.\n\nMengapa opsi A dan B salah: Premis 2 hanya menyebut 'sebagian' pegawai bagian umum, bukan seluruhnya. Kita tidak tahu apakah pegawai bagian umum lainnya juga bukan arsiparis yang mungkin masih mengarsip manual.\nMengapa opsi D salah: Tidak ada informasi tentang unit kerja selain bagian umum.\nMengapa opsi E salah: Bertentangan dengan Kesimpulan 1.\n\nJadi, jawaban yang tepat adalah C.",
+      "source_ref": "Generated-2026 (HOTS TIU Verbal Silogisme — Rantai Kuantor 3 Premis) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-011",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analitis",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Lima peserta pelatihan—Andi, Bima, Citra, Dewi, dan Eka—memperoleh nilai evaluasi yang berbeda-beda dengan keterangan berikut:\n1) Nilai Citra lebih tinggi daripada nilai Andi, tetapi lebih rendah daripada nilai Bima.\n2) Nilai Dewi lebih tinggi daripada nilai Bima.\n3) Nilai Eka berada tepat di antara nilai Andi dan nilai Citra.\n\nUrutan peserta dari yang memperoleh nilai tertinggi ke nilai terendah adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Dewi, Bima, Eka, Citra, Andi",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Bima, Dewi, Citra, Eka, Andi",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Dewi, Citra, Bima, Eka, Andi",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Andi, Eka, Citra, Bima, Dewi",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Dewi, Bima, Citra, Eka, Andi",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Terjemahkan setiap syarat menjadi simbol pertidaksamaan (> berarti lebih tinggi):\n1) Citra > Andi dan Citra < Bima  →  Bima > Citra > Andi\n2) Dewi > Bima\n3) Eka di antara Andi dan Citra  →  Citra > Eka > Andi\n\nLangkah 2 — Gabungkan semua urutan:\n- Gabungkan (1) dan (2): Dewi > Bima > Citra > Andi\n- Sisipkan (3) di antara Citra dan Andi: Dewi > Bima > Citra > Eka > Andi\n\nLangkah 3 — Cek permintaan soal:\nSoal menanyakan urutan dari TERTINGGI ke TERENDAH, yaitu: Dewi, Bima, Citra, Eka, Andi.\n(Hati-hati pada Opsi D, karena urutannya terbalik dari terendah ke tertinggi!)\n\nJadi, jawaban yang tepat adalah E.",
+      "source_ref": "Kurasi Materi TIU Verbal Analitis ([277] hal. 66–67 & Peringkat 1 hal. 44) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-012",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analitis",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Lima tim unit kerja (P, Q, R, S, dan T) akan memaparkan laporan kinerja secara bergantian pada urutan ke-1 hingga ke-5 dengan ketentuan berikut:\n1) Tim Q harus tampil tepat sebelum Tim S.\n2) Tim R tidak boleh tampil pada urutan pertama maupun urutan terakhir.\n3) Tim P harus tampil lebih awal daripada Tim T, dan di antara keduanya tepat ada satu tim lain yang tampil.\n4) Tim T tampil pada urutan ke-5.\n\nBerdasarkan ketentuan tersebut, tim yang tampil pada urutan ke-2 dan ke-4 secara berturut-turut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tim Q dan Tim R",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Tim P dan Tim R",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Tim S dan Tim R",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Tim S dan Tim P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Tim R dan Tim S",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Buat 5 slot urutan (1, 2, 3, 4, 5) dan masukkan syarat yang sudah pasti:\n- Syarat (4): Tim T berada di urutan ke-5.\n  Slot: [1: _ ] [2: _ ] [3: _ ] [4: _ ] [5: T]\n\nLangkah 2 — Gunakan syarat (3):\nTim P lebih awal dari T dan tepat ada 1 tim di antara keduanya. Karena T di posisi 5, maka P wajib di posisi 3 (tersisa posisi 4 di antaranya).\n  Slot: [1: _ ] [2: _ ] [3: P ] [4: _ ] [5: T]\n\nLangkah 3 — Gunakan syarat (1):\nTim Q tepat sebelum Tim S, artinya blok [Q, S] harus menempati 2 kursi bersebelahan. Dari slot tersisa (1, 2, dan 4), hanya posisi (1, 2) yang bersebelahan!\nMaka posisi 1 = Q dan posisi 2 = S.\n  Slot: [1: Q ] [2: S ] [3: P ] [4: _ ] [5: T]\n\nLangkah 4 — Isi slot tersisa dan cek syarat (2):\nSisa tim adalah R untuk posisi ke-4. Posisi ke-4 bukan urutan pertama atau terakhir, sehingga syarat (2) terpenuhi.\nUrutan lengkap yang unik: 1: Q, 2: S, 3: P, 4: R, 5: T.\n\nJadi, urutan ke-2 dan ke-4 berturut-turut adalah Tim S dan Tim R (Opsi C).",
+      "source_ref": "Generated-2026 (TIU Verbal Analitis — Penjadwalan Linier) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-013",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analitis",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Enam peserta rapat—F, G, H, I, J, dan K—duduk mengelilingi sebuah meja bundar yang memiliki enam kursi berjarak sama dengan aturan sebagai berikut:\n1) F duduk tepat berhadapan dengan I.\n2) G duduk tepat di sebelah F.\n3) H duduk tepat di antara I dan K.\n4) J tidak duduk bersebelahan dengan F.\n\nBerdasarkan posisi duduk tersebut, pernyataan yang PASTI BENAR adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "J duduk tepat berhadapan dengan G.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "K duduk tepat di antara G dan I.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "H duduk bersebelahan dengan F.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "G duduk tepat berhadapan dengan H, dan J duduk di antara I dan G.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "F duduk tepat di antara G dan J.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Gambarkan 6 kursi melingkar bernomor 1 s.d. 6 berurutan searah jarum jam (kursi berhadapan adalah 1–4, 2–5, dan 3–6):\n- Letakkan F di kursi 1. Sesuai syarat (1), I duduk tepat di hadapan F, maka I di kursi 4.\n\nLangkah 2 — Terapkan syarat (2):\nG duduk di sebelah F (kursi 1), sehingga ada dua kemungkinan simetris: G di kursi 2 atau G di kursi 6.\nMari uji salah satu (misal G = 2):\n- Kursi terisi: 1=F, 2=G, 4=I. Sisa kursi: 3, 5, 6 untuk H, J, K.\n- Syarat (3): H duduk tepat di antara I(4) dan K. Artinya H harus bersebelahan dengan I(4), sehingga H hanya mungkin di kursi 3 atau 5.\n  * Jika H = 3, maka K harus di kursi 2 — tidak mungkin karena kursi 2 sudah diisi G.\n  * Maka H wajib di kursi 5, dan K di kursi 6!\n- Kursi tersisa untuk J adalah kursi 3.\n- Cek syarat (4): J(3) tidak bersebelahan dengan F(1) — terpenuhi!\nSusunan 1: F(1) - G(2) - J(3) - I(4) - H(5) - K(6).\n\nLangkah 3 — Cek kemungkinan cerminnya (jika G = 6):\nDengan logika yang sama, H di kursi 3, K di kursi 2, dan J di kursi 5.\nSusunan 2: F(1) - K(2) - H(3) - I(4) - J(5) - G(6).\n\nLangkah 4 — Cari pernyataan yang benar di KEDUA susunan:\nPada Susunan 1 maupun Susunan 2:\n- Pasangan berhadapan selalu: (F–I), (G–H), dan (J–K).\n- J selalu berada tepat di antara I dan G!\n\nJadi, pernyataan yang pasti benar adalah Opsi D.",
+      "source_ref": "Generated-2026 (TIU Verbal Analitis — Posisi Meja Bundar) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-014",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analitis",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Sebuah instansi akan mengirim tepat 3 orang perwakilan dari 6 kandidat—Ayu, Bayu, Candra, Dini, Eko, dan Fajar—untuk mengikuti pelatihan nasional dengan syarat:\n1) Jika Ayu dipilih, maka Bayu harus dipilih.\n2) Candra dan Dini tidak boleh dipilih bersamaan dalam tim yang sama.\n3) Jika Eko dipilih, maka Fajar tidak boleh dipilih.\n4) Minimal salah satu dari Bayu atau Candra harus masuk dalam tim.\n\nApabila Eko dan Dini sudah dipastikan terpilih dalam tim, siapa satu orang lagi yang dapat melengkapi tim tersebut?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Bayu",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Ayu",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Candra",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Fajar",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Ayu atau Fajar",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Catat anggota yang sudah pasti terpilih:\nTim beranggotakan 3 orang, dan sudah terisi 2 orang: {Eko, Dini}. Kita hanya mencari 1 orang lagi dari sisa kandidat {Ayu, Bayu, Candra, Fajar}.\n\nLangkah 2 — Uji setiap kandidat tersisa terhadap keempat syarat:\n- Uji Ayu: Syarat (1) mewajibkan jika Ayu dipilih, Bayu juga harus dipilih. Jika keduanya masuk, tim menjadi 4 orang — melanggar kuota 3 orang. (Ayu gugur)\n- Uji Candra: Syarat (2) melarang Candra dan Dini dipilih bersamaan. Karena Dini sudah terpilih, Candra tidak boleh dipilih. (Candra gugur)\n- Uji Fajar: Syarat (3) melarang Fajar dipilih jika Eko dipilih. Karena Eko sudah terpilih, Fajar tidak boleh dipilih. (Fajar gugur)\n- Uji Bayu: Tim menjadi {Eko, Dini, Bayu}.\n  * Syarat (1): Ayu tidak dipilih, aman.\n  * Syarat (2): Candra tidak ikut bersama Dini, aman.\n  * Syarat (3): Fajar tidak ikut bersama Eko, aman.\n  * Syarat (4): Minimal salah satu dari Bayu/Candra terpilih — Bayu terpilih, aman!\n\nJadi, satu-satunya kandidat yang memenuhi seluruh syarat adalah Bayu (Opsi A).",
+      "source_ref": "Generated-2026 (TIU Verbal Analitis — Kombinasi Bersyarat) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-015",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Analitis",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Empat analis—Laras, Miko, Nando, dan Putri—mendapat jadwal piket layanan konsultasi publik dari hari Senin hingga Kamis (tepat 1 orang per hari) dengan dua jenis ruang, yaitu Ruang A dan Ruang B, memenuhi ketentuan berikut:\n1) Setiap jenis ruang digunakan tepat dua hari, dan Ruang B tidak digunakan pada dua hari yang berurutan.\n2) Nando bertugas pada hari Rabu di Ruang B.\n3) Laras bertugas lebih awal daripada Miko, dan keduanya menggunakan jenis ruang yang berbeda.\n4) Putri menggunakan Ruang A dan tidak bertugas pada hari Senin.\n5) Miko tidak bertugas pada hari Selasa.\n\nBerdasarkan seluruh ketentuan di atas, pasangan jadwal dan ruang layanan yang PASTI BENAR adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Putri bertugas pada hari Senin di Ruang A.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Laras bertugas pada hari Senin di Ruang B, sedangkan Miko bertugas pada hari Kamis di Ruang A.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Laras bertugas pada hari Selasa di Ruang A, sedangkan Putri bertugas pada hari Kamis di Ruang A.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Miko bertugas pada hari Kamis di Ruang B, sedangkan Nando bertugas pada hari Rabu di Ruang B.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Putri bertugas pada hari Kamis di Ruang B, sedangkan Laras bertugas pada hari Senin di Ruang A.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Kunci jadwal ruang terlebih dahulu menggunakan syarat (1) dan (2):\n- Syarat (2): Rabu = Nando di Ruang B.\n- Syarat (1): Ruang B dipakai tepat 2 hari dan TIDAK boleh berurutan. Karena Rabu sudah Ruang B, maka Selasa dan Kamis TIDAK boleh Ruang B. Satu-satunya hari tersisa untuk Ruang B kedua adalah Senin!\n- Akibatnya, dua hari Ruang A adalah Selasa dan Kamis.\nRingkasan ruang per hari:\n- Senin: Ruang B\n- Selasa: Ruang A\n- Rabu: Nando (Ruang B)\n- Kamis: Ruang A\n\nLangkah 2 — Tentukan posisi hari setiap analis:\n- Siapa yang bertugas pada hari Senin? Nando sudah di Rabu. Putri tidak boleh Senin (Syarat 4). Tersisa Laras atau Miko. Namun menurut Syarat (3), Laras harus lebih awal daripada Miko—sehingga tidak mungkin Miko di hari Senin! Jadi, Senin PASTI diisi oleh Laras (di Ruang B).\n- Tersisa dua hari (Selasa dan Kamis) untuk Miko dan Putri.\n- Syarat (5) menyatakan Miko tidak bertugas pada hari Selasa, maka Miko PASTI di hari Kamis (di Ruang A), dan Putri PASTI di hari Selasa (di Ruang A).\n\nLangkah 3 — Verifikasi semua syarat:\nJadwal lengkap: Senin = Laras (Ruang B), Selasa = Putri (Ruang A), Rabu = Nando (Ruang B), Kamis = Miko (Ruang A).\n- Syarat (3): Laras (Senin) lebih awal dari Miko (Kamis), dan ruang berbeda (Ruang B vs Ruang A) → Terpenuhi!\n- Syarat (4): Putri (Selasa) di Ruang A dan bukan Senin → Terpenuhi!\n\nJadi, pernyataan yang pasti benar adalah Opsi B.",
+      "source_ref": "Generated-2026 (HOTS TIU Verbal Analitis — Penjadwalan Multi-Variabel) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-016",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Berhitung",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Hasil dari (245 × 38) + (245 × 62) − 450 : 9 adalah ....",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "24.450",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "24.500",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "24.550",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "24.000",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "2.445",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Gunakan sifat distributif perkalian untuk menghitung (245 × 38) + (245 × 62) tanpa mengalikannya satu per satu:\nRumus singkat: (a × b) + (a × c) = a × (b + c)\n= 245 × (38 + 62)\n= 245 × 100\n= 24.500\n\nLangkah 2 — Dahulukan operasi pembagian sebelum pengurangan (aturan KABATAKU):\n450 : 9 = 50\n\nLangkah 3 — Kurangkan hasil Langkah 1 dengan Langkah 2:\n24.500 − 50 = 24.450.\n\nJadi, jawaban yang benar adalah 24.450 (Opsi A).",
+      "source_ref": "Generated-2026 (TIU Numerik Berhitung — Sifat Distributif & KABATAKU) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-017",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Berhitung",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Nilai dari 37,5% × 480 + 2/3 × 135 − 0,25 × 160 adalah ....",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "210",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "220",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "225",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "230",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "240",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Ubah persen dan desimal menjadi pecahan istimewa agar mudah dicoret:\n- Trik pecahan perdelapan: 12,5% = 1/8, maka 37,5% = 3 × 12,5% = 3/8\n- 0,25 = 1/4\n\nLangkah 2 — Hitung setiap suku perkalian:\n- Suku 1: (3/8) × 480 = 3 × (480 : 8) = 3 × 60 = 180\n- Suku 2: (2/3) × 135 = 2 × (135 : 3) = 2 × 45 = 90\n- Suku 3: (1/4) × 160 = 160 : 4 = 40\n\nLangkah 3 — Jumlahkan dan kurangkan hasilnya:\n180 + 90 − 40 = 270 − 40 = 230.\n\nJadi, jawaban yang benar adalah 230 (Opsi D).",
+      "source_ref": "Generated-2026 (TIU Numerik Berhitung — Pecahan Istimewa & Persentase) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-018",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Berhitung",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Jika a = 67 dan b = 33, maka nilai dari (a² − b²) / (a − b) + (a − b)² adalah ....",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1.190",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "1.256",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "1.290",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "1.356",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "3.400",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Sederhanakan bentuk aljabar terlebih dahulu sebelum memasukkan angka (jangan langsung mengkuadratkan 67²):\nRumus selisih dua kuadrat: a² − b² = (a + b)(a − b)\nMaka suku pertama menjadi:\n(a² − b²) / (a − b) = (a + b)(a − b) / (a − b) = a + b\n\nLangkah 2 — Substitusikan nilai a = 67 dan b = 33:\n- a + b = 67 + 33 = 100\n- (a − b)² = (67 − 33)² = 34² = 1.156\n  (Cara cepat menghitung 34²: (30 + 4)² = 900 + 240 + 16 = 1.156)\n\nLangkah 3 — Jumlahkan kedua hasil:\n100 + 1.156 = 1.256.\n\nJadi, jawaban yang benar adalah 1.256 (Opsi B).",
+      "source_ref": "Generated-2026 (TIU Numerik Berhitung — Faktorisasi Aljabar) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-019",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Berhitung",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Hasil dari √(2,25) + (1/2)⁻³ − 3² × (2/3) adalah ....",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "1,5",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "2,5",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "3,0",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "4,5",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "3,5",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Hitung masing-masing suku secara terpisah:\n- Akar desimal: √(2,25) = √(225/100) = 15/10 = 1,5 (ingat 15² = 225)\n- Pangkat negatif: Rumus (a/b)⁻ⁿ = (b/a)ⁿ, sehingga (1/2)⁻³ = (2/1)³ = 2³ = 8\n- Perkalian berpangkat: 3² × (2/3) = 9 × (2/3) = 18/3 = 6\n\nLangkah 2 — Gabungkan sesuai urutan operasi:\n1,5 + 8 − 6 = 9,5 − 6 = 3,5.\n\nJadi, jawaban yang benar adalah 3,5 (Opsi E).",
+      "source_ref": "Generated-2026 (TIU Numerik Berhitung — Akar Desimal & Eksponen Negatif) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-020",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Berhitung",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Diketahui p = (0,625 × 64 + 12,5% × 96) / (15² − 13²). Nilai dari 25% × (p × 42) adalah ....",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8,75",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "9,25",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "9,75",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "10,50",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "13,00",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Hitung pembilang dari p memakai pecahan istimewa perdelapan:\n- 0,625 = 5/8, sehingga 5/8 × 64 = 5 × 8 = 40\n- 12,5% = 1/8, sehingga 1/8 × 96 = 12\n- Pembilang = 40 + 12 = 52\n\nLangkah 2 — Hitung penyebut dari p memakai rumus selisih kuadrat a² − b² = (a + b)(a − b):\n- 15² − 13² = (15 + 13)(15 − 13) = 28 × 2 = 56\n\nLangkah 3 — Sederhanakan nilai p:\np = 52 / 56 = 13 / 14 (dibagi 4)\n\nLangkah 4 — Hitung nilai yang ditanyakan (ubah 25% = 1/4):\n25% × (p × 42) = (1/4) × (13/14 × 42)\nCoret 42 : 14 = 3, sehingga:\n= (1/4) × (13 × 3) = 39 / 4 = 9,75.\n\nJadi, jawaban yang benar adalah 9,75 (Opsi C).",
+      "source_ref": "Generated-2026 (HOTS TIU Numerik Berhitung — Pecahan & Faktorisasi Kuadrat) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-021",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Tentukan dua angka berikutnya pada deret berikut:\n4, 8, 11, 22, 25, 50, 53, ..., ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "103, 106",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "106, 109",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "106, 212",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "108, 111",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "109, 218",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Amati perubahan dari satu suku ke suku berikutnya secara berurutan:\n- 4 ke 8 → ×2\n- 8 ke 11 → +3\n- 11 ke 22 → ×2\n- 22 ke 25 → +3\n- 25 ke 50 → ×2\n- 50 ke 53 → +3\n\nPola yang terbentuk adalah selang-seling: ×2, +3, ×2, +3, dst.\n\nLangkah 2 — Lanjutkan pola setelah angka 53:\n- Suku ke-8 = 53 × 2 = 106\n- Suku ke-9 = 106 + 3 = 109\n\nJadi, dua angka berikutnya adalah 106, 109 (Opsi B).",
+      "source_ref": "Generated-2026 (TIU Numerik Deret Angka — Pola Operasi Bergantian) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-022",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Tentukan dua angka berikutnya pada deret berikut:\n3, 6, 11, 18, 27, 38, ..., ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "49, 62",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "50, 64",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "51, 64",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "52, 67",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "51, 66",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Hitung selisih (beda tingkat 1) antar suku yang berdekatan:\n- 3 ke 6 → +3\n- 6 ke 11 → +5\n- 11 ke 18 → +7\n- 18 ke 27 → +9\n- 27 ke 38 → +11\n\nLangkah 2 — Perhatikan pola selisihnya (tingkat 2):\nSelisihnya merupakan bilangan ganjil berurutan (+3, +5, +7, +9, +11), yaitu selalu bertambah +2 di setiap langkah.\n\nLangkah 3 — Tentukan dua selisih berikutnya (+13 dan +15):\n- Suku ke-7 = 38 + 13 = 51\n- Suku ke-8 = 51 + 15 = 66\n\nJadi, dua angka berikutnya adalah 51, 66 (Opsi E).",
+      "source_ref": "Generated-2026 (TIU Numerik Deret Angka — Aritmetika Bertingkat) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-023",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Tentukan dua angka berikutnya pada deret berikut:\n5, 48, 10, 42, 20, 36, 40, 30, ..., ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "80, 24",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "60, 24",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "80, 22",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "70, 24",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "80, 26",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Ciri deret naik-turun seperti ini (5 lalu 48 lalu 10 lalu 42) biasanya adalah deret 2 larik (melompati 1 angka).\n\nLangkah 2 — Pisahkan menjadi dua sub-deret:\n- Larik 1 (posisi ganjil: ke-1, 3, 5, 7, 9): 5, 10, 20, 40, ...\n  Polanya selalu dikali 2 (×2). Maka angka posisi ke-9 = 40 × 2 = 80.\n- Larik 2 (posisi genap: ke-2, 4, 6, 8, 10): 48, 42, 36, 30, ...\n  Polanya selalu dikurangi 6 (−6). Maka angka posisi ke-10 = 30 − 6 = 24.\n\nJadi, dua angka berikutnya adalah 80, 24 (Opsi A).",
+      "source_ref": "Generated-2026 (TIU Numerik Deret Angka — Deret Dua Larik) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-024",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Tentukan dua angka berikutnya pada deret berikut:\n1, 2, 4, 7, 13, 24, 44, ..., ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "75, 138",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "79, 145",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "80, 147",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "81, 149",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "84, 152",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Jika selisih antar suku (+1, +2, +3, +6, +11, +20) tidak membentuk beda konstan atau geometri sederhana, uji pola penjumlahan suku sebelumnya (tipe Fibonacci / Tribonacci).\n\nLangkah 2 — Uji penjumlahan 3 suku sebelumnya (Uₙ = Uₙ₋₁ + Uₙ₋₂ + Uₙ₋₃):\n- Suku ke-4 = 1 + 2 + 4 = 7 (Cocok)\n- Suku ke-5 = 2 + 4 + 7 = 13 (Cocok)\n- Suku ke-6 = 4 + 7 + 13 = 24 (Cocok)\n- Suku ke-7 = 7 + 13 + 24 = 44 (Cocok)\n\nLangkah 3 — Hitung dua suku berikutnya:\n- Suku ke-8 = 13 + 24 + 44 = 81\n- Suku ke-9 = 24 + 44 + 81 = 149\n\nJadi, dua angka berikutnya adalah 81, 149 (Opsi D).",
+      "source_ref": "Generated-2026 (TIU Numerik Deret Angka — Pola Tribonacci) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-025",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Deret Angka",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Tentukan dua angka berikutnya pada deret berikut:\n4, 90, 7, 81, 13, 70, 22, 57, ..., ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "31, 42",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "34, 44",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "34, 42",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "35, 40",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "37, 42",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Karena deret naik-turun secara konsisten, pisahkan menjadi 2 larik (ganjil dan genap) lalu analisis selisih bertingkat di masing-masing larik.\n\nLangkah 2 — Analisis Larik 1 (posisi ganjil: 4, 7, 13, 22, ...):\n- 4 ke 7 → +3\n- 7 ke 13 → +6\n- 13 ke 22 → +9\nSelisihnya kelipatan 3 (+3, +6, +9), maka selisih berikutnya adalah +12.\n- Angka posisi ke-9 = 22 + 12 = 34.\n\nLangkah 3 — Analisis Larik 2 (posisi genap: 90, 81, 70, 57, ...):\n- 90 ke 81 → −9\n- 81 ke 70 → −11\n- 70 ke 57 → −13\nPengurangnya bertambah 2 setiap langkah (−9, −11, −13), maka pengurang berikutnya adalah −15.\n- Angka posisi ke-10 = 57 − 15 = 42.\n\nJadi, dua angka berikutnya adalah 34, 42 (Opsi C).",
+      "source_ref": "Generated-2026 (HOTS TIU Numerik Deret Angka — Dua Larik Bertingkat) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-026",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Perbandingan Kuantitatif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Diketahui P = 3/5 + 15% dan Q = 0,72. Manakah hubungan yang benar antara kuantitas P dan Q berikut berdasarkan informasi yang diberikan?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Q > P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan antara P dan Q",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Samakan seluruh bentuk bilangan menjadi desimal agar mudah dibandingkan:\n- 3/5 = 6/10 = 0,60\n- 15% = 15/100 = 0,15\n\nLangkah 2 — Hitung nilai P:\nP = 0,60 + 0,15 = 0,75\n\nLangkah 3 — Bandingkan P dan Q:\nP = 0,75 dan Q = 0,72.\nKarena 0,75 > 0,72, maka P > Q.\n\nJadi, hubungan yang benar adalah P > Q (Opsi A).",
+      "source_ref": "Generated-2026 (TIU Numerik Perbandingan Kuantitatif — Pecahan & Desimal) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-027",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Perbandingan Kuantitatif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Sebuah kereta menempuh jarak 180 km dalam waktu 2 jam 15 menit. Jika P adalah nilai numerik kecepatan rata-rata kereta tersebut (dalam km/jam) dan Q adalah nilai numerik keliling persegi panjang berukuran panjang 24 cm dan lebar 16 cm (dalam cm), manakah hubungan yang benar antara P dan Q?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Q > P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "P + Q = 120",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan antara P dan Q",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Hitung nilai P (kecepatan rata-rata = jarak / waktu):\n- Ubah waktu ke jam: 2 jam 15 menit = 2 + 15/60 = 2 + 1/4 = 9/4 jam.\n- Kecepatan P = 180 / (9/4) = 180 × (4/9) = 20 × 4 = 80.\n\nLangkah 2 — Hitung nilai Q (keliling persegi panjang):\n- Rumus keliling: K = 2 × (p + l)\n- Q = 2 × (24 + 16) = 2 × 40 = 80.\n\nLangkah 3 — Bandingkan P dan Q:\nKarena nilai numerik P = 80 dan Q = 80, maka P = Q.\n\nJadi, hubungan yang benar adalah P = Q (Opsi C).",
+      "source_ref": "Generated-2026 (TIU Numerik Perbandingan Kuantitatif — Kecepatan & Geometri) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-028",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Perbandingan Kuantitatif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Harga normal sebuah kemeja adalah Rp240.000,00. Toko A memberikan diskon bertingkat 20% + 15% (diskon 20%, lalu harga setelah diskon pertama didiskon lagi 15%). Toko B memberikan diskon tunggal 30%. Jika P adalah harga akhir kemeja di Toko A dan Q adalah harga akhir kemeja di Toko B, manakah pernyataan yang benar?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Q > P",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "P − Q = Rp12.000,00",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan antara P dan Q",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Hitung persentase bayar (atau gunakan rumus diskon total) tanpa harus tertipu bahwa 20% + 15% = 35%:\n- Trik cepat perbandingan: Tidak perlu selalu mengalikan dengan Rp240.000, cukup bandingkan persentase yang harus dibayar!\n- Toko A (diskon 20% + 15%): Persentase yang dibayar = (100% − 20%) × (100% − 15%) = 0,80 × 0,85 = 0,68 (atau 68%, artinya diskon total = 32%).\n  Jika dihitung rupiah: P = 68% × Rp240.000 = Rp163.200.\n- Toko B (diskon tunggal 30%): Persentase yang dibayar = 100% − 30% = 70%.\n  Jika dihitung rupiah: Q = 70% × Rp240.000 = Rp168.000.\n\nLangkah 2 — Bandingkan P dan Q:\nKarena Rp168.000 > Rp163.200 (atau 70% > 68%), maka Q > P.\n\nJadi, pernyataan yang benar adalah Q > P (Opsi B).",
+      "source_ref": "Generated-2026 (TIU Numerik Perbandingan Kuantitatif — Diskon Bertingkat) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-029",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Perbandingan Kuantitatif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Diketahui x adalah bilangan riil yang memenuhi pertidaksamaan x² > 9 dan y = 4. Jika P = x dan Q = y, manakah hubungan yang benar antara kuantitas P dan Q berdasarkan informasi tersebut?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Q > P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "P = Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan antara P dan Q",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Selesaikan syarat x² > 9 dengan hati-hati (ingat bahwa bilangan negatif jika dikuadratkan menjadi positif):\nx² > 9 berarti x > 3 ATAU x < −3.\n\nLangkah 2 — Uji beberapa nilai x yang memenuhi syarat x² > 9 terhadap Q = y = 4:\n- Uji 1: Ambil x = 5 (memenuhi 5² = 25 > 9). Maka P = 5 > Q = 4 → (P > Q).\n- Uji 2: Ambil x = −5 (memenuhi (−5)² = 25 > 9). Maka P = −5 < Q = 4 → (Q > P).\n- Uji 3: Ambil x = 4 (memenuhi 4² = 16 > 9). Maka P = 4 = Q = 4 → (P = Q).\n\nLangkah 3 — Karena hasil perbandingan berubah-ubah tergantung nilai x yang dipilih, hubungan tunggal antara P dan Q tidak dapat ditentukan secara pasti.\n\nJadi, jawabannya adalah Opsi E.",
+      "source_ref": "Generated-2026 (TIU Numerik Perbandingan Kuantitatif — Pertidaksamaan Kuadrat) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-030",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Perbandingan Kuantitatif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Diketahui x dan y adalah bilangan bulat positif dengan syarat x > y. Jika P = (x + y)² − (x − y)² dan Q = 3xy, manakah hubungan yang benar antara kuantitas P dan Q?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Q > P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "P = Q",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Q = 2P",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "P > Q",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Informasi yang diberikan tidak cukup untuk menentukan hubungan antara P dan Q",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Sederhanakan bentuk aljabar P terlebih dahulu menggunakan identitas kuadrat:\n- (x + y)² = x² + 2xy + y²\n- (x − y)² = x² − 2xy + y²\n\nKurangkan keduanya:\nP = (x² + 2xy + y²) − (x² − 2xy + y²)\nP = x² − x² + 2xy − (−2xy) + y² − y²\nP = 4xy\n(Atau pakai rumus selisih kuadrat: a² − b² = (a+b)(a−b) = (2x)(2y) = 4xy)\n\nLangkah 2 — Periksa tanda nilai xy dari syarat soal:\nKarena x dan y adalah bilangan bulat positif (x > y > 0), maka nilai hasil kali xy PASTI positif (xy > 0).\n\nLangkah 3 — Bandingkan P = 4xy dan Q = 3xy:\nKarena xy > 0, maka 4xy selalu lebih besar daripada 3xy.\nDengan demikian, P > Q selalu berlaku untuk setiap pasangan bilangan bulat positif x > y.\n\nJadi, hubungan yang benar adalah P > Q (Opsi D).",
+      "source_ref": "Generated-2026 (HOTS TIU Numerik Perbandingan Kuantitatif — Identitas Aljabar) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-031",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Soal Cerita",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Seorang pedagang membeli 1 kodi kain batik dengan harga total Rp1.600.000,00. Jika pedagang tersebut menjual seluruh kain tersebut dengan harga Rp96.000,00 per helai, berapa persentase keuntungan yang diperolehnya?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "20%",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "16%",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "18%",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "24%",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "25%",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Konversi satuan jumlah barang:\n1 kodi = 20 helai (ingat juga: 1 lusin = 12 buah, 1 gross = 144 buah, 1 rim = 500 lembar).\n\nLangkah 2 — Hitung harga beli per helai:\nHarga beli satuan = Rp1.600.000 / 20 = Rp80.000 per helai.\n\nLangkah 3 — Hitung keuntungan per helai:\nUntung = Harga Jual − Harga Beli = Rp96.000 − Rp80.000 = Rp16.000.\n\nLangkah 4 — Hitung persentase keuntungan (selalu dibandingkan terhadap harga beli/modal):\nRumus: % Untung = (Untung / Harga Beli) × 100%\n% Untung = (16.000 / 80.000) × 100% = (1/5) × 100% = 20%.\n\nJadi, persentase keuntungan yang diperoleh adalah 20% (Opsi A).",
+      "source_ref": "Generated-2026 (TIU Numerik Soal Cerita — Aritmetika Sosial & Satuan Kuantitas) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-032",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Soal Cerita",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Suatu proyek pembangunan direncanakan selesai dalam waktu 30 hari oleh 18 pekerja. Setelah bekerja selama 10 hari, proyek dihentikan sementara selama 5 hari karena kendala cuaca. Agar proyek tetap selesai tepat waktu sesuai rencana awal, berapa tambahan pekerja yang dibutuhkan?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "4 orang",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "5 orang",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "6 orang",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "9 orang",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "24 orang",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Pahami konsep perbandingan berbalik nilai (beban kerja total tetap):\n- Target awal = 30 hari × 18 pekerja = 540 orang-hari.\n- Sudah dikerjakan 10 hari = 10 × 18 = 180 orang-hari.\n- Sisa beban kerja = 540 − 180 = 360 orang-hari.\n\nLangkah 2 — Hitung sisa waktu efektif yang tersedia:\nSisa hari = 30 − 10 (sudah jalan) − 5 (libur) = 15 hari.\n\nLangkah 3 — Hitung total pekerja yang dibutuhkan di sisa waktu:\nTotal pekerja = Sisa beban kerja / Sisa hari = 360 / 15 = 24 orang.\n\nLangkah 4 — Hitung tambahan pekerja (hati-hati, soal menanyakan TAMBAHAN, bukan total 24 orang):\nTambahan pekerja = 24 − 18 = 6 orang.\n\nRumus singkat CPNS: Tambahan pekerja = (Pekerja awal × Lama berhenti) / Sisa hari = (18 × 5) / 15 = 6 orang.\n\nJadi, tambahan pekerja yang dibutuhkan adalah 6 orang (Opsi C).",
+      "source_ref": "Generated-2026 (TIU Numerik Soal Cerita — Perbandingan Berbalik Nilai) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-033",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Soal Cerita",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Jarak kota A dan kota B adalah 260 km. Budi berangkat dari kota A menuju kota B pada pukul 07.00 WIB dengan kecepatan rata-rata 60 km/jam. Satu jam kemudian, Candra berangkat dari kota B menuju kota A melalui jalur yang sama dengan kecepatan rata-rata 40 km/jam. Pada pukul berapa mereka berpapasan?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "09.20 WIB",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "09.36 WIB",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "09.40 WIB",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "10.20 WIB",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "10.00 WIB",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Samakan waktu keberangkatan terlebih dahulu:\nBudi berangkat pukul 07.00, sedangkan Candra baru berangkat pukul 08.00 (selisih 1 jam).\nSelama 1 jam tersebut (07.00–08.00), Budi sudah menempuh jarak:\nJarak awal Budi = 60 km/jam × 1 jam = 60 km.\n\nLangkah 2 — Hitung sisa jarak antara mereka tepat pukul 08.00 WIB:\nSisa jarak = 260 km − 60 km = 200 km.\n\nLangkah 3 — Gunakan rumus waktu berpapasan saat kedua orang bergerak berlawanan arah secara bersamaan (mulai pukul 08.00):\nRumus: t_papasan = Sisa jarak / (v₁ + v₂)\nt_papasan = 200 / (60 + 40) = 200 / 100 = 2 jam.\n\nLangkah 4 — Tambahkan ke waktu patokan yang sama (08.00 WIB):\n08.00 + 2 jam = 10.00 WIB.\n\nJadi, mereka berpapasan pada pukul 10.00 WIB (Opsi E).",
+      "source_ref": "Generated-2026 (TIU Numerik Soal Cerita — Jarak, Kecepatan & Waktu Berpapasan) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-034",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Soal Cerita",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Empat tahun yang lalu, perbandingan umur Raka dan Sinta adalah 3 : 2. Empat tahun yang akan datang, perbandingan umur mereka menjadi 5 : 4. Berapakah jumlah umur Raka dan Sinta saat ini?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "20 tahun",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "24 tahun",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "26 tahun",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "28 tahun",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "36 tahun",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Gunakan trik cepat perbandingan rasio umur:\nPerhatikan selisih angka pada kedua perbandingan:\n- 4 tahun lalu = 3 : 2 (selisih rasio = 3 − 2 = 1)\n- 4 tahun lagi = 5 : 4 (selisih rasio = 5 − 4 = 1)\nKarena selisih rasionya sudah sama (= 1), kita bisa langsung melihat kenaikan angkanya:\nDari 3 → 5 (naik 2 bagian) dan dari 2 → 4 (naik 2 bagian).\n\nLangkah 2 — Hubungkan kenaikan rasio dengan selisih tahun:\nJarak waktu dari '4 tahun lalu' ke '4 tahun lagi' adalah 4 + 4 = 8 tahun.\nMaka: 2 bagian = 8 tahun → 1 bagian = 4 tahun.\n\nLangkah 3 — Hitung umur mereka 4 tahun lalu lalu bawa ke saat ini:\n- Raka (4 tahun lalu) = 3 × 4 = 12 tahun → Umur Raka sekarang = 12 + 4 = 16 tahun.\n- Sinta (4 tahun lalu) = 2 × 4 = 8 tahun → Umur Sinta sekarang = 8 + 4 = 12 tahun.\n(Cek 4 tahun lagi: 20 : 16 = 5 : 4 → Benar!)\n\nLangkah 4 — Jumlahkan umur mereka saat ini:\n16 + 12 = 28 tahun.\n\nJadi, jumlah umur Raka dan Sinta saat ini adalah 28 tahun (Opsi D).",
+      "source_ref": "Generated-2026 (TIU Numerik Soal Cerita — Perbandingan Umur) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-035",
+      "subtest": "TIU",
+      "topic_group": "Numerik",
+      "sub_materi": "Soal Cerita",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Mesin A dapat mencetak seluruh dokumen dalam waktu 12 jam, sedangkan Mesin B dapat menyelesaikan pekerjaan yang sama dalam waktu 18 jam. Kedua mesin dioperasikan bersama selama 4 jam, kemudian Mesin A dimatikan karena perawatan sehingga Mesin B menyelesaikan sisa pekerjaan seorang diri. Berapa total waktu yang dibutuhkan sejak awal hingga seluruh dokumen selesai dicetak?",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "8 jam",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "12 jam",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "10 jam",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "14 jam",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "16 jam",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Tentukan laju kerja per jam masing-masing mesin (total pekerjaan = 1 bagian utuh):\n- Laju Mesin A = 1/12 bagian per jam\n- Laju Mesin B = 1/18 bagian per jam\n\nLangkah 2 — Hitung pekerjaan yang selesai selama 4 jam bekerja bersama:\nLaju gabungan (A + B) = 1/12 + 1/18 = 3/36 + 2/36 = 5/36 bagian per jam.\nHasil dalam 4 jam = 4 × (5/36) = 20/36 = 5/9 bagian.\n\nLangkah 3 — Hitung sisa pekerjaan dan waktu Mesin B menyelesaikannya sendirian:\nSisa pekerjaan = 1 − 5/9 = 4/9 bagian.\nWaktu Mesin B = Sisa pekerjaan / Laju B = (4/9) : (1/18) = (4/9) × 18 = 8 jam.\n\nLangkah 4 — Hitung TOTAL waktu sejak awal (jangan terjebak menjawab 8 jam saja!):\nTotal waktu = 4 jam (bersama) + 8 jam (Mesin B sendiri) = 12 jam.\n\nJadi, total waktu yang dibutuhkan hingga selesai adalah 12 jam (Opsi B).",
+      "source_ref": "Generated-2026 (HOTS TIU Numerik Soal Cerita — Laju Kerja Gabungan Bertahap) — Tingkat: HOTS"
+    }
+  ]
+}
