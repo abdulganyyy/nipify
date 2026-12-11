@@ -125,7 +125,7 @@ function validateQuestions(batch: QuestionBatchFile, fileLabel: string) {
   for (const [index, q] of batch.questions.entries()) {
     const label = `[${fileLabel}] Soal #${index + 1} (${q.external_code ?? "tanpa kode"})`;
 
-    if (!q.external_code || typeof q.external_code !== "string") {
+    if (!q.external_code || typeof q.external_code !== "string" || !q.external_code.trim()) {
       throw new Error(`${label}: 'external_code' wajib diisi.`);
     }
     if (seenCodesInFile.has(q.external_code)) {
@@ -139,7 +139,14 @@ function validateQuestions(batch: QuestionBatchFile, fileLabel: string) {
       );
     }
 
-    if (!q.sub_materi || !q.question_text || !q.explanation) {
+    if (
+      typeof q.sub_materi !== "string" ||
+      !q.sub_materi.trim() ||
+      typeof q.question_text !== "string" ||
+      !q.question_text.trim() ||
+      typeof q.explanation !== "string" ||
+      !q.explanation.trim()
+    ) {
       throw new Error(
         `${label}: 'sub_materi', 'question_text', dan 'explanation' wajib diisi.`
       );
@@ -313,18 +320,18 @@ async function main() {
     existingTexts.add(normalizedText);
 
     newRows.push({
-      external_code: q.external_code,
+      external_code: q.external_code.trim(),
       subtest: q.subtest,
-      topic_group: q.topic_group,
-      sub_materi: q.sub_materi,
-      is_official_2026: q.is_official_2026,
-      package_tag: q.package_tag,
+      topic_group: q.topic_group ?? null,
+      sub_materi: q.sub_materi.trim(),
+      is_official_2026: q.is_official_2026 ?? true,
+      package_tag: q.package_tag ?? null,
       question_text: q.question_text,
-      question_image_url: q.question_image_url,
+      question_image_url: q.question_image_url ?? null,
       options: q.options,
-      correct_option: q.correct_option,
+      correct_option: q.correct_option ?? null,
       explanation: q.explanation,
-      source_ref: q.source_ref,
+      source_ref: q.source_ref ?? null,
     });
   }
 

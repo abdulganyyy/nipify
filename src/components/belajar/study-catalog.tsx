@@ -63,20 +63,26 @@ function SubtestSection({ catalog }: { catalog: SubtestCatalog }) {
           </div>
 
           <div className="pt-1 sm:pt-0 sm:shrink-0">
-            <Button
-              size="lg"
-              className="h-11 w-full sm:w-auto"
-              disabled={catalog.totalQuestions === 0}
-              nativeButton={false}
-              render={
-                catalog.totalQuestions > 0 ? (
-                  <Link href={buildSessionHref(catalog.subtest)} />
-                ) : undefined
-              }
-            >
-              Latih Semua {catalog.subtest}
-              <ArrowRight className="size-4" />
-            </Button>
+            {catalog.totalQuestions > 0 ? (
+              <Button
+                size="lg"
+                className="h-11 w-full sm:w-auto"
+                nativeButton={false}
+                render={<Link href={buildSessionHref(catalog.subtest)} />}
+              >
+                Latih Semua {catalog.subtest}
+                <ArrowRight className="size-4" />
+              </Button>
+            ) : (
+              <Button
+                size="lg"
+                className="h-11 w-full sm:w-auto"
+                disabled
+              >
+                Latih Semua {catalog.subtest}
+                <ArrowRight className="size-4" />
+              </Button>
+            )}
           </div>
         </CardHeader>
       </Card>
@@ -119,7 +125,7 @@ function SubtestSection({ catalog }: { catalog: SubtestCatalog }) {
               <CardFooter className="mt-auto border-t border-border/60 bg-secondary/40 p-3">
                 <Button
                   variant="outline"
-                  className="h-10 w-full border-primary/25 text-primary hover:bg-primary hover:text-primary-foreground"
+                  className="h-11 w-full border-primary/25 text-primary hover:bg-primary hover:text-primary-foreground"
                   nativeButton={false}
                   render={
                     <Link
@@ -211,16 +217,19 @@ export function StudyCatalog({
       </Card>
 
       <Tabs defaultValue="ALL" className="space-y-5">
-        <TabsList className="grid h-auto w-full grid-cols-4 gap-1 bg-muted p-1 sm:inline-flex sm:w-fit">
-          <TabsTrigger value="ALL" className="h-9 px-3 text-xs sm:text-sm">
-            <Layers className="hidden size-3.5 sm:inline" />
+        <TabsList className="grid h-auto w-full grid-cols-2 gap-1.5 rounded-xl border border-border bg-slate-100/90 p-1.5 sm:inline-flex sm:w-fit sm:gap-1">
+          <TabsTrigger
+            value="ALL"
+            className="h-10 px-3 text-xs font-medium data-active:bg-background data-active:text-primary data-active:shadow-xs sm:h-9 sm:text-sm"
+          >
+            <Layers className="size-3.5" />
             Semua ({totalQuestions})
           </TabsTrigger>
           {catalogs.map((cat) => (
             <TabsTrigger
               key={cat.subtest}
               value={cat.subtest}
-              className="h-9 px-2.5 text-xs sm:px-3.5 sm:text-sm"
+              className="h-10 px-3 text-xs font-medium data-active:bg-background data-active:text-primary data-active:shadow-xs sm:h-9 sm:px-3.5 sm:text-sm"
             >
               {cat.subtest} ({cat.totalQuestions})
             </TabsTrigger>

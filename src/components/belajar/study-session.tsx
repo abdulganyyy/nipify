@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -44,6 +44,43 @@ interface AnswerRecord {
   isPerfect: boolean;
 }
 
+function getBestOptionKey(question: QuestionRecord): OptionKey | null {
+  if (question.subtest === "TKP") {
+    const scoreFive = question.options.find((opt) => opt.score === 5);
+    if (scoreFive) return scoreFive.key;
+  }
+
+  if (
+    question.correct_option &&
+    question.options.some((opt) => opt.key === question.correct_option)
+  ) {
+    return question.correct_option as OptionKey;
+  }
+
+  const fallback = question.options.find((opt) => opt.score === 5);
+  return fallback?.key ?? null;
+}
+
+function calculateEarnedScore(
+  question: QuestionRecord,
+  selectedKey: OptionKey
+): number {
+  const chosen = question.options.find((opt) => opt.key === selectedKey);
+
+  if (question.subtest === "TKP") {
+    const raw = chosen?.score ?? 0;
+    if (!Number.isFinite(raw)) return 0;
+    return Math.min(5, Math.max(0, Math.round(raw)));
+  }
+
+  // TWK dan TIU: wajib 5 untuk jawaban benar dan 0 untuk lainnya
+  const bestKey = getBestOptionKey(question);
+  if (bestKey) {
+    return selectedKey === bestKey ? 5 : 0;
+  }
+  return chosen?.score === 5 ? 5 : 0;
+}
+
 export function StudySession({
   questions,
   subtest,
@@ -54,6 +91,7 @@ export function StudySession({
   const [isChecked, setIsChecked] = useState(false);
   const [answers, setAnswers] = useState<AnswerRecord[]>([]);
   const [isCompleted, setIsCompleted] = useState(false);
+  const checkedQuestionIdRef = useRef<string | null>(null);
 
   const totalQuestions = questions.length;
   const currentQuestion = questions[currentIndex];
@@ -87,11 +125,10 @@ export function StudySession({
 
   function handleCheckAnswer() {
     if (!selectedOption || isChecked) return;
+    if (checkedQuestionIdRef.current === currentQuestion.id) return;
 
-    const chosen = currentQuestion.options.find(
-      (opt) => opt.key === selectedOption
-    );
-    const scoreEarned = chosen?.score ?? 0;
+    checkedQuestionIdRef.current = currentQuestion.id;
+    const scoreEarned = calculateEarnedScore(currentQuestion, selectedOption);
 
     setIsChecked(true);
     setAnswers((prev) => [
@@ -106,6 +143,7 @@ export function StudySession({
   }
 
   function handleNextQuestion() {
+    checkedQuestionIdRef.current = null;
     if (currentIndex + 1 >= totalQuestions) {
       setIsCompleted(true);
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -119,6 +157,7 @@ export function StudySession({
   }
 
   function handleRestart() {
+    checkedQuestionIdRef.current = null;
     setCurrentIndex(0);
     setSelectedOption(null);
     setIsChecked(false);
@@ -267,16 +306,18 @@ export function StudySession({
     );
   }
 
-  const progressPercent = Math.round(
-    ((currentIndex + 1) / totalQuestions) * 100
-  );
-  const chosenOptionObj = selectedOption
-    ? currentQuestion.options.find((o) => o.key === selectedOption)
-    : undefined;
-  const earnedScore = chosenOptionObj?.score ?? 0;
+  const answeredCount = answers.length;
+  const progressPercent =
+    totalQuestions > 0
+      ? Math.round((answeredCount / totalQuestions) * 100)
+      : 0;
+  const bestOptionKey = getBestOptionKey(currentQuestion);
+  const earnedScore = selectedOption
+    ? calculateEarnedScore(currentQuestion, selectedOption)
+    : 0;
 
   return (
-    <div className="mx-auto max-w-3xl space-y-5 pb-20 sm:pb-6">
+    <div className="mx-auto max-w-3xl space-y-5 pb-4 sm:pb-6">
       {/* Progress Bar Bagian Atas */}
       <Card className="border-border bg-card shadow-xs">
         <CardContent className="space-y-2.5 py-4">
@@ -285,7 +326,7 @@ export function StudySession({
               Soal {currentIndex + 1} dari {totalQuestions}
             </span>
             <span className="text-xs font-medium text-muted-foreground tabular-nums">
-              {progressPercent}% selesai
+              {answeredCount}/{totalQuestions} terjawab ({progressPercent}%)
             </span>
           </div>
           <Progress value={progressPercent} />
@@ -308,7 +349,7 @@ export function StudySession({
             </span>
           </div>
 
-          <p className="text-base leading-[1.7] font-normal whitespace-pre-line text-foreground sm:text-[17px]">
+          <p className="wrap-break-word text-base leading-[1.7] font-normal whitespace-pre-line text-foreground sm:text-[17px]">
             {currentQuestion.question_text}
           </p>
 
@@ -332,12 +373,17 @@ export function StudySession({
           >
             {currentQuestion.options.map((opt) => {
               const isSelected = selectedOption === opt.key;
-              const isBestOption = opt.score === 5;
+              const isBestOption =
+                currentQuestion.subtest === "TKP"
+                  ? opt.score === 5
+                  : bestOptionKey
+                    ? opt.key === bestOptionKey
+                    : opt.score === 5;
               const isWrongSelected =
                 isChecked &&
                 currentQuestion.subtest !== "TKP" &&
                 isSelected &&
-                opt.score === 0;
+                !isBestOption;
               const isHighlightedCorrect = isChecked && isBestOption;
               const isTkpOtherSelected =
                 isChecked &&
@@ -365,12 +411,14 @@ export function StudySession({
                     isWrongSelected &&
                       "border-destructive bg-destructive/10",
                     isTkpOtherSelected &&
-                      "border-primary/60 bg-accent/40",
+                      "border-primary bg-accent/50",
                     isChecked &&
                       !isHighlightedCorrect &&
                       !isWrongSelected &&
                       !isTkpOtherSelected &&
-                      "border-border bg-card/70 opacity-85",
+                      (currentQuestion.subtest === "TKP"
+                        ? "border-border bg-card"
+                        : "border-border bg-card/70 opacity-85"),
                     isChecked && "cursor-default"
                   )}
                 >
@@ -399,7 +447,7 @@ export function StudySession({
 
                   <div className="min-w-0 flex-1 space-y-2">
                     <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-                      <span className="text-sm leading-relaxed text-foreground sm:text-[15px]">
+                      <span className="wrap-break-word text-sm leading-relaxed text-foreground sm:text-[15px]">
                         {opt.text}
                       </span>
 
@@ -425,21 +473,26 @@ export function StudySession({
                         <div className="flex shrink-0 flex-wrap items-center gap-1.5">
                           {isSelected && (
                             <Badge
-                              variant="outline"
-                              className="border-primary/40 bg-accent text-accent-foreground"
+                              variant={isBestOption ? "outline" : "default"}
+                              className={cn(
+                                isBestOption &&
+                                  "border-success/40 bg-background text-success"
+                              )}
                             >
                               Pilihan Anda
                             </Badge>
                           )}
                           <Badge
-                            variant={isBestOption ? "success" : "secondary"}
+                            variant={isBestOption ? "success" : "outline"}
                             className={cn(
                               !isBestOption &&
-                                "border-border bg-secondary text-foreground"
+                                "border-slate-300 bg-background font-semibold text-foreground"
                             )}
                           >
                             {isBestOption && <Award className="size-3" />}
-                            Skor {opt.score}
+                            {isBestOption
+                              ? `Skor ${opt.score} · Terbaik`
+                              : `Skor ${opt.score}`}
                           </Badge>
                         </div>
                       )}
@@ -464,7 +517,7 @@ export function StudySession({
           {/* Kotak Pembahasan Instan */}
           {isChecked && (
             <div className="mt-5 rounded-xl border border-primary/25 bg-accent/40 p-4 sm:p-5">
-              <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
                   <Lightbulb className="size-4 text-primary" />
                   <span>Pembahasan</span>
@@ -473,20 +526,28 @@ export function StudySession({
                   variant={
                     earnedScore === 5
                       ? "success"
-                      : earnedScore === 0
-                        ? "destructive"
-                        : "secondary"
+                      : currentQuestion.subtest === "TKP"
+                        ? "default"
+                        : "destructive"
                   }
                 >
                   {currentQuestion.subtest === "TKP"
-                    ? `Anda memperoleh +${earnedScore} poin`
+                    ? `Pilihan ${selectedOption}: +${earnedScore} poin`
                     : earnedScore === 5
                       ? "Jawaban Anda Benar (+5 poin)"
                       : "Jawaban Belum Tepat (0 poin)"}
                 </Badge>
               </div>
 
-              <div className="text-sm leading-[1.7] whitespace-pre-line text-foreground/90 sm:text-[15px]">
+              {bestOptionKey && earnedScore < 5 && (
+                <div className="mb-3 rounded-lg border border-success/30 bg-success/10 px-3 py-2 text-xs font-medium text-success sm:text-sm">
+                  {currentQuestion.subtest === "TKP"
+                    ? `Opsi paling ideal (Skor 5): Pilihan ${bestOptionKey}`
+                    : `Kunci Jawaban Benar (+5 poin): Pilihan ${bestOptionKey}`}
+                </div>
+              )}
+
+              <div className="wrap-break-word text-sm leading-[1.7] whitespace-pre-line text-foreground/90 sm:text-[15px]">
                 {currentQuestion.explanation}
               </div>
 

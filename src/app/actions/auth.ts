@@ -4,10 +4,11 @@ import { redirect } from "next/navigation";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import {
-  isValidUsername,
   normalizeUsername,
   parseTargetCategory,
+  sanitizeRedirectPath,
   usernameToInternalEmail,
+  validateUsername,
 } from "@/lib/auth/username";
 
 export type AuthActionState = {
@@ -46,12 +47,13 @@ export async function loginAction(
 
   const rawUsername = String(formData.get("username") ?? "");
   const password = String(formData.get("password") ?? "");
+  const nextPath = sanitizeRedirectPath(formData.get("next"), "/dashboard");
 
   const fieldErrors: AuthActionState["fieldErrors"] = {};
+  const usernameError = validateUsername(rawUsername);
 
-  if (!isValidUsername(rawUsername)) {
-    fieldErrors.username =
-      "Username harus terdiri dari 3–24 karakter (huruf, angka, atau garis bawah _).";
+  if (usernameError) {
+    fieldErrors.username = usernameError;
   }
 
   if (!password) {
@@ -76,7 +78,7 @@ export async function loginAction(
     };
   }
 
-  redirect("/dashboard");
+  redirect(nextPath);
 }
 
 export async function registerAction(
@@ -96,10 +98,10 @@ export async function registerAction(
   const targetCategory = parseTargetCategory(formData.get("targetCategory"));
 
   const fieldErrors: AuthActionState["fieldErrors"] = {};
+  const usernameError = validateUsername(rawUsername);
 
-  if (!isValidUsername(rawUsername)) {
-    fieldErrors.username =
-      "Username harus 3–24 karakter dan hanya boleh berisi huruf, angka, atau garis bawah (_).";
+  if (usernameError) {
+    fieldErrors.username = usernameError;
   }
 
   if (password.length < 6) {

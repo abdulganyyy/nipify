@@ -7,6 +7,7 @@ import { registerAction, type AuthActionState } from "@/app/actions/auth";
 import {
   TARGET_CATEGORIES,
   TARGET_CATEGORY_LABELS,
+  type TargetCategory,
 } from "@/lib/auth/username";
 import { Button } from "@/components/ui/button";
 import {
@@ -33,6 +34,9 @@ export function RegisterForm() {
     registerAction,
     initialState
   );
+  const [username, setUsername] = useState("");
+  const [targetCategory, setTargetCategory] =
+    useState<TargetCategory>("umum");
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
@@ -67,6 +71,8 @@ export function RegisterForm() {
                 id="username"
                 name="username"
                 type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
                 autoComplete="username"
                 autoCapitalize="none"
                 autoCorrect="off"
@@ -74,7 +80,7 @@ export function RegisterForm() {
                 required
                 aria-invalid={Boolean(state.fieldErrors?.username)}
                 disabled={isPending}
-                className="h-10"
+                className="h-11"
               />
               <FieldDescription>
                 3–24 karakter: huruf, angka, atau garis bawah (_).
@@ -96,7 +102,7 @@ export function RegisterForm() {
                   required
                   aria-invalid={Boolean(state.fieldErrors?.password)}
                   disabled={isPending}
-                  className="h-10 pr-10"
+                  className="h-11 pr-11"
                 />
                 <button
                   type="button"
@@ -106,7 +112,7 @@ export function RegisterForm() {
                       ? "Sembunyikan kata sandi"
                       : "Tampilkan kata sandi"
                   }
-                  className="absolute inset-y-0 right-0 flex items-center px-3 text-muted-foreground hover:text-foreground"
+                  className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-muted-foreground hover:text-foreground"
                 >
                   {showPassword ? (
                     <EyeOff className="size-4" />
@@ -134,7 +140,7 @@ export function RegisterForm() {
                   required
                   aria-invalid={Boolean(state.fieldErrors?.confirmPassword)}
                   disabled={isPending}
-                  className="h-10 pr-10"
+                  className="h-11 pr-11"
                 />
                 <button
                   type="button"
@@ -144,7 +150,7 @@ export function RegisterForm() {
                       ? "Sembunyikan konfirmasi kata sandi"
                       : "Tampilkan konfirmasi kata sandi"
                   }
-                  className="absolute inset-y-0 right-0 flex items-center px-3 text-muted-foreground hover:text-foreground"
+                  className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-muted-foreground hover:text-foreground"
                 >
                   {showConfirmPassword ? (
                     <EyeOff className="size-4" />
@@ -165,9 +171,12 @@ export function RegisterForm() {
               <select
                 id="targetCategory"
                 name="targetCategory"
-                defaultValue="umum"
+                value={targetCategory}
+                onChange={(e) =>
+                  setTargetCategory(e.target.value as TargetCategory)
+                }
                 disabled={isPending}
-                className="h-10 w-full rounded-lg border border-input bg-background px-2.5 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50"
+                className="h-11 w-full rounded-lg border border-input bg-background px-2.5 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {TARGET_CATEGORIES.map((category) => (
                   <option key={category} value={category}>
@@ -184,7 +193,7 @@ export function RegisterForm() {
           <Button
             type="submit"
             disabled={isPending}
-            className="h-10 w-full text-sm font-medium"
+            className="h-11 w-full text-sm font-medium"
           >
             {isPending ? (
               <>

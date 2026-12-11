@@ -7,11 +7,11 @@ import {
   BookOpen,
   CheckCircle2,
   Clock,
-  LogOut,
   ShieldCheck,
   User,
 } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
+import { LogoutButton } from "@/components/auth/logout-button";
 import {
   parseTargetCategory,
   TARGET_CATEGORY_LABELS,
@@ -72,10 +72,7 @@ async function DashboardContent() {
           </div>
 
           <form action={logoutAction}>
-            <Button type="submit" variant="outline" size="sm">
-              <LogOut className="size-4" />
-              Keluar
-            </Button>
+            <LogoutButton variant="outline" />
           </form>
         </div>
       </header>

@@ -70,6 +70,10 @@ CREATE TABLE IF NOT EXISTS public.user_answers (
   UNIQUE (session_id, question_id)
 );
 
+-- Indeks unik case-insensitive pada username untuk mencegah duplikasi kapital/kecil
+CREATE UNIQUE INDEX IF NOT EXISTS idx_profiles_username_lower
+  ON public.profiles(LOWER(username));
+
 -- Indeks untuk performa query dashboard & navigasi sesi
 CREATE INDEX IF NOT EXISTS idx_questions_subtest_materi
   ON public.questions(subtest, sub_materi);
@@ -87,6 +91,7 @@ CREATE INDEX IF NOT EXISTS idx_user_answers_user_question
 CREATE OR REPLACE FUNCTION public.set_updated_at()
 RETURNS TRIGGER
 LANGUAGE plpgsql
+SET search_path = public
 AS $$
 BEGIN
   NEW.updated_at = NOW();

@@ -2,8 +2,9 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
-import { ArrowLeft, LogOut, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
+import { LogoutButton } from "@/components/auth/logout-button";
 import { StudyCatalog } from "@/components/belajar/study-catalog";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -48,17 +49,15 @@ async function BelajarContent() {
             <Button
               variant="outline"
               size="sm"
+              className="h-9"
               nativeButton={false}
               render={<Link href="/dashboard" />}
             >
               <ArrowLeft className="size-4" />
-              <span className="hidden xs:inline sm:inline">Dashboard</span>
+              <span className="hidden sm:inline">Dashboard</span>
             </Button>
             <form action={logoutAction}>
-              <Button type="submit" variant="ghost" size="sm">
-                <LogOut className="size-4" />
-                <span className="hidden sm:inline">Keluar</span>
-              </Button>
+              <LogoutButton variant="ghost" hideLabelOnMobile />
             </form>
           </div>
         </div>

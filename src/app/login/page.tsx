@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
 import { LoginForm } from "@/components/auth/login-form";
@@ -21,7 +22,13 @@ export default function LoginPage() {
         </Badge>
       </div>
 
-      <LoginForm />
+      <Suspense
+        fallback={
+          <div className="h-96 w-full max-w-md animate-pulse rounded-xl border border-border bg-card" />
+        }
+      >
+        <LoginForm />
+      </Suspense>
     </main>
   );
 }

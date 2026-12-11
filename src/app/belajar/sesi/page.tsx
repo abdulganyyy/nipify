@@ -51,7 +51,12 @@ async function StudySessionContent({ searchParams }: StudySessionPageProps) {
   } = await supabase.auth.getUser();
 
   if (!user) {
-    redirect("/login?next=/belajar");
+    const nextParams = new URLSearchParams({ subtest: rawSubtest });
+    if (materi) {
+      nextParams.set("materi", materi);
+    }
+    const nextTarget = `/belajar/sesi?${nextParams.toString()}`;
+    redirect(`/login?next=${encodeURIComponent(nextTarget)}`);
   }
 
   const { questions, error } = await fetchStudyQuestions(
@@ -109,6 +114,7 @@ async function StudySessionContent({ searchParams }: StudySessionPageProps) {
           </Card>
         ) : (
           <StudySession
+            key={`${rawSubtest}-${materi ?? "all"}`}
             questions={questions}
             subtest={rawSubtest}
             materi={materi}

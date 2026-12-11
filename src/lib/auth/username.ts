@@ -19,8 +19,30 @@ export function normalizeUsername(rawUsername: string): string {
   return rawUsername.trim().toLowerCase();
 }
 
+export function validateUsername(rawUsername: string): string | null {
+  const trimmed = rawUsername.trim();
+
+  if (!trimmed) {
+    return "Username wajib diisi.";
+  }
+
+  if (/\s/.test(trimmed)) {
+    return "Username tidak boleh mengandung spasi.";
+  }
+
+  if (trimmed.length < 3 || trimmed.length > 24) {
+    return "Username harus terdiri dari 3–24 karakter.";
+  }
+
+  if (!USERNAME_REGEX.test(trimmed)) {
+    return "Username hanya boleh berisi huruf, angka, atau garis bawah (_).";
+  }
+
+  return null;
+}
+
 export function isValidUsername(rawUsername: string): boolean {
-  return USERNAME_REGEX.test(rawUsername.trim());
+  return validateUsername(rawUsername) === null;
 }
 
 /**
@@ -40,4 +62,37 @@ export function parseTargetCategory(value: unknown): TargetCategory {
     return value as TargetCategory;
   }
   return "umum";
+}
+
+/**
+ * Memastikan path redirect pasca-login hanya mengarah ke rute internal yang aman
+ * (mencegah open redirect dan loop ke halaman auth).
+ */
+export function sanitizeRedirectPath(
+  nextPath: unknown,
+  fallback = "/dashboard"
+): string {
+  if (typeof nextPath !== "string") {
+    return fallback;
+  }
+
+  const trimmed = nextPath.trim();
+  if (
+    !trimmed.startsWith("/") ||
+    trimmed.startsWith("//") ||
+    trimmed.startsWith("/\\")
+  ) {
+    return fallback;
+  }
+
+  if (
+    trimmed === "/login" ||
+    trimmed.startsWith("/login?") ||
+    trimmed === "/register" ||
+    trimmed.startsWith("/register?")
+  ) {
+    return fallback;
+  }
+
+  return trimmed;
 }

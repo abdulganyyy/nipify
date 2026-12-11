@@ -2,8 +2,10 @@
 
 import { useActionState, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { AlertCircle, Eye, EyeOff, Loader2, LogIn } from "lucide-react";
 import { loginAction, type AuthActionState } from "@/app/actions/auth";
+import { sanitizeRedirectPath } from "@/lib/auth/username";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -25,10 +27,13 @@ import { Input } from "@/components/ui/input";
 const initialState: AuthActionState = {};
 
 export function LoginForm() {
+  const searchParams = useSearchParams();
+  const nextPath = sanitizeRedirectPath(searchParams.get("next"), "/dashboard");
   const [state, formAction, isPending] = useActionState(
     loginAction,
     initialState
   );
+  const [username, setUsername] = useState("");
   const [showPassword, setShowPassword] = useState(false);
 
   return (
@@ -44,6 +49,8 @@ export function LoginForm() {
 
       <CardContent className="pt-2">
         <form action={formAction} noValidate className="space-y-5">
+          <input type="hidden" name="next" value={nextPath} />
+
           {state.error && (
             <div
               role="alert"
@@ -61,6 +68,8 @@ export function LoginForm() {
                 id="username"
                 name="username"
                 type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
                 autoComplete="username"
                 autoCapitalize="none"
                 autoCorrect="off"
@@ -68,7 +77,7 @@ export function LoginForm() {
                 required
                 aria-invalid={Boolean(state.fieldErrors?.username)}
                 disabled={isPending}
-                className="h-10"
+                className="h-11"
               />
               <FieldDescription>
                 Cukup masukkan username tanpa alamat email.
@@ -90,7 +99,7 @@ export function LoginForm() {
                   required
                   aria-invalid={Boolean(state.fieldErrors?.password)}
                   disabled={isPending}
-                  className="h-10 pr-10"
+                  className="h-11 pr-11"
                 />
                 <button
                   type="button"
@@ -100,7 +109,7 @@ export function LoginForm() {
                       ? "Sembunyikan kata sandi"
                       : "Tampilkan kata sandi"
                   }
-                  className="absolute inset-y-0 right-0 flex items-center px-3 text-muted-foreground hover:text-foreground"
+                  className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-muted-foreground hover:text-foreground"
                 >
                   {showPassword ? (
                     <EyeOff className="size-4" />
@@ -118,7 +127,7 @@ export function LoginForm() {
           <Button
             type="submit"
             disabled={isPending}
-            className="h-10 w-full text-sm font-medium"
+            className="h-11 w-full text-sm font-medium"
           >
             {isPending ? (
               <>
