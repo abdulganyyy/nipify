@@ -21,7 +21,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
-  CardContent,
   CardDescription,
   CardFooter,
   CardHeader,
@@ -133,29 +132,35 @@ async function DashboardContent() {
             </CardFooter>
           </Card>
 
-          <Card className="flex flex-col justify-between border-border bg-card/70">
+          <Card className="flex flex-col justify-between border-primary/25 bg-card shadow-sm">
             <CardHeader className="space-y-2.5">
               <div className="flex items-center justify-between gap-2">
-                <span className="flex size-10 items-center justify-center rounded-xl bg-muted text-muted-foreground">
+                <span className="flex size-10 items-center justify-center rounded-xl bg-accent text-primary">
                   <Clock className="size-5" />
                 </span>
-                <Badge variant="secondary">Segera Hadir</Badge>
+                <Badge variant="default">Tersedia</Badge>
               </div>
-              <CardTitle className="text-xl font-semibold text-foreground">
+              <CardTitle className="text-xl font-bold text-foreground">
                 Simulasi CAT SKD
               </CardTitle>
               <CardDescription className="leading-relaxed">
-                Tryout resmi 110 soal dengan durasi 100 menit, navigasi nomor
-                soal CAT BKN, serta evaluasi passing grade &amp; grafik
-                perkembangan nilai.
+                Tryout resmi 110 soal (30 TWK, 35 TIU, 45 TKP) berdurasi 100
+                menit mirip CAT BKN, lengkap dengan evaluasi passing grade dan
+                pembahasan.
               </CardDescription>
             </CardHeader>
 
-            <CardContent className="pt-0">
-              <div className="rounded-lg border border-dashed border-border bg-secondary/70 px-3.5 py-2.5 text-xs text-muted-foreground">
-                Akan hadir pada pengembangan Fase 3 &amp; Fase 4.
-              </div>
-            </CardContent>
+            <CardFooter className="border-t border-border/60 bg-secondary/40 p-4">
+              <Button
+                size="lg"
+                className="h-11 w-full"
+                nativeButton={false}
+                render={<Link href="/simulasi" />}
+              >
+                Mulai Simulasi CAT
+                <ArrowRight className="size-4" />
+              </Button>
+            </CardFooter>
           </Card>
         </div>
       </main>

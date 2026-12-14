@@ -66,6 +66,7 @@ CREATE TABLE IF NOT EXISTS public.user_answers (
   selected_option TEXT CHECK (selected_option IN ('A', 'B', 'C', 'D', 'E')),
   score_earned INTEGER NOT NULL DEFAULT 0 CHECK (score_earned BETWEEN 0 AND 5),
   is_skipped BOOLEAN NOT NULL DEFAULT FALSE,
+  is_flagged BOOLEAN NOT NULL DEFAULT FALSE,
   answered_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   UNIQUE (session_id, question_id)
 );
@@ -183,16 +184,61 @@ CREATE POLICY "Users can manage own exam sessions"
   USING (auth.uid() = user_id)
   WITH CHECK (auth.uid() = user_id);
 
--- USER ANSWERS: isolasi penuh per user_id dan wajib merujuk ke sesi milik pengguna sendiri
+-- USER ANSWERS: isolasi penuh per user_id; hanya dapat diubah jika sesi simulasi masih in_progress
 DROP POLICY IF EXISTS "Users can manage own answers" ON public.user_answers;
-CREATE POLICY "Users can manage own answers"
-  ON public.user_answers FOR ALL
+DROP POLICY IF EXISTS "Users can view own answers" ON public.user_answers;
+CREATE POLICY "Users can view own answers"
+  ON public.user_answers FOR SELECT
   TO authenticated
-  USING (auth.uid() = user_id)
+  USING (auth.uid() = user_id);
+
+DROP POLICY IF EXISTS "Users can insert own active answers" ON public.user_answers;
+CREATE POLICY "Users can insert own active answers"
+  ON public.user_answers FOR INSERT
+  TO authenticated
   WITH CHECK (
     auth.uid() = user_id
     AND EXISTS (
       SELECT 1 FROM public.exam_sessions s
-      WHERE s.id = session_id AND s.user_id = auth.uid()
+      WHERE s.id = session_id
+        AND s.user_id = auth.uid()
+        AND (s.mode = 'study' OR s.status = 'in_progress')
+    )
+  );
+
+DROP POLICY IF EXISTS "Users can update own active answers" ON public.user_answers;
+CREATE POLICY "Users can update own active answers"
+  ON public.user_answers FOR UPDATE
+  TO authenticated
+  USING (
+    auth.uid() = user_id
+    AND EXISTS (
+      SELECT 1 FROM public.exam_sessions s
+      WHERE s.id = session_id
+        AND s.user_id = auth.uid()
+        AND (s.mode = 'study' OR s.status = 'in_progress')
+    )
+  )
+  WITH CHECK (
+    auth.uid() = user_id
+    AND EXISTS (
+      SELECT 1 FROM public.exam_sessions s
+      WHERE s.id = session_id
+        AND s.user_id = auth.uid()
+        AND (s.mode = 'study' OR s.status = 'in_progress')
+    )
+  );
+
+DROP POLICY IF EXISTS "Users can delete own active answers" ON public.user_answers;
+CREATE POLICY "Users can delete own active answers"
+  ON public.user_answers FOR DELETE
+  TO authenticated
+  USING (
+    auth.uid() = user_id
+    AND EXISTS (
+      SELECT 1 FROM public.exam_sessions s
+      WHERE s.id = session_id
+        AND s.user_id = auth.uid()
+        AND (s.mode = 'study' OR s.status = 'in_progress')
     )
   );

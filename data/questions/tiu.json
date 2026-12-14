@@ -1576,6 +1576,231 @@
       "correct_option": "B",
       "explanation": "Langkah 1 — Tentukan laju kerja per jam masing-masing mesin (total pekerjaan = 1 bagian utuh):\n- Laju Mesin A = 1/12 bagian per jam\n- Laju Mesin B = 1/18 bagian per jam\n\nLangkah 2 — Hitung pekerjaan yang selesai selama 4 jam bekerja bersama:\nLaju gabungan (A + B) = 1/12 + 1/18 = 3/36 + 2/36 = 5/36 bagian per jam.\nHasil dalam 4 jam = 4 × (5/36) = 20/36 = 5/9 bagian.\n\nLangkah 3 — Hitung sisa pekerjaan dan waktu Mesin B menyelesaikannya sendirian:\nSisa pekerjaan = 1 − 5/9 = 4/9 bagian.\nWaktu Mesin B = Sisa pekerjaan / Laju B = (4/9) : (1/18) = (4/9) × 18 = 8 jam.\n\nLangkah 4 — Hitung TOTAL waktu sejak awal (jangan terjebak menjawab 8 jam saja!):\nTotal waktu = 4 jam (bersama) + 8 jam (Mesin B sendiri) = 12 jam.\n\nJadi, total waktu yang dibutuhkan hingga selesai adalah 12 jam (Opsi B).",
       "source_ref": "Generated-2026 (HOTS TIU Numerik Soal Cerita — Laju Kerja Gabungan Bertahap) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-036",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Penalaran Induktif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Selama empat tahun berturut-turut, Dinas Perhubungan di tiga kota penyangga mencatat bahwa setiap kali frekuensi angkutan pengumpan (feeder) menuju stasiun kereta komuter ditambah 30% dan tarif integrasinya disubsidi, jumlah kendaraan pribadi yang masuk ke pusat kota pada jam sibuk pagi turun rata-rata 18% dalam enam bulan berikutnya. Generalisasi induktif yang paling berpeluang benar dari fakta tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Peningkatan keterjangkauan dan ketersediaan angkutan pengumpan terintegrasi cenderung mendorong peralihan pengguna kendaraan pribadi ke transportasi umum.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Seluruh pemilik kendaraan pribadi di kota besar pasti bersedia menjual mobilnya apabila tarif kereta komuter digratiskan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kemacetan di pusat kota hanya disebabkan oleh kurangnya armada angkutan pengumpan menuju stasiun kereta komuter.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Subsidi tarif transportasi umum selalu menghilangkan kebutuhan pembangunan jalan tol di kawasan penyangga.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Penambahan frekuensi bus pengumpan secara otomatis menurunkan polusi udara hingga nol persen di seluruh wilayah provinsi.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Langkah 1 — Pahami prinsip Penalaran Induktif (Generalisasi):\nPenalaran induktif menarik kesimpulan umum yang PALING BERPELUANG BENAR berdasarkan pola data berulang, bukan kesimpulan mutlak ('pasti', 'seluruh', 'selalu', 'nol persen') seperti pada deduksi sempit.\n\nLangkah 2 — Identifikasi pola hubungan dari fakta terpisah:\n- Fakta berulang (4 tahun di 3 kota): frekuensi feeder naik + tarif integrasi disubsidi → kendaraan pribadi di jam sibuk turun rata-rata 18%.\n- Pola umumnya: kemudahan akses (frekuensi) dan keterjangkauan biaya (subsidi integrasi) berkorelasi dengan berkurangnya pemakaian kendaraan pribadi.\n\nLangkah 3 — Evaluasi opsi:\n- Opsi A menggunakan kata probabilistik yang tepat ('cenderung mendorong') dan merangkum kedua faktor (ketersediaan + keterjangkauan).\n- Opsi B, C, D, dan E memakai klaim ekstrem/mutlak ('pasti', 'hanya', 'selalu', 'nol persen') yang melampaui bukti empiris.\n\nJadi, jawaban yang tepat adalah A.",
+      "source_ref": "Generated-2026 (TIU Verbal Penalaran Induktif — Generalisasi Pola Kebijakan) — Tingkat: Mudah"
+    },
+    {
+      "external_code": "TIU-P1-037",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Penalaran Induktif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Dalam tiga bulan terakhir, antrean loket fisik layanan perizinan di Kecamatan Maju melambat setiap hari Senin pukul 08.00–10.00 WIB. Data catatan petugas menunjukkan bahwa pada rentang waktu tersebut, mayoritas pemohon berasal dari pelaku usaha mikro yang baru pertama kali mengurus izin, sedangkan panduan syarat pada loket daring hanya tersedia dalam istilah hukum yang rumit. Penjelasan yang paling berpeluang benar atas terjadinya perlambatan antrean tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Petugas loket sengaja memperlambat verifikasi berkas setiap hari Senin pagi karena beban kerja akhir pekan.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Pemohon baru kesulitan memahami panduan daring yang beristilah rumit sehingga memerlukan penjelasan ulang di loket fisik pada awal pekan.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Pelaku usaha mikro di Kecamatan Maju tidak memiliki perangkat telepon pintar untuk mengakses layanan perizinan daring.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Sistem server perizinan daring selalu mengalami gangguan jaringan khusus pada hari Senin pukul 08.00–10.00 WIB.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Layanan perizinan fisik seharusnya ditutup permanen pada hari Senin agar pemohon beralih ke konsultasi daring.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Langkah 1 — Kumpulkan fakta-fakta terpisah pada soal:\n1) Antrean loket fisik melambat setiap Senin 08.00–10.00 WIB.\n2) Mayoritas pemohon di jam tersebut adalah pemohon pertama kali (pelaku usaha mikro).\n3) Panduan syarat daring memakai istilah hukum yang rumit.\n\nLangkah 2 — Cari hipotesis penjelasan induktif yang paling langsung menghubungkan ketiganya:\nKarena panduan daring sulit dipahami oleh pemohon pemula, wajar bila mereka datang langsung ke loket fisik pada awal minggu dan membutuhkan waktu konsultasi/penjelasan lebih lama per orang—yang akhirnya memperlambat antrean.\n\nLangkah 3 — Mengapa opsi lain lemah:\n- Opsi A dan D menuduh petugas/server tanpa dasar data di soal.\n- Opsi C mengasumsikan pemohon tidak punya ponsel padahal soal menyebut kendalanya adalah bahasa istilah hukum di panduan.\n- Opsi E adalah saran kebijakan, bukan penjelasan penyebab.\n\nJadi, jawaban yang tepat adalah B.",
+      "source_ref": "Generated-2026 (TIU Verbal Penalaran Induktif — Penjelasan Kausalitas Paling Mungkin) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-038",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Penalaran Induktif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Data evaluasi lima tahun di Kabupaten Lestari memperlihatkan pola berikut:\n- Tahun ke-1: Luas lahan hijau berkurang 8%, suhu rata-rata naik 0,3°C, kejadian genangan meningkat 10%.\n- Tahun ke-3: Luas lahan hijau berkurang lagi 12%, suhu rata-rata naik 0,5°C, kejadian genangan meningkat 16%.\n- Tahun ke-5: Setelah program penanaman 50.000 pohon berjalan efektif dan ruang terbuka hijau bertambah 9%, suhu rata-rata turun 0,2°C dan kejadian genangan turun 14%.\n\nJika pada tahun ke-6 pemerintah daerah memperluas koridor hijau perkotaan secara konsisten, perkiraan yang paling berpeluang terjadi adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Suhu rata-rata daerah akan langsung turun hingga di bawah 15°C sepanjang tahun ke-6.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Kejadian genangan air akan hilang sepenuhnya bahkan saat curah hujan ekstrem melanda.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Kenaikan suhu rata-rata dan risiko genangan air di wilayah tersebut berpeluang terus menurun secara bertahap.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Seluruh anggaran drainase kota dapat dihapuskan karena pohon telah menggantikan fungsi saluran air.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Luas lahan permukiman warga akan berkurang drastis akibat digantikan oleh hutan kota.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "Langkah 1 — Identifikasi arah tren (korelasi antarvariabel):\n- Saat luas lahan hijau turun (Tahun 1 & 3) → suhu naik dan genangan naik.\n- Saat ruang terbuka hijau bertambah (Tahun 5) → suhu turun dan genangan turun.\n\nLangkah 2 — Buat perkiraan induktif untuk Tahun ke-6:\nKarena koridor hijau kembali diperluas secara konsisten, pola tren menunjukkan bahwa suhu rata-rata dan risiko genangan berpeluang melanjutkan tren penurunan secara bertahap.\n\nLangkah 3 — Hindari jebakan ekstrem pada opsi lain:\n- Opsi A ('di bawah 15°C'), B ('hilang sepenuhnya'), dan D ('hapus seluruh anggaran drainase') terlalu ekstrem dan tidak proporsional dengan skala data (perubahan historis berkisar 0,2–0,5°C dan 10–16%).\n- Opsi E menambahkan asumsi di luar data.\n\nJadi, jawaban yang tepat adalah C.",
+      "source_ref": "Generated-2026 (TIU Verbal Penalaran Induktif — Proyeksi Tren Data) — Tingkat: Sedang"
+    },
+    {
+      "external_code": "TIU-P1-039",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Penalaran Induktif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Seorang peneliti mengamati efektivitas tiga program pelatihan pegawai di instansi berbeda:\n1) Di Instansi A, pelatihan berbasis proyek lapangan menghasilkan peningkatan skor kinerja 24% setelah 3 bulan.\n2) Di Instansi B, lokakarya satu hari penuh paparan teori tanpa praktik menghasilkan peningkatan skor kinerja 4% setelah 3 bulan.\n3) Di Instansi C, pelatihan campuran teori singkat dan pendampingan kerja langsung menghasilkan peningkatan skor kinerja 21% setelah 3 bulan.\n\nPrinsip umum yang paling tepat dirumuskan berdasarkan ketiga kasus tersebut adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan satu hari penuh tidak memiliki manfaat sama sekali bagi pengembangan kompetensi pegawai.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Instansi B memiliki pegawai dengan motivasi belajar paling rendah dibandingkan Instansi A dan C.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Seluruh materi teori sebaiknya dihapuskan dari kurikulum pendidikan dan pelatihan aparatur negara.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Metode pelatihan yang melibatkan praktik atau pendampingan langsung cenderung jauh lebih efektif meningkatkan kinerja daripada paparan teori semata.",
+          "score": 5,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Durasi pelatihan selama tiga bulan merupakan satu-satunya faktor penentu keberhasilan peningkatan skor kinerja.",
+          "score": 0,
+          "image_url": null
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "Langkah 1 — Bandingkan metode dan hasil dari ketiga pengamatan:\n- Instansi A (proyek lapangan / praktik): naik 24%.\n- Instansi C (teori singkat + pendampingan kerja langsung): naik 21%.\n- Instansi B (hanya paparan teori tanpa praktik): naik hanya 4%.\n\nLangkah 2 — Abstraksi prinsip umum:\nKesamaan antara program yang berhasil tinggi (Instansi A dan C) adalah adanya unsur praktik/aplikasi langsung di lapangan atau pekerjaan, sedangkan program yang hanya berisi teori pasif (Instansi B) berdampak jauh lebih kecil.\n\nLangkah 3 — Evaluasi opsi:\n- Opsi D merumuskan prinsip umum secara akurat dan proporsional ('cenderung jauh lebih efektif').\n- Opsi A ('tidak ada manfaat sama sekali' padahal naik 4%), C ('hapus seluruh teori' padahal Instansi C memakai teori singkat dengan hasil 21%), B (asumsi motivasi), dan E ('tiga bulan' adalah waktu pengukuran evaluasi, bukan durasi pelatihan) keliru.\n\nJadi, jawaban yang tepat adalah D.",
+      "source_ref": "Generated-2026 (HOTS TIU Verbal Penalaran Induktif — Perumusan Prinsip Umum) — Tingkat: HOTS"
+    },
+    {
+      "external_code": "TIU-P1-040",
+      "subtest": "TIU",
+      "topic_group": "Verbal",
+      "sub_materi": "Penalaran Induktif",
+      "is_official_2026": true,
+      "package_tag": "paket-1-tiu",
+      "question_text": "Sebuah kabupaten menerapkan sistem pengadaan barang elektronik (e-katalog lokal) untuk UMKM setempat. Pada enam bulan pertama, jumlah transaksi naik tiga kali lipat, tetapi laporan keterlambatan pengiriman barang meningkat dari 5% menjadi 22%. Ketika tim audit memeriksa sampel UMKM yang terlambat, sebagian besar ternyata baru pertama kali menerima pesanan skala besar dan belum memiliki jadwal pasokan bahan baku cadangan. Jika pemerintah daerah ingin menurunkan angka keterlambatan tanpa mengurangi partisipasi UMKM, langkah berbasis pola fakta tersebut yang paling berpeluang berhasil adalah ...",
+      "question_image_url": null,
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghentikan penggunaan e-katalog lokal dan mengembalikan seluruh pengadaan barang kepada kontraktor besar luar daerah.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "B",
+          "text": "Mewajibkan seluruh UMKM menyetor uang jaminan sebesar nilai kontrak sebelum mendaftar ke sistem e-katalog.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "C",
+          "text": "Menghapus kewajiban pelaporan ketepatan waktu pengiriman agar persentase keterlambatan tidak terlihat tinggi.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "D",
+          "text": "Membatasi jumlah pesanan pemerintah hanya satu kali per tahun bagi setiap UMKM tanpa pendampingan kapasitas.",
+          "score": 0,
+          "image_url": null
+        },
+        {
+          "key": "E",
+          "text": "Memberikan pendampingan manajemen rantai pasok serta membagi paket pesanan besar secara bertahap sesuai kapasitas produksi UMKM.",
+          "score": 5,
+          "image_url": null
+        }
+      ],
+      "correct_option": "E",
+      "explanation": "Langkah 1 — Identifikasi akar pola masalah dari hasil audit:\nKeterlambatan (naik dari 5% ke 22%) bukan karena niat buruk, melainkan karena dua faktor kapasitas yang ditemukan saat audit:\n1) UMKM belum berpengalaman menangani pesanan skala besar sekaligus, dan\n2) belum memiliki manajemen jadwal pasokan bahan baku cadangan.\n\nLangkah 2 — Tentukan intervensi yang menjawab akar masalah sekaligus menjaga tujuan ('tanpa mengurangi partisipasi UMKM'):\n- Pendampingan manajemen rantai pasok menjawab masalah bahan baku cadangan.\n- Pembagian paket pesanan secara bertahap sesuai kapasitas menjawab masalah lonjakan pesanan skala besar.\n\nLangkah 3 — Evaluasi opsi lain:\nOpsi A, B, dan D justru menekan/menghilangkan partisipasi UMKM, sedangkan opsi C memanipulasi laporan tanpa menyelesaikan masalah.\n\nJadi, jawaban yang tepat adalah E.",
+      "source_ref": "Generated-2026 (HOTS TIU Verbal Penalaran Induktif — Rekomendasi Berbasis Pola Audit) — Tingkat: HOTS"
     }
   ]
 }

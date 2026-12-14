@@ -25,7 +25,7 @@ const TIU_GROUP_ORDER: Record<string, number> = {
   Figural: 3,
 };
 
-function normalizeOptions(raw: unknown): QuestionOption[] {
+export function normalizeOptions(raw: unknown): QuestionOption[] {
   if (!Array.isArray(raw)) return [];
   return raw
     .filter((item): item is Record<string, unknown> => Boolean(item && typeof item === "object"))
@@ -36,6 +36,27 @@ function normalizeOptions(raw: unknown): QuestionOption[] {
       image_url: typeof item.image_url === "string" ? item.image_url : null,
     }))
     .sort((a, b) => (OPTION_ORDER[a.key] ?? 99) - (OPTION_ORDER[b.key] ?? 99));
+}
+
+export function mapQuestionRow(row: Record<string, unknown>): QuestionRecord | null {
+  if (!isValidSubtest(row.subtest)) return null;
+  return {
+    id: String(row.id),
+    external_code: String(row.external_code),
+    subtest: row.subtest,
+    topic_group: typeof row.topic_group === "string" ? row.topic_group : null,
+    sub_materi: String(row.sub_materi),
+    is_official_2026: Boolean(row.is_official_2026),
+    package_tag: typeof row.package_tag === "string" ? row.package_tag : null,
+    question_text: String(row.question_text),
+    question_image_url:
+      typeof row.question_image_url === "string" ? row.question_image_url : null,
+    options: normalizeOptions(row.options),
+    correct_option:
+      typeof row.correct_option === "string" ? row.correct_option : null,
+    explanation: String(row.explanation ?? ""),
+    source_ref: typeof row.source_ref === "string" ? row.source_ref : null,
+  };
 }
 
 export async function fetchStudyCatalog(
@@ -56,7 +77,8 @@ export async function fetchStudyCatalog(
   while (true) {
     const { data, error } = await supabase
       .from("questions")
-      .select("subtest, topic_group, sub_materi, is_official_2026")
+      .select("id, subtest, topic_group, sub_materi, is_official_2026")
+      .order("id", { ascending: true })
       .range(from, from + PAGE_SIZE - 1);
 
     if (error) {
@@ -179,26 +201,10 @@ export async function fetchStudyQuestions(
     }
 
     for (const row of data) {
-      if (!isValidSubtest(row.subtest)) continue;
-      results.push({
-        id: String(row.id),
-        external_code: String(row.external_code),
-        subtest: row.subtest,
-        topic_group: typeof row.topic_group === "string" ? row.topic_group : null,
-        sub_materi: String(row.sub_materi),
-        is_official_2026: Boolean(row.is_official_2026),
-        package_tag: typeof row.package_tag === "string" ? row.package_tag : null,
-        question_text: String(row.question_text),
-        question_image_url:
-          typeof row.question_image_url === "string"
-            ? row.question_image_url
-            : null,
-        options: normalizeOptions(row.options),
-        correct_option:
-          typeof row.correct_option === "string" ? row.correct_option : null,
-        explanation: String(row.explanation),
-        source_ref: typeof row.source_ref === "string" ? row.source_ref : null,
-      });
+      const mapped = mapQuestionRow(row as Record<string, unknown>);
+      if (mapped) {
+        results.push(mapped);
+      }
     }
 
     if (data.length < PAGE_SIZE) {

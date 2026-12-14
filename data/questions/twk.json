@@ -77,7 +77,7 @@
         },
         {
           "key": "D",
-          "text": "Menempatkan kepentingan persatuan bangsa di atas ego kedaerahan dan perbedaan latar belakang.",
+          "text": "Menempatkan persatuan bangsa di atas ego kedaerahan dan perbedaan.",
           "score": 5,
           "image_url": null
         },
@@ -155,7 +155,7 @@
         },
         {
           "key": "B",
-          "text": "Memilih produk impor secara diam-diam karena kualitas produk lokal dianggap belum setara.",
+          "text": "Tetap memilih produk impor secara diam-diam karena menganggap mutu barang lokal belum mampu bersaing.",
           "score": 0,
           "image_url": null
         },
@@ -173,7 +173,7 @@
         },
         {
           "key": "E",
-          "text": "Memprioritaskan penggunaan produk UMKM dalam negeri serta mendorong peningkatan mutu agar berdaya saing.",
+          "text": "Mengutamakan produk UMKM dalam negeri serta mendorong peningkatan mutunya.",
           "score": 5,
           "image_url": null
         }
@@ -206,7 +206,7 @@
         },
         {
           "key": "C",
-          "text": "Memeriksa kebenaran informasi lewat kanal resmi, menahan diri tidak menyebarkannya, dan meluruskan secara santun.",
+          "text": "Memverifikasi lewat kanal resmi, menahan sebaran, dan meluruskan santun.",
           "score": 5,
           "image_url": null
         },
@@ -257,13 +257,13 @@
         },
         {
           "key": "D",
-          "text": "Menjaga kesetaraan hak seluruh warga negara tanpa primordialisme demi persatuan dan keadilan sosial.",
+          "text": "Menjaga kesetaraan hak warga tanpa primordialisme demi persatuan dan keadilan.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Melindungi citra pribadi pegawai agar tidak mendapatkan sanksi administratif dari inspektorat daerah.",
+          "text": "Melindungi citra pribadi pegawai agar tidak mendapatkan sanksi administratif dari tim pemeriksa inspektorat daerah.",
           "score": 0,
           "image_url": null
         }
@@ -374,7 +374,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Menggunakan sisa satu hari di kota tujuan untuk beristirahat karena sudah tercantum di surat tugas.",
+          "text": "Menggunakan sisa satu hari di kota tujuan untuk beristirahat karena sudah tercantum lengkap dalam surat tugas resmi.",
           "score": 0,
           "image_url": null
         },
@@ -398,7 +398,7 @@
         },
         {
           "key": "E",
-          "text": "Melaporkan selesainya tugas kepada atasan, melampirkan bukti riil perjalanan, dan mengembalikan kelebihan biaya sesuai ketentuan.",
+          "text": "Melapor ke atasan, melampirkan bukti riil, dan mengembalikan sisa anggaran.",
           "score": 5,
           "image_url": null
         }
@@ -419,13 +419,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Menerima parsel tersebut karena dikirim ke rumah pribadi di luar jam kerja dan tidak memengaruhi keputusan izin.",
+          "text": "Menerima parsel tersebut karena dikirim ke rumah pribadi di luar jam dinas dan tidak memengaruhi penerbitan izin.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menolak pemberian secara tegas atau melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) / KPK sesuai batas waktu ketentuan.",
+          "text": "Menolaknya secara tegas atau melaporkannya kepada UPG/KPK sesuai batas waktu.",
           "score": 5,
           "image_url": null
         },
@@ -449,7 +449,7 @@
         }
       ],
       "correct_option": "B",
-      "explanation": "Konsep Dasar: Menurut Pasal 12B UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tipikor, setiap gratifikasi kepada pegawai negeri/penyelenggara negara dianggap suap apabila berhubungan dengan jabatannya dan berlawanan dengan kewajibannya, kecuali dilaporkan kepada KPK paling lambat 30 hari kerja (atau melalui UPG instansi).\n\nMengapa B benar: Menolak sejak awal (atau melaporkan ke UPG/KPK apabila tidak dapat ditolak secara langsung, misalnya dikirim ke rumah) adalah prosedur hukum yang menjaga integritas ASN.\n\nMengapa opsi lain salah: Gratifikasi yang berkaitan dengan pelayanan publik tetap dilarang meski diberikan di luar jam kerja (opsi A), setelah layanan selesai, maupun dialihkan/dibagi-bagi (opsi C, D, E).",
+      "explanation": "Konsep Dasar: Menurut Pasal 12B dan Pasal 12C UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Pemberantasan Tipikor, setiap gratifikasi kepada pegawai negeri/penyelenggara negara dianggap suap apabila berhubungan dengan jabatannya dan berlawanan dengan kewajibannya, kecuali dilaporkan kepada KPK paling lambat 30 hari kerja sejak diterima (atau melalui UPG instansi).\n\nMengapa B benar: Menolak sejak awal—atau melaporkannya ke Unit Pengendalian Gratifikasi (UPG)/KPK apabila barang sudah terlanjur dikirim ke rumah—adalah prosedur hukum yang menjaga integritas ASN.\n\nMengapa opsi lain salah: Gratifikasi yang berkaitan dengan pelayanan publik tetap dilarang meski diberikan di luar jam kerja (opsi A), setelah layanan selesai, maupun dialihkan/dibagi-bagi (opsi C, D, E).",
       "source_ref": "Kurasi Materi TWK Integritas ([276] hal. 20 & UU Tipikor Pasal 12B) — Tingkat: Sedang"
     },
     {
@@ -482,13 +482,13 @@
         },
         {
           "key": "D",
-          "text": "Menolak terlibat dalam kampanye maupun pengarahan pemilih, serta tetap menjalankan pelayanan secara profesional dan netral.",
+          "text": "Menolak terlibat kampanye maupun pengarahan pemilih serta menjaga netralitas.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mengizinkan kerabat memakai data kontak warga penerima bantuan selama tidak memakai anggaran kantor.",
+          "text": "Mengizinkan kerabat memakai data kontak warga penerima bantuan sosial selama tidak menggunakan fasilitas kantor.",
           "score": 0,
           "image_url": null
         }
@@ -509,7 +509,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Menolak meloloskan berkas secara sopan berdasar kriteria objektif, mendokumentasikan catatan verifikasi, dan melapor ke saluran pengawasan internal jika tekanan berlanjut.",
+          "text": "Menolak secara sopan berdasar kriteria objektif, mencatat bukti, dan melapor ke pengawas internal bila ditekan.",
           "score": 5,
           "image_url": null
         },
@@ -527,7 +527,7 @@
         },
         {
           "key": "D",
-          "text": "Memviralkan rekaman percakapan atasan ke media sosial publik sebelum mengklarifikasi aturan secara internal.",
+          "text": "Memviralkan rekaman percakapan atasan ke media sosial publik terlebih dahulu sebelum mengklarifikasi aturan secara internal.",
           "score": 0,
           "image_url": null
         },
@@ -549,43 +549,43 @@
       "sub_materi": "Bela Negara",
       "is_official_2026": true,
       "package_tag": "paket-1-twk",
-      "question_text": "Berdasarkan Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara serta Pasal 27 ayat (3) UUD NRI Tahun 1945, keikutsertaan warga negara dalam upaya bela negara merupakan hak sekaligus kewajiban. Berikut ini yang termasuk lima nilai dasar bela negara adalah ...",
+      "question_text": "Seorang ASN secara rutin membina gerakan literasi warga di wilayah terpencil di luar jam kerjanya, mengutamakan produk lokal untuk kebutuhan rumah tangga, serta aktif menolak penyebaran paham yang bertentangan dengan ideologi negara. Dalam kerangka nilai dasar bela negara sesuai UU Nomor 23 Tahun 2019, kombinasi sikap tersebut paling tepat mencerminkan nilai ...",
       "question_image_url": null,
       "options": [
         {
           "key": "A",
-          "text": "Cinta tanah air, penguasaan senjata, loyalitas kelompok, rela berkorban, dan kebebasan mutlak.",
+          "text": "Penguasaan pertahanan bersenjata, loyalitas kelompok, dan ketahanan fisik individu.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Ketahanan fisik, fanatisme daerah, kepatuhan tanpa kritik, kesadaran hukum, dan bela diri.",
+          "text": "Fanatisme daerah, kepatuhan tanpa kritik, serta kesiapsiagaan militer cadangan.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Cinta tanah air, kesadaran berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara.",
+          "text": "Rela berkorban untuk bangsa, cinta tanah air, dan setia pada Pancasila sebagai ideologi negara.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Kesadaran berpolitik, wajib militer penuh, penguasaan ekonomi, toleransi, dan gotong royong.",
+          "text": "Wajib militer penuh, netralitas politik pasif, dan penguasaan sumber daya ekonomi daerah.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Setia pada pemimpin, menjaga batas wilayah secara sepihak, cinta produk lokal, kerja keras, dan kemandirian.",
+          "text": "Kemampuan bela diri fisik, kesadaran berpolitik praktis, dan kemandirian ekonomi pribadi.",
           "score": 0,
           "image_url": null
         }
       ],
       "correct_option": "C",
-      "explanation": "Konsep Dasar: Lima nilai dasar Bela Negara (sebagaimana ditegaskan pula dalam kisi-kisi KEPMENPANRB No. 674 Tahun 2026 Lampiran I Huruf F.1.a.3) meliputi:\n1. Cinta tanah air\n2. Kesadaran berbangsa dan bernegara\n3. Setia kepada Pancasila sebagai ideologi negara\n4. Rela berkorban untuk bangsa dan negara\n5. Kemampuan awal bela negara.\n\nMengapa C benar: Opsi C menyebutkan kelima nilai dasar bela negara secara tepat dan lengkap.\n\nMengapa opsi lain salah: Opsi A, B, D, dan E mencampurkan unsur yang bukan merupakan rumusan lima nilai dasar bela negara (seperti fanatisme daerah, penguasaan senjata, atau kebebasan mutlak).",
-      "source_ref": "Kurasi Materi TWK Bela Negara ([276] hal. 7 & KEPMENPANRB 674/2026) — Tingkat: Mudah"
+      "explanation": "Konsep Dasar: Pasal 7 ayat (3) UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (serta Lampiran I Huruf F.1.a.3 KEPMENPANRB No. 674 Tahun 2026) merumuskan lima nilai dasar Bela Negara: (1) cinta tanah air, (2) sadar berbangsa dan bernegara, (3) setia pada Pancasila sebagai ideologi negara, (4) rela berkorban untuk bangsa dan negara, serta (5) kemampuan awal bela negara.\n\nMengapa C benar: Mengorbankan waktu luang demi mencerdaskan warga terpencil mencerminkan 'rela berkorban untuk bangsa dan negara'; mengutamakan produk lokal mencerminkan 'cinta tanah air'; dan menolak paham anti-Pancasila mencerminkan 'setia pada Pancasila sebagai ideologi negara'.\n\nMengapa opsi lain salah: Opsi A, B, D, dan E memasukkan unsur yang bukan nilai dasar bela negara (seperti fanatisme daerah, politik praktis, atau kewajiban bersenjata).",
+      "source_ref": "Kurasi Materi TWK Bela Negara (UU No. 23 Tahun 2019 Pasal 7 ayat 3 & KEPMENPANRB 674/2026) — Tingkat: Sedang"
     },
     {
       "external_code": "TWK-P1-014",
@@ -611,7 +611,7 @@
         },
         {
           "key": "C",
-          "text": "Menghafal daftar lengkap pangkat militer tanpa menjaga kebugaran diri.",
+          "text": "Menghafal daftar lengkap kepangkatan militer serta sejarah pertempuran tanpa menjaga kebugaran diri.",
           "score": 0,
           "image_url": null
         },
@@ -623,7 +623,7 @@
         },
         {
           "key": "E",
-          "text": "Senantiasa menjaga kesehatan jasmani dan rohani, bersikap tanggap, serta mengasah kecakapan sesuai profesi.",
+          "text": "Menjaga kesehatan jasmani-rohani, bersikap tanggap, dan mengasah kecakapan profesi.",
           "score": 5,
           "image_url": null
         }
@@ -650,7 +650,7 @@
         },
         {
           "key": "B",
-          "text": "Menunjukkan kehadiran negara secara nyata melalui pengelolaan wilayah, pembangunan infrastruktur, dan layanan ekonomi-sosial masyarakat perbatasan.",
+          "text": "Menghadirkan negara lewat tata kelola wilayah dan layanan warga perbatasan.",
           "score": 5,
           "image_url": null
         },
@@ -707,13 +707,13 @@
         },
         {
           "key": "D",
-          "text": "Mematuhi standar keamanan informasi, menjaga kerahasiaan data negara, serta waspada terhadap tautan penipuan (phishing).",
+          "text": "Mematuhi protokol keamanan informasi, menjaga data negara, dan mewaspadai tautan phishing.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mengunggah dokumen internal kantor ke layanan penyimpanan pribadi tanpa izin agar mudah diakses.",
+          "text": "Mengunggah dokumen internal kantor ke layanan penyimpanan awan pribadi tanpa izin agar mudah diakses dari rumah.",
           "score": 0,
           "image_url": null
         }
@@ -791,7 +791,7 @@
         },
         {
           "key": "C",
-          "text": "Menjaga kelestarian lingkungan hidup dan kedaulatan sumber daya alam demi keselamatan rakyat lintas generasi sesuai Pasal 33 UUD NRI 1945.",
+          "text": "Menjaga kelestarian lingkungan dan kedaulatan sumber daya alam sesuai Pasal 33 UUD 1945.",
           "score": 5,
           "image_url": null
         },
@@ -803,7 +803,7 @@
         },
         {
           "key": "E",
-          "text": "Mengalihkan seluruh tanggung jawab pengelolaan hutan kepada organisasi lingkungan internasional.",
+          "text": "Mengalihkan seluruh tanggung jawab pengelolaan kawasan hutan lindung kepada lembaga lingkungan hidup internasional.",
           "score": 0,
           "image_url": null
         }
@@ -864,43 +864,43 @@
       "sub_materi": "Empat Konsensus Kebangsaan",
       "is_official_2026": true,
       "package_tag": "paket-1-twk",
-      "question_text": "Seorang warga negara menilai terdapat pasal dalam suatu Undang-Undang yang bertentangan dengan hak konstitusionalnya yang dijamin oleh UUD NRI Tahun 1945. Sesuai Pasal 24C ayat (1) UUD NRI Tahun 1945, lembaga negara yang berwenang mengadili pengujian undang-undang tersebut terhadap UUD pada tingkat pertama dan terakhir adalah ...",
+      "question_text": "Sebuah asosiasi warga mengajukan permohonan pengujian materiil atas pasal dalam suatu Undang-Undang karena dinilai melanggar hak konstitusional dalam UUD NRI Tahun 1945. Pada saat yang sama, muncul gugatan lain terhadap suatu Peraturan Menteri karena dinilai bertentangan dengan Undang-Undang di atasnya. Pembagian kewenangan lembaga peradilan yang tepat sesuai sistem ketatanegaraan Indonesia adalah ...",
       "question_image_url": null,
       "options": [
         {
           "key": "A",
-          "text": "Mahkamah Agung (MA)",
+          "text": "Mahkamah Agung berwenang menguji kedua peraturan tersebut secara bersamaan di tingkat kasasi.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Mahkamah Konstitusi (MK)",
+          "text": "Mahkamah Konstitusi menguji Undang-Undang terhadap UUD NRI 1945, sedangkan Mahkamah Agung menguji Peraturan Menteri terhadap Undang-Undang.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Komisi Yudisial (KY)",
+          "text": "Komisi Yudisial menguji Undang-Undang terhadap UUD NRI 1945 bersama DPR melalui rapat dengar pendapat.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Majelis Permusyawaratan Rakyat (MPR)",
+          "text": "Mahkamah Konstitusi menguji seluruh peraturan perundang-undangan dari tingkat pusat hingga peraturan daerah.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Dewan Perwakilan Rakyat (DPR)",
+          "text": "Majelis Permusyawaratan Rakyat membatalkan Undang-Undang yang bermasalah melalui sidang paripurna khusus.",
           "score": 0,
           "image_url": null
         }
       ],
       "correct_option": "B",
-      "explanation": "Konsep Dasar: Dalam sistem ketatanegaraan Indonesia pasca-amandemen UUD NRI Tahun 1945, kekuasaan kehakiman dijalankan oleh Mahkamah Agung (MA) dan Mahkamah Konstitusi (MK).\n\nMengapa B benar: Pasal 24C ayat (1) UUD NRI 1945 menegaskan bahwa Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-Undang Dasar.\n\nMengapa opsi lain salah: MA berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang (Pasal 24A); KY mengawasi perilaku hakim dan mengusulkan hakim agung (Pasal 24B); MPR mengubah/menetapkan UUD (Pasal 3); DPR membentuk UU (Pasal 20).",
-      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 60 & 69, UUD 1945 Pasal 24C) — Tingkat: Mudah"
+      "explanation": "Konsep Dasar: Dalam kekuasaan kehakiman pasca-amandemen UUD NRI Tahun 1945, kewenangan uji materiil (judicial review) dibagi secara tegas antara Mahkamah Konstitusi (MK) dan Mahkamah Agung (MA).\n\nMengapa B benar: Pasal 24C ayat (1) UUD NRI 1945 memberi kewenangan kepada MK untuk mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final guna menguji Undang-Undang terhadap UUD. Sementara Pasal 24A ayat (1) memberi kewenangan kepada MA untuk menguji peraturan perundang-undangan di bawah Undang-Undang (seperti PP, Perpres, Permen, dan Perda) terhadap Undang-Undang.\n\nMengapa opsi lain salah: MA tidak menguji UU terhadap UUD (opsi A); KY berwenang mengawasi perilaku hakim dan mengusulkan calon hakim agung, bukan menguji peraturan (opsi C); MK tidak menguji peraturan di bawah UU (opsi D); MPR tidak lagi berwenang membatalkan UU secara langsung (opsi E).",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 60 & 69, UUD 1945 Pasal 24A & 24C) — Tingkat: Sedang"
     },
     {
       "external_code": "TWK-P1-021",
@@ -909,43 +909,43 @@
       "sub_materi": "Empat Konsensus Kebangsaan",
       "is_official_2026": true,
       "package_tag": "paket-1-twk",
-      "question_text": "Dalam sejarah ketatanegaraan Indonesia, sempat terjadi perubahan bentuk negara menjadi negara serikat (RIS 1949) sebelum akhirnya kembali ke Negara Kesatuan Republik Indonesia (NKRI). Untuk menjaga keutuhan bangsa di masa depan, Pasal 37 ayat (5) UUD NRI Tahun 1945 menegaskan ketentuan penting mengenai perubahan UUD, yaitu ...",
+      "question_text": "Dalam sebuah seminar ketatanegaraan, seorang pengamat mengusulkan agar Indonesia mengubah bentuk negara dari negara kesatuan menjadi negara serikat melalui proses amandemen konstitusi di MPR demi memperluas otonomi daerah. Jika ditinjau berdasarkan hukum dasar tertulis Indonesia (UUD NRI Tahun 1945), usulan tersebut secara konstitusional tidak dapat dilaksanakan karena ...",
       "question_image_url": null,
       "options": [
         {
           "key": "A",
-          "text": "Sistem pemilihan presiden dapat diubah sewaktu-waktu oleh MPR tanpa syarat kuorum.",
+          "text": "Sistem otonomi daerah di Indonesia dilarang untuk diatur maupun diubah kembali oleh lembaga negara mana pun.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Seluruh pasal mengenai otonomi daerah dilarang untuk diubah oleh lembaga mana pun.",
+          "text": "Perubahan konstitusi hanya sah apabila diajukan oleh Presiden dengan persetujuan seluruh gubernur.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Perubahan UUD hanya boleh dilakukan apabila disetujui oleh seluruh gubernur di Indonesia.",
+          "text": "MPR tidak lagi memiliki kewenangan konstitusional untuk mengubah maupun menetapkan pasal dalam UUD.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Pemerintah pusat berwenang menghapuskan pemerintahan daerah apabila terjadi perbedaan pendapat.",
+          "text": "Bentuk negara serikat hanya dapat diberlakukan sementara apabila disetujui melalui referendum nasional.",
           "score": 0,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+          "text": "Bentuk Negara Kesatuan Republik Indonesia adalah konsensus final yang tidak dapat diubah.",
           "score": 5,
           "image_url": null
         }
       ],
       "correct_option": "E",
-      "explanation": "Konsep Dasar: Pasal 1 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' Untuk mengunci komitmen kebangsaan tersebut, hasil amandemen keempat UUD NRI 1945 menambahkan Pasal 37 ayat (5).\n\nMengapa E benar: Pasal 37 ayat (5) secara eksplisit berbunyi: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.' Ini menegaskan NKRI sebagai konsensus final bangsa Indonesia.\n\nMengapa opsi lain salah: Opsi A, B, C, dan D tidak sesuai dengan tata cara perubahan UUD yang diatur dalam Pasal 37 ayat (1)–(4) UUD NRI 1945.",
-      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 9 & UUD 1945 Pasal 37 ayat 5) — Tingkat: Sedang"
+      "explanation": "Konsep Dasar: Pasal 1 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.' Untuk menjaga keutuhan bangsa setelah pengalaman historis RIS 1949, Amandemen Keempat UUD NRI 1945 mengunci ketentuan tersebut dalam Pasal 37 ayat (5).\n\nMengapa E benar: Pasal 37 ayat (5) UUD NRI 1945 menyatakan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Artinya, meskipun otonomi daerah dapat dikembangkan melalui undang-undang dalam kerangka desentralisasi, bentuk negara kesatuan (NKRI) adalah harga mati yang tidak boleh diubah menjadi negara serikat melalui mekanisme amandemen apa pun.\n\nMengapa opsi lain salah: Opsi A keliru karena pasal pemerintahan daerah (Pasal 18) tetap berada dalam kerangka NKRI dan bukan materi yang dikunci oleh Pasal 37 ayat (5); opsi B dan D menyalahi prosedur Pasal 37 ayat (1)–(4); opsi C keliru karena MPR tetap berwenang mengubah/menetapkan UUD (Pasal 3 ayat (1)) kecuali bentuk NKRI.",
+      "source_ref": "Kurasi Materi TWK Pilar Negara ([276] hal. 9 & UUD 1945 Pasal 1 ayat 1, Pasal 37 ayat 5) — Tingkat: HOTS"
     },
     {
       "external_code": "TWK-P1-022",
@@ -1016,7 +1016,7 @@
         },
         {
           "key": "C",
-          "text": "Kebesaran jiwa para pendiri bangsa mengutamakan persatuan dan keutuhan Indonesia di atas kepentingan golongan.",
+          "text": "Kebesaran jiwa pendiri bangsa mengutamakan persatuan di atas kepentingan golongan.",
           "score": 5,
           "image_url": null
         },
@@ -1073,7 +1073,7 @@
         },
         {
           "key": "E",
-          "text": "Perppu tersebut harus dicabut agar kekuasaan eksekutif tetap terkontrol oleh lembaga legislatif.",
+          "text": "Perppu wajib dicabut agar kekuasaan eksekutif tetap terkontrol lembaga legislatif.",
           "score": 5,
           "image_url": null
         }
@@ -1184,7 +1184,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Hadirin dimohon segera menempati kursi yang telah disediakan agar acara dapat segera dimulai.",
+          "text": "Hadirin dimohon menempati kursi yang telah disediakan agar acara dapat segera dimulai.",
           "score": 5,
           "image_url": null
         },
@@ -1214,7 +1214,7 @@
         }
       ],
       "correct_option": "A",
-      "explanation": "Konsep Dasar: Kalimat efektif dalam bahasa Indonesia resmi harus memiliki subjek yang jelas dan hemat kata (tidak pleonasme atau bermakna ganda).\n\nMengapa A benar:\n1. Menghilangkan preposisi 'Bagi' atau 'Kepada' di awal kalimat karena membuat subjek kalimat menjadi hilang.\n2. Kata 'hadirin' sudah bermakna jamak (orang-orang yang hadir), sehingga tidak perlu ditambah 'para' maupun 'sekalian'/'semuanya'.\n3. Konjungsi 'agar' dan 'supaya' bermakna sama, sehingga cukup dipilih salah satu saja ('agar').\n\nMengapa opsi lain salah: Opsi B, C, D, dan E masih menyisakan pemborosan kata ('para hadirin', 'supaya agar', 'hadirin sekalian') atau kehilangan subjek akibat kata depan 'Bagi'/'Kepada'.",
+      "explanation": "Konsep Dasar: Kalimat efektif dalam bahasa Indonesia resmi harus memiliki subjek yang jelas dan hemat kata (tidak pleonasme, bermakna ganda, atau mengulang kata yang sama tanpa fungsi penegasan).\n\nMengapa A benar:\n1. Menghilangkan preposisi 'Bagi' atau 'Kepada' di awal kalimat karena membuat subjek kalimat menjadi hilang.\n2. Kata 'hadirin' sudah bermakna jamak (orang-orang yang hadir), sehingga tidak perlu ditambah 'para' maupun 'sekalian'/'semuanya'.\n3. Konjungsi 'agar' dan 'supaya' bermakna sama, sehingga cukup dipilih salah satu saja ('agar'), serta tidak mengulang kata 'segera' dua kali.\n\nMengapa opsi lain salah: Opsi B, C, D, dan E masih menyisakan pemborosan kata ('para hadirin', 'supaya agar', 'hadirin sekalian') atau kehilangan subjek akibat kata depan 'Bagi'/'Kepada'.",
       "source_ref": "Generated-2026 (TWK Bahasa Indonesia — Kalimat Efektif & Kehematan) — Tingkat: Sedang"
     },
     {
@@ -1224,7 +1224,7 @@
       "sub_materi": "Bahasa Indonesia",
       "is_official_2026": true,
       "package_tag": "paket-1-twk",
-      "question_text": "Cermati kalimat berikut:\n\"Pemerintah terus berupaya [...] kualitas layanan publik dengan [...] sistem administrasi berbasis digital sehingga [...] jumlah pengguna layanan daring meningkat pesat dibandingkan tahun lalu.\"\n\nPilihan kata berimbuhan baku yang paling tepat untuk melengkapi bagian rumpang tersebut secara berurutan adalah ...",
+      "question_text": "Cermati kalimat berikut:\n\"Pemerintah berupaya [...] pola layanan manual dengan [...] peraturan tata kelola administrasi elektronik sehingga terjadi [...] jumlah pengguna layanan daring yang signifikan dibandingkan tahun lalu.\"\n\nPilihan kata berimbuhan baku yang paling tepat untuk melengkapi bagian rumpang tersebut secara berurutan adalah ...",
       "question_image_url": null,
       "options": [
         {
@@ -1259,7 +1259,7 @@
         }
       ],
       "correct_option": "C",
-      "explanation": "Konsep Dasar: Ada dua aturan penting di soal ini—kaidah peluluhan fonem K, T, S, P pada awalan meN- dan ketepatan makna imbuhan ke-/peN- vs per-.\n\nMengapa C benar:\n1. Kata dasar 'ubah' mendapat awalan meN- menjadi 'mengubah' (bukan 'merubah').\n2. Kata dasar 'sah' (satu suku kata) mendapat imbuhan meN-...-kan menjadi 'mengesahkan' (bukan 'mensahkan').\n3. 'Penambahan' berarti perbuatan/proses menambah, sedangkan 'pertambahan' berarti perihal bertambah. Karena subjeknya adalah 'jumlah pengguna layanan daring meningkat', maka bentuk yang tepat adalah 'pertambahan'.\n\nMengapa opsi lain salah: Opsi A dan D memakai bentuk tidak baku 'merubah'; opsi A dan E memakai 'mensahkan'; opsi B salah memilih 'penambahan' alih-alih 'pertambahan'.",
+      "explanation": "Konsep Dasar: Soal ini menguji dua kaidah morfologi KBBI/EYD V: peluluhan fonem K, T, S, P pada awalan meN- dan ketepatan makna nomina peN- vs per-.\n\nMengapa C benar:\n1. Kata dasar 'ubah' mendapat awalan meN- menjadi 'mengubah' (bukan 'merubah').\n2. Kata dasar 'sah' (bersuku kata satu) mendapat imbuhan meN-...-kan menjadi 'mengesahkan' (bukan 'mensahkan').\n3. 'Penambahan' bermakna proses atau perbuatan menambah sesuatu oleh pelaku, sedangkan 'pertambahan' bermakna hal atau keadaan bertambah. Pada frasa 'terjadi pertambahan jumlah pengguna layanan daring yang signifikan', yang dimaksud adalah keadaan bertambahnya jumlah pengguna, sehingga bentuk tepatnya adalah 'pertambahan'.\n\nMengapa opsi lain salah: Opsi A dan D memakai bentuk tidak baku 'merubah'; opsi A dan E memakai 'mensahkan'; opsi B salah memilih 'penambahan' alih-alih 'pertambahan'.",
       "source_ref": "Kurasi Materi TWK Bahasa Indonesia ([276] hal. 13 & KBBI) — Tingkat: Sedang"
     },
     {
@@ -1274,7 +1274,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Seluruh warga daerah kini sudah mampu mengurus dokumen kependudukan secara mandiri tanpa kendala.",
+          "text": "Seluruh warga daerah kini sudah mampu mengurus seluruh dokumen kependudukan secara mandiri tanpa kendala apa pun.",
           "score": 0,
           "image_url": null
         },
@@ -1298,7 +1298,7 @@
         },
         {
           "key": "E",
-          "text": "Digitalisasi layanan kependudukan mempercepat proses administrasi, tetapi tetap memerlukan pemerataan akses dan pendampingan agar merata bagi semua warga.",
+          "text": "Digitalisasi layanan mempercepat administrasi, tetapi tetap butuh pemerataan akses dan pendampingan.",
           "score": 5,
           "image_url": null
         }
@@ -1325,13 +1325,13 @@
         },
         {
           "key": "B",
-          "text": "Instansi pemerintah perlu mengutamakan bahasa Indonesia yang jelas dan komunikatif dalam layanan resmi sebagai wujud ketaatan hukum dan keadilan akses informasi, sembari tetap menghargai pelestarian bahasa daerah.",
+          "text": "Layanan resmi perlu mengutamakan bahasa Indonesia yang jelas sesuai undang-undang sembari melestarikan bahasa daerah.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Penggunaan istilah asing dalam pengumuman resmi tetap dibenarkan selama diikuti terjemahan dalam satu bahasa daerah saja.",
+          "text": "Penggunaan istilah asing dalam pengumuman resmi tetap dibenarkan selama diikuti terjemahan dalam satu bahasa daerah setempat.",
           "score": 0,
           "image_url": null
         },

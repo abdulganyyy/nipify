@@ -14,13 +14,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyapa dengan ramah, membantu memandu pengisian formulir langkah demi langkah hingga tuntas sesuai prosedur, serta memastikan pemohon memahami alur antrean selanjutnya.",
+          "text": "Menyapa ramah dan memandu pengisian formulir hingga pemohon memahami alur antrean.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menyarankan pemohon lansia tersebut untuk pulang terlebih dahulu dan datang kembali besok bersama anggota keluarga yang paham teknologi.",
+          "text": "Menyarankannya pulang dan kembali besok bersama keluarga yang paham teknologi.",
           "score": 2,
           "image_url": null
         },
@@ -32,13 +32,13 @@
         },
         {
           "key": "D",
-          "text": "Tetap fokus memanggil nomor antrean reguler dan mengarahkan pemohon lansia untuk membaca papan petunjuk yang sudah terpasang di dinding.",
+          "text": "Tetap memanggil antrean reguler dan menunjuk papan petunjuk di dinding.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Meminta petugas keamanan atau mahasiswa magang di dekat pintu masuk untuk membantu membimbing pemohon lansia tersebut.",
+          "text": "Meminta petugas keamanan atau mahasiswa magang membimbing pemohon tersebut.",
           "score": 3,
           "image_url": null
         }
@@ -59,31 +59,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta maaf atas ketidaknyamanan yang dialami warga tersebut dan menyarankannya mengisi formulir pengaduan resmi agar dievaluasi pimpinan.",
+          "text": "Meminta maaf atas ketidaknyamanan lalu menyarankannya mengisi formulir pengaduan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Mendengarkan keluhan dengan tenang dan empati, meminta maaf atas kurang tersampaikannya informasi perubahan syarat, menjelaskan kekurangan berkas dengan ramah, serta memberi arahan solusi tercepat untuk melengkapinya sesuai SOP.",
+          "text": "Mendengarkan keluhan dengan empati, meminta maaf atas keterlambatan info, serta memandu solusi sesuai SOP.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menghentikan percakapan sementara dan memanggil petugas keamanan karena warga berbicara dengan nada tinggi di ruang pelayanan.",
+          "text": "Menghentikan percakapan dan memanggil keamanan karena warga bernada tinggi.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menenangkan warga tersebut dengan sopan lalu menjelaskan secara objektif aturan baru yang berlaku sambil menunjukkan salinan surat edaran resminya.",
+          "text": "Menenangkan warga dengan sopan dan menunjukkan salinan aturan baru yang berlaku.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menegaskan bahwa informasi syarat baru sudah diumumkan di situs web resmi sehingga kelalaian pemohon bukan menjadi tanggung jawab petugas.",
+          "text": "Menegaskan syarat baru sudah diumumkan di situs web sehingga bukan salah petugas.",
           "score": 2,
           "image_url": null
         }
@@ -110,25 +110,25 @@
         },
         {
           "key": "B",
-          "text": "Menolak menerima berkas karena loket sudah bersiap tutup dan memintanya kembali besok pagi lebih awal.",
+          "text": "Menolak berkas karena loket bersiap tutup dan memintanya kembali besok pagi.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Tetap melayani dengan ramah dan cekatan hingga berkas terverifikasi dan selesai diproses meski sedikit memakan waktu awal istirahat, dengan tetap menjaga ketelitian SOP.",
+          "text": "Tetap melayani cekatan hingga selesai sesuai SOP meski memakai awal waktu istirahat.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Meminta warga tersebut menunggu di kursi ruang tunggu hingga jam istirahat berakhir agar sesuai dengan ketentuan jam kerja.",
+          "text": "Meminta warga menunggu di ruang tunggu hingga jam istirahat kantor selesai.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menerima berkas pendaftarannya terlebih dahulu dan menjanjikan akan langsung memprosesnya tepat setelah jam istirahat selesai.",
+          "text": "Menerima berkas terlebih dahulu dan memprosesnya tepat setelah istirahat selesai.",
           "score": 3,
           "image_url": null
         }
@@ -155,25 +155,25 @@
         },
         {
           "key": "B",
-          "text": "Menolak amplop dengan tegas dan langsung memanggil nomor antrean berikutnya tanpa memberikan penjelasan panjang.",
+          "text": "Menolak amplop dengan tegas dan langsung memanggil nomor antrean berikutnya.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menerima amplop setelah jam pelayanan berakhir sebagai bentuk penghormatan agar tidak menyinggung perasaan kenalan lama.",
+          "text": "Menerima amplop seusai pelayanan berakhir agar tidak menyinggung kenalan.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menolak pemberian secara santun namun tegas, menjelaskan bahwa seluruh pemohon berhak atas antrean yang adil tanpa biaya tambahan, lalu melayani berkasnya sesuai nomor urut.",
+          "text": "Menolak pemberian secara santun, menjelaskan hak antrean adil, dan melayani sesuai urutannya.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Meminta rekan kerja lain di loket sebelah untuk memproses berkas kenalan tersebut agar Anda terhindar dari konflik kepentingan.",
+          "text": "Meminta rekan di loket sebelah memproses berkasnya agar bebas konflik kepentingan.",
           "score": 3,
           "image_url": null
         }
@@ -194,19 +194,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Berusaha bekerja lebih cepat di meja layanan masing-masing dan bersedia lembur bila antrean masih menumpuk pada sore hari.",
+          "text": "Bekerja lebih cepat di loket masing-masing dan siap lembur bila antrean menumpuk.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menganggap keterlambatan tersebut wajar karena volume pemohon sedang meningkat dan formulir memang harus diisi dengan cermat.",
+          "text": "Menganggap hal itu wajar karena volume pemohon sedang meningkat dan formulir perlu cermat.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Mencatat seluruh temuan kendala pengisian formulir dalam laporan evaluasi bulanan untuk ditindaklanjuti oleh pimpinan.",
+          "text": "Mencatat kendala pengisian formulir dalam laporan bulanan untuk ditindaklanjuti pimpinan.",
           "score": 4,
           "image_url": null
         },
@@ -218,7 +218,7 @@
         },
         {
           "key": "E",
-          "text": "Menganalisis titik kesalahan pengisian bersama tim, menyusun draf perbaikan berkelanjutan berupa contoh visual formulir yang mudah dipahami serta meja pra-verifikasi singkat, lalu mengusulkannya kepada pimpinan untuk diterapkan.",
+          "text": "Menganalisis kesalahan bersama tim, lalu mengusulkan panduan visual formulir ke pimpinan.",
           "score": 5,
           "image_url": null
         }
@@ -239,19 +239,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyapa dengan ekspresi ramah, memastikan posisi wajah terlihat jelas, berkomunikasi dengan sabar menggunakan media tulisan atau visual yang mudah dipahami, dan mendampingi prosesnya hingga selesai.",
+          "text": "Menyapa ramah dengan tatap muka jelas, berkomunikasi via tulisan, dan mendampingi hingga tuntas.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Meminta rekan kerja dari unit lain yang sedikit mengenal bahasa isyarat untuk menggantikan posisi Anda sementara di loket.",
+          "text": "Meminta rekan unit lain yang sedikit mengerti isyarat menggantikan Anda sementara.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Meminta pemohon tersebut melalui gerakan tangan agar datang kembali nanti bersama pendamping keluarga supaya tidak terjadi salah paham.",
+          "text": "Mengisyaratkan agar pemohon kembali bersama pendamping supaya tidak salah paham.",
           "score": 1,
           "image_url": null
         },
@@ -263,7 +263,7 @@
         },
         {
           "key": "E",
-          "text": "Memproses dokumennya secepat mungkin secara diam agar pelayanan segera selesai dan antrean di belakangnya cepat bergerak.",
+          "text": "Memproses dokumennya dengan cepat secara diam agar antrean di belakang bergerak.",
           "score": 2,
           "image_url": null
         }
@@ -284,31 +284,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta maaf dan menyarankan pemohon datang kembali ke loket informasi besok pagi agar langsung diarahkan ke petugas revisi tanpa perlu mengambil nomor antrean reguler.",
+          "text": "Meminta maaf dan menyarankan datang besok pagi langsung ke loket revisi.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Meminta maaf secara tulus atas kekeliruan internal, segera memverifikasi ulang data yang benar, memproses perbaikan dan pencetakan ulang tanpa syarat yang menyulitkan, serta mengonfirmasi waktu pengambilan yang pasti kepada pemohon.",
+          "text": "Meminta maaf tulus, segera memverifikasi ulang data, serta mencetak perbaikan tanpa menyulitkan pemohon.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menjelaskan bahwa dokumen yang sudah disahkan pejabat tidak dapat diubah langsung sehingga pemohon perlu mengajukan surat permohonan revisi dari awal.",
+          "text": "Menjelaskan dokumen sah harus diajukan lewat surat permohonan revisi ulang.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menyampaikan bahwa pemohon seharusnya memeriksa kembali seluruh rincian data di loket sebelum menandatangani tanda terima dokumen.",
+          "text": "Menyampaikan pemohon seharusnya memeriksa ulang rincian data di loket tadi.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mencatat laporan kesalahan tersebut dalam buku log pengaduan dan meneruskannya ke bagian tata usaha untuk dijadwalkan ulang.",
+          "text": "Mencatat laporan kesalahan pada buku log dan meneruskannya ke tata usaha.",
           "score": 3,
           "image_url": null
         }
@@ -329,7 +329,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta pemohon menunggu sekitar satu menit agar Anda dapat membalas pesan teman supaya notifikasi tidak terus berbunyi.",
+          "text": "Meminta pemohon menunggu sebentar untuk membalas pesan agar notifikasi berhenti.",
           "score": 2,
           "image_url": null
         },
@@ -341,19 +341,19 @@
         },
         {
           "key": "C",
-          "text": "Mengaktifkan mode senyap pada ponsel dan memusatkan perhatian sepenuhnya pada pelayanan masyarakat yang ramah serta cekatan hingga jam istirahat tiba.",
+          "text": "Mengaktifkan mode senyap pada ponsel dan fokus melayani masyarakat hingga jam istirahat.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Meminta rekan loket sebelah menangani antrean Anda sebentar sementara Anda keluar ruangan untuk menelepon teman tersebut.",
+          "text": "Meminta rekan menggantikan sebentar selagi Anda menelepon teman di luar ruangan.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Membaca isi pesan sekilas di sela-sela pergantian nomor antrean agar tidak penasaran dan membalasnya nanti sore.",
+          "text": "Membaca isi pesan sekilas di sela pergantian antrean dan membalasnya nanti sore.",
           "score": 3,
           "image_url": null
         }
@@ -374,13 +374,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta seluruh pemohon yang mendaftar secara daring untuk menjadwal ulang kedatangan pada hari berikutnya agar ruang tunggu tidak penuh.",
+          "text": "Meminta pendaftar daring menjadwal ulang kedatangan pada hari kerja berikutnya.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menutup loket sementara waktu sampai jaringan pulih sepenuhnya agar pencatatan data tidak berantakan.",
+          "text": "Menutup loket sementara sampai jaringan pulih agar pencatatan data tidak kacau.",
           "score": 1,
           "image_url": null
         },
@@ -392,7 +392,7 @@
         },
         {
           "key": "D",
-          "text": "Menjelaskan kendala teknis secara terbuka dan ramah kepada masyarakat, mengoordinasikan tim untuk mengalihkan verifikasi dan antrean secara manual sementara secara tertib agar layanan tetap berjalan, sambil melaporkan gangguan ke tim TI.",
+          "text": "Menjelaskan kendala secara terbuka, mengalihkan antrean ke manual tertib, dan melapor ke tim TI.",
           "score": 5,
           "image_url": null
         },
@@ -425,25 +425,25 @@
         },
         {
           "key": "B",
-          "text": "Menunggu rekan kerja di unit baru menyapa dan menjelaskan kebiasaan kerja mereka terlebih dahulu agar tidak terkesan terlalu mencampuri.",
+          "text": "Menunggu rekan unit baru menyapa dan menjelaskan kebiasaan kerja mereka terlebih dulu.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Meminta atasan memperkenalkan Anda secara resmi dalam forum apel pagi agar seluruh subbagian mengetahui posisi tugas Anda.",
+          "text": "Meminta atasan memperkenalkan Anda secara resmi saat apel pagi seluruh subbagian.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Tetap menjalankan tugas sesuai pola efektif dari unit lama selama target pekerjaan individu dapat diselesaikan tepat waktu.",
+          "text": "Tetap memakai pola kerja unit lama selama target individu selesai tepat waktu.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Proaktif memperkenalkan diri, membangun komunikasi terbuka dengan rekan lintas subbagian, mempelajari alur kerja tim baru, dan mengajak berdiskusi guna menyelaraskan kontribusi program kerja.",
+          "text": "Proaktif mengenal rekan lintas subbagian, mempelajari alur baru, dan menyelaraskan peran tim.",
           "score": 5,
           "image_url": null
         }
@@ -464,19 +464,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Berinisiatif mengundang perwakilan kedua tim dalam pertemuan koordinasi singkat untuk memetakan kendala secara objektif, menyepakati batas peran yang jelas, dan membangun kesepakatan alur kerja bersama agar proyek berjalan lagi.",
+          "text": "Mengundang kedua tim berkoordinasi untuk memetakan kendala dan menyepakati pembagian peran.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Tetap memindai dokumen yang kebetulan sudah siap di bagian Anda saja agar progres laporan individu tidak ikut terhambat.",
+          "text": "Tetap memindai dokumen yang sudah siap di bagian Anda agar laporan tidak terhambat.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menghentikan seluruh proses pemindaian sementara waktu karena Anda tidak memiliki kewenangan menentukan siapa yang wajib memvalidasi berkas.",
+          "text": "Menghentikan pemindaian sementara karena bukan wewenang Anda menentukan tugas.",
           "score": 1,
           "image_url": null
         },
@@ -488,7 +488,7 @@
         },
         {
           "key": "E",
-          "text": "Meminta kedua tim menyelesaikan perbedaan pendapat mereka terlebih dahulu dan menghubungi Anda kembali setelah ada kejelasan.",
+          "text": "Meminta kedua tim menuntaskan silang pendapat dulu lalu menghubungi Anda kembali.",
           "score": 2,
           "image_url": null
         }
@@ -509,31 +509,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengirimkan surat undangan resmi kepada seluruh instansi terkait secepat mungkin lalu memfokuskan tim internal untuk menyiapkan materi paparan.",
+          "text": "Mengirim undangan resmi secepatnya lalu memfokuskan tim menyusun paparan.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Segera memetakan pemangku kepentingan terkait, menjalin komunikasi proaktif dengan dinas, perangkat desa, dan komunitas sejak tahap awal, menyepakati pembagian peran kolaboratif, dan memantau kesiapan bersama secara berkala.",
+          "text": "Memetakan seluruh mitra sejak awal, menyepakati pembagian peran bersama, dan memantau progres berkala.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menyiapkan seluruh konsep dan teknis acara secara internal terlebih dahulu, kemudian melibatkan perangkat desa serta komunitas hanya sebagai peserta pada hari pelaksanaan.",
+          "text": "Menyiapkan konsep internal penuh lalu mengundang desa sekadar sebagai peserta.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Memprioritaskan koordinasi intensif dengan dinas induk saja agar rantai komando tetap ringkas mengingat waktu persiapan sangat singkat.",
+          "text": "Memprioritaskan koordinasi dengan dinas induk saja karena waktu amat singkat.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Membuat grup pesan singkat setelah surat tugas resmi terbit untuk menyepakati jadwal gladi resik beberapa hari menjelang acara.",
+          "text": "Membuat grup pesan setelah surat terbit untuk membahas jadwal gladi resik.",
           "score": 3,
           "image_url": null
         }
@@ -560,19 +560,19 @@
         },
         {
           "key": "B",
-          "text": "Mempertahankan rancangan awal secara santun berdasarkan data internal instansi serta meminta mitra memahami keterbatasan anggaran pemerintah.",
+          "text": "Mempertahankan rancangan awal secara santun berdasar data internal dan batas anggaran.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menanggapi kritik dengan terbuka dan tenang, menggali poin masukan berbasis pengalaman lapangan dari mitra, lalu mengajak bersama-sama menyempurnakan rancangan program agar hasilnya lebih tepat sasaran.",
+          "text": "Menanggapi kritik secara terbuka, menggali data lapangan mitra, dan menyempurnakan program bersama.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menyampaikan bahwa kerangka program tersebut sudah disetujui dalam rencana kerja tahunan sehingga sangat sulit diubah pada tahap ini.",
+          "text": "Menyampaikan kerangka program sudah disahkan rencana kerja tahunan sehingga sulit diubah.",
           "score": 2,
           "image_url": null
         },
@@ -599,7 +599,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Menghubungi rekan tersebut untuk menanyakan perkiraan kapan ia bisa menyelesaikan bagiannya agar tim mengetahui kepastian jadwal.",
+          "text": "Menghubungi rekan tersebut menanyakan perkiraan waktu ia bisa menyelesaikan bagiannya.",
           "score": 2,
           "image_url": null
         },
@@ -611,19 +611,19 @@
         },
         {
           "key": "C",
-          "text": "Mengajukan permohonan perpanjangan tenggat laporan tim kepada pimpinan karena adanya anggota yang berhalangan mendadak.",
+          "text": "Mengajukan perpanjangan tenggat laporan kepada pimpinan karena anggota berhalangan.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menunjukkan empati kepada rekan yang tertimpa musibah, segera berkoordinasi dengan anggota tim lain dan atasan untuk membagi sementara porsi tugas mendesak tersebut, serta menyatukan data agar target tim tercapai tepat waktu.",
+          "text": "Berempati lalu berkoordinasi dengan tim dan atasan untuk membagi sementara tugas yang tertunda.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Melaporkan kondisi rekan tersebut kepada atasan dan menunggu penunjukan personel pengganti resmi sebelum bertindak.",
+          "text": "Melapor ke atasan dan menunggu penunjukan personel pengganti resmi sebelum bertindak.",
           "score": 3,
           "image_url": null
         }
@@ -644,13 +644,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengirimkan pesan pengingat secara rutin setiap dua hari sekali di grup koordinasi agar perwakilan tersebut merasa terdorong segera mengirim data.",
+          "text": "Mengirim pengingat rutin tiap dua hari di grup koordinasi agar segera ditindaklanjuti.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menggunakan data estimasi tahun sebelumnya tanpa menunggu kiriman terbaru dari instansi tersebut agar jadwal integrasi tim tidak mundur.",
+          "text": "Memakai data estimasi tahun lalu tanpa menunggu kiriman baru agar jadwal tidak mundur.",
           "score": 2,
           "image_url": null
         },
@@ -668,7 +668,7 @@
         },
         {
           "key": "E",
-          "text": "Menghubungi narahubung mitra secara personal dengan pendekatan bersahabat untuk menggali kendala teknis yang dihadapinya, lalu menawarkan bantuan penyelarasan format atau diskusi singkat agar data segera dapat dikirim.",
+          "text": "Menghubungi narahubung secara personal untuk menggali kendala teknis dan membantu sinkronisasi.",
           "score": 5,
           "image_url": null
         }
@@ -689,7 +689,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Memadukan rapat tatap muka yang terstruktur untuk menyepakati keputusan utama serta ringkasan poin tindak lanjut di kanal digital, sehingga seluruh anggota dari kedua generasi merasa dihargai dan aktif berkolaborasi.",
+          "text": "Memadukan rapat tatap muka untuk keputusan utama dan kanal digital untuk tindak lanjut cepat.",
           "score": 5,
           "image_url": null
         },
@@ -707,13 +707,13 @@
         },
         {
           "key": "D",
-          "text": "Memisahkan sub-tugas pegawai muda dan pegawai senior ke dalam alur kerja terpisah agar tidak timbul pergesekan gaya komunikasi.",
+          "text": "Memisahkan sub-tugas pegawai muda dan senior ke alur terpisah agar tidak bergesekan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mewajibkan pegawai senior menyesuaikan diri sepenuhnya dengan komunikasi serba digital karena cara tersebut paling efisien bagi organisasi modern.",
+          "text": "Mewajibkan pegawai senior beralih penuh ke komunikasi digital demi efisiensi kerja.",
           "score": 2,
           "image_url": null
         }
@@ -734,31 +734,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengucapkan terima kasih di grup koordinasi acara lalu menutup atau mengarsipkan grup tersebut supaya tidak membebani anggota.",
+          "text": "Mengucapkan terima kasih di grup koordinasi lalu mengarsipkan grup tersebut.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menyampaikan apresiasi resmi atas kontribusi seluruh mitra, membagikan laporan evaluasi serta dampak kegiatan secara transparan, dan menjaga komunikasi positif berkelanjutan untuk membuka peluang kolaborasi berikutnya.",
+          "text": "Menyampaikan apresiasi resmi, membagikan laporan dampak kegiatan, dan menjaga komunikasi kolaborasi lanjutan.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menghubungi kembali pihak perguruan tinggi dan asosiasi profesi hanya apabila pada tahun anggaran berikutnya instansi memiliki kegiatan serupa.",
+          "text": "Menghubungi mitra kembali hanya bila tahun depan ada kegiatan serupa.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Mengirimkan surat ucapan terima kasih resmi kepada pimpinan masing-masing lembaga mitra dan menyimpan daftar kontak narahubung di arsip divisi.",
+          "text": "Mengirim surat ucapan terima kasih resmi dan menyimpan kontak narahubung.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menganggap hubungan kerja sama selesai secara otomatis setelah berita acara serah terima pertanggungjawaban kegiatan ditandatangani.",
+          "text": "Menganggap kerja sama usai otomatis setelah berita acara ditandatangani.",
           "score": 1,
           "image_url": null
         }
@@ -779,7 +779,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Berinteraksi seperlunya saja dengan tetangga supaya terhindar dari kesalahan adat yang berpotensi menyinggung masyarakat setempat.",
+          "text": "Berinteraksi seperlunya dengan tetangga agar terhindar dari kesalahan adat setempat.",
           "score": 3,
           "image_url": null
         },
@@ -791,13 +791,13 @@
         },
         {
           "key": "C",
-          "text": "Bersikap ramah dan proaktif membaur secara santun, mulai mempelajari kosakata serta adat setempat sebagai bentuk penghormatan, dan berpartisipasi aktif dalam kegiatan warga.",
+          "text": "Proaktif membaur secara santun, mempelajari adat setempat, dan aktif dalam kegiatan warga.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Lebih banyak bergaul dengan sesama pegawai perantau yang memiliki kesamaan bahasa dan latar belakang budaya agar merasa nyaman.",
+          "text": "Lebih banyak bergaul dengan sesama perantau berlatar belakang sama agar lebih nyaman.",
           "score": 2,
           "image_url": null
         },
@@ -836,19 +836,19 @@
         },
         {
           "key": "C",
-          "text": "Ikut tersenyum ringan agar suasana tetap cair karena menganggap hal tersebut sekadar candaan keakraban biasa antarpegawai.",
+          "text": "Ikut tersenyum ringan karena menganggap hal itu sekadar candaan keakraban di kantor.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Mengingatkan rekan-rekan secara santun dan elegan untuk saling menghormati keragaman logat maupun budaya di kantor, lalu merangkul pegawai baru tersebut dalam perbincangan yang setara.",
+          "text": "Mengingatkan rekan secara santun untuk menghormati keragaman logat dan merangkul pegawai baru.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Tidak ikut tertawa dan memilih fokus menyelesaikan makan siang lebih cepat agar tidak terlibat dalam suasana canggung tersebut.",
+          "text": "Tidak ikut tertawa dan mempercepat makan siang agar tidak terlibat suasana canggung.",
           "score": 2,
           "image_url": null
         }
@@ -869,13 +869,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Menanyakan kesediaan sukarela siapa saja yang dapat hadir sejak pagi tanpa mengubah susunan jadwal kegiatan yang sudah dibuat.",
+          "text": "Menanyakan kesediaan sukarela anggota yang bisa hadir tanpa mengubah susunan jadwal.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Tetap mempertahankan jadwal Minggu pagi dan mewajibkan seluruh anggota tim hadir tepat waktu demi menjaga keseriusan kegiatan.",
+          "text": "Mempertahankan jadwal Minggu pagi dan mewajibkan seluruh tim hadir tepat waktu.",
           "score": 1,
           "image_url": null
         },
@@ -893,7 +893,7 @@
         },
         {
           "key": "E",
-          "text": "Mengajak tim dan perwakilan warga bermusyawarah untuk menyesuaikan waktu kegiatan atau membagi sesi secara inklusif sehingga semua pihak dapat beribadah dengan tenang dan tetap terlibat dalam kegiatan sosial.",
+          "text": "Bermusyawarah dengan tim dan warga untuk menyesuaikan jadwal agar semua pihak dapat beribadah.",
           "score": 5,
           "image_url": null
         }
@@ -914,7 +914,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Menerima jamuan dengan ekspresi ramah dan tulus, mencicipinya secara wajar sebagai bentuk penghormatan atas ketulusan tuan rumah, serta mengapresiasi kekayaan kuliner lokal tersebut.",
+          "text": "Menerima jamuan dengan ramah, mencicipi secara wajar, dan mengapresiasi kuliner tuan rumah.",
           "score": 5,
           "image_url": null
         },
@@ -926,7 +926,7 @@
         },
         {
           "key": "C",
-          "text": "Meminta pendamping lokal membelikan makanan lain dari luar secara diam-diam karena Anda khawatir tidak kuat memakannya.",
+          "text": "Meminta pendamping lokal membelikan makanan lain dari luar karena khawatir tidak kuat.",
           "score": 1,
           "image_url": null
         },
@@ -938,7 +938,7 @@
         },
         {
           "key": "E",
-          "text": "Membiarkan hidangan tetap utuh di piring tanpa mencicipinya, namun tetap duduk tersenyum bersama rombongan hingga jamuan selesai.",
+          "text": "Membiarkan hidangan tetap utuh namun tetap duduk tersenyum bersama hingga jamuan usai.",
           "score": 2,
           "image_url": null
         }
@@ -959,31 +959,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mendukung penuh sikap tokoh adat dalam menjaga kemurnian tradisi, sambil menyarankan kelompok pemuda berfokus pada promosi digital saja.",
+          "text": "Mendukung sikap tokoh adat serta menyarankan pemuda berfokus di promosi digital.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Memfasilitasi dialog inklusif antara kelompok pemuda dan tokoh adat untuk saling memahami kekhawatiran masing-masing, lalu merumuskan konsep kolaboratif yang memadukan kemasan menarik tanpa melanggar pakem adat setempat.",
+          "text": "Memfasilitasi dialog pemuda dan tokoh adat untuk merumuskan konsep kreatif yang tetap menjaga pakem lokal.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menunda pelaksanaan seluruh program desa wisata hingga kedua kelompok masyarakat dapat berdamai dengan sendirinya.",
+          "text": "Menunda seluruh program desa wisata hingga kedua pihak berdamai sendiri.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Mengusulkan mekanisme pemungutan suara terbanyak dalam rapat desa agar keputusan segera final dan proyek tetap berjalan.",
+          "text": "Mengusulkan pemungutan suara terbanyak dalam rapat desa agar proyek berjalan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Memilih konsep festival modern secara sepihak karena potensi pendapatan ekonomi bagi desa jauh lebih besar dibandingkan konsep tradisional.",
+          "text": "Memilih konsep modern sepihak karena potensi ekonomi wisata jauh lebih besar.",
           "score": 1,
           "image_url": null
         }
@@ -1004,19 +1004,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengusulkan kepada ketua RT agar keluhan tersebut dijawab secara kolektif dalam agenda rapat bulanan warga berikutnya.",
+          "text": "Mengusulkan ke ketua RT agar keluhan dijawab kolektif pada rapat bulanan berikutnya.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Membiarkan pesan tersebut berlalu di grup karena ia sendiri selama ini jarang berpartisipasi dalam kerja bakti lingkungan.",
+          "text": "Membiarkan pesan itu berlalu karena ia jarang ikut serta dalam kerja bakti warga.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menghubungi atau menyapanya secara personal dengan ramah, mendengarkan kekhawatirannya tanpa prasangka, menjelaskan transparansi penggunaan dana secara jernih, dan mengajaknya terlibat pada pertemuan warga berikutnya.",
+          "text": "Menyapanya secara personal dengan ramah, menjelaskan rincian dana, dan mengajaknya ikut rapat.",
           "score": 5,
           "image_url": null
         },
@@ -1061,19 +1061,19 @@
         },
         {
           "key": "C",
-          "text": "Menampilkan dua budaya daerah dari kelompok dengan jumlah pegawai terbanyak saja karena keterbatasan waktu dan anggaran.",
+          "text": "Menampilkan dua budaya dari kelompok terbanyak karena keterbatasan waktu dan dana.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Merancang tema besar 'Harmoni Nusantara' yang melibatkan seluruh perwakilan pegawai secara kreatif dan terpadu—misalnya melalui busana, kuliner, atau pertunjukan kolaborasi lintas budaya—sehingga semua latar belakang merasa dihargai dan terintegrasi.",
+          "text": "Mengusung tema terpadu yang melibatkan semua perwakilan budaya secara adil dalam ragam format.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Hanya menampilkan budaya daerah tempat kantor instansi berdiri sebagai wujud penghormatan terhadap tuan rumah wilayah setempat.",
+          "text": "Hanya menampilkan budaya daerah tempat kantor berdiri sebagai penghormatan tuan rumah.",
           "score": 3,
           "image_url": null
         }
@@ -1100,13 +1100,13 @@
         },
         {
           "key": "B",
-          "text": "Berusaha sangat berhati-hati dan menjaga jarak ucapan saat berbincang agar tidak secara tidak sengaja menyinggung perasaan mereka.",
+          "text": "Menjaga jarak ucapan saat berbincang agar tidak tanpa sengaja menyinggung perasaan.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Memberi mereka ruang waktu selama beberapa minggu pertama untuk beradaptasi sambil sesekali menanyakan kendala pekerjaan.",
+          "text": "Memberi ruang waktu beberapa minggu untuk beradaptasi sambil sesekali menanyakan kendala.",
           "score": 3,
           "image_url": null
         },
@@ -1118,7 +1118,7 @@
         },
         {
           "key": "E",
-          "text": "Proaktif menyapa dengan hangat, melibatkan keduanya secara setara dalam diskusi kerja maupun kebersamaan tim sambil tetap memperhatikan kenyamanan aksesibilitas, sehingga tercipta lingkungan kerja yang inklusif dan harmonis.",
+          "text": "Menyapa hangat dan melibatkan keduanya setara dalam tim sembari menjaga kenyamanan aksesibilitas.",
           "score": 5,
           "image_url": null
         }
@@ -1139,13 +1139,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Segera mempelajari panduan aplikasi TTE secara mandiri maupun berkonsultasi dengan pengelola TI hingga mahir, lalu menerapkannya secara konsisten pada seluruh persuratan dinas.",
+          "text": "Segera mempelajari panduan maupun berkonsultasi ke tim TI agar konsisten memakai sistem baru.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Meminta rekan kerja yang lebih paham membantu memproses pengajuan TTE dokumen Anda pada minggu pertama sambil Anda mengamati caranya.",
+          "text": "Meminta rekan yang paham membantu proses pengajuan TTE di minggu awal sambil mengamati.",
           "score": 3,
           "image_url": null
         },
@@ -1163,7 +1163,7 @@
         },
         {
           "key": "E",
-          "text": "Tetap memakai tanda tangan basah untuk surat-surat mendesak sambil sesekali mencoba aplikasi baru apabila pekerjaan sedang senggang.",
+          "text": "Tetap memakai tanda tangan basah untuk surat mendesak sambil sesekali mencoba aplikasi.",
           "score": 2,
           "image_url": null
         }
@@ -1184,31 +1184,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Segera mengisi data dan kata sandi pada tautan tersebut karena pengirim mencantumkan logo resmi serta batas waktu verifikasi yang mendesak.",
+          "text": "Segera mengisi data dan kata sandi pada tautan karena batas waktu mendesak.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Tidak mengklik tautan maupun membagikan kredensial, mengecek kebenaran informasi lewat kanal resmi instansi, lalu segera melaporkan indikasi phishing tersebut ke tim keamanan siber/TI dan mengingatkan rekan sekantor agar waspada.",
+          "text": "Tidak mengklik tautan, mengecek ke kanal resmi instansi, lalu melapor ke tim TI serta mengingatkan rekan kerja.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menghapus surel tersebut dari kotak masuk dan mengonfirmasi secara langsung ke bagian kepegawaian kantor apakah ada program pembaruan data.",
+          "text": "Menghapus surel tersebut lalu mengonfirmasi langsung ke bagian kepegawaian.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Membuka tautan tersebut terlebih dahulu menggunakan ponsel pribadi untuk melihat tampilannya sebelum memutuskan akan mengisi data atau tidak.",
+          "text": "Membuka tautan memakai ponsel pribadi dulu untuk melihat tampilannya.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Membiarkan saja surel tersebut di kotak masuk tanpa mengklik tautannya agar terhindar dari risiko pencurian akun.",
+          "text": "Membiarkan surel itu di kotak masuk tanpa mengklik tautan berbahaya.",
           "score": 3,
           "image_url": null
         }
@@ -1235,19 +1235,19 @@
         },
         {
           "key": "B",
-          "text": "Mengikuti pola menyalin hasil AI agar target penyelesaian dokumen mingguan tim dapat dipenuhi lebih cepat.",
+          "text": "Mengikuti pola menyalin hasil AI agar target penyelesaian dokumen mingguan lebih cepat.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Memanfaatkan AI secara bijak dan etis sebagai alat bantu kerangka atau penyuntingan, selalu memverifikasi seluruh fakta dan regulasi dari sumber primer resmi tanpa mengunggah data rahasia instansi, serta mengajak rekan menerapkan standar verifikasi yang sama.",
+          "text": "Memakai AI sebagai alat bantu dengan verifikasi sumber primer, jaga data rahasia, dan ajak tim.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Tetap memakai keluaran AI apabila susunan kalimatnya sudah terlihat meyakinkan sambil mengoreksi angka yang tampak ganjil saja.",
+          "text": "Tetap memakai keluaran AI bila kalimatnya meyakinkan dan mengoreksi angka ganjil saja.",
           "score": 3,
           "image_url": null
         },
@@ -1280,7 +1280,7 @@
         },
         {
           "key": "B",
-          "text": "Meminta rekan tersebut mengirimkan fail daftar penerima langsung lewat pesan pribadi kepada atasan saja.",
+          "text": "Meminta rekan mengirim fail daftar penerima langsung lewat pesan pribadi ke atasan saja.",
           "score": 4,
           "image_url": null
         },
@@ -1292,13 +1292,13 @@
         },
         {
           "key": "D",
-          "text": "Mengingatkan rekan secara sopan mengenai etika perlindungan data pribadi warga, lalu mengarahkan agar fail dikirim melalui kanal resmi internal instansi dengan pengaturan hak akses terbatas.",
+          "text": "Mengingatkan etika perlindungan data pribadi dan mengarahkan pengiriman lewat kanal resmi terbatas.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menyarankan rekan untuk menarik kembali pesan fail tersebut setelah dibaca oleh seluruh anggota grup yang membutuhkan.",
+          "text": "Menyarankan rekan menarik kembali pesan fail setelah dibaca oleh seluruh anggota grup.",
           "score": 3,
           "image_url": null
         }
@@ -1331,19 +1331,19 @@
         },
         {
           "key": "C",
-          "text": "Mengusulkan dalam rapat evaluasi anggaran agar instansi segera membeli sistem perangkat lunak pelaporan komersial dari vendor luar.",
+          "text": "Mengusulkan dalam rapat evaluasi agar instansi membeli perangkat lunak dari vendor.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Tetap menjalankan metode salin manual sebagaimana biasa karena cara tersebut sudah dipahami dan digunakan sejak lama.",
+          "text": "Tetap memakai metode salin manual seperti biasa karena sudah dipahami sejak lama.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Merancang templat pelaporan daring terstandar atau dasbor kompilasi otomatis sederhana yang mudah diisi tiap kecamatan, mengujicobakannya bersama tim, lalu mengusulkannya kepada pimpinan untuk diterapkan guna memangkas waktu dan galat.",
+          "text": "Merancang templat daring terstandar dengan rekap otomatis dan mengusulkannya kepada pimpinan.",
           "score": 5,
           "image_url": null
         }
@@ -1364,19 +1364,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Tetap tenang dan tidak terpancing berdebat emosional, segera berkoordinasi dengan tim humas atau pimpinan untuk menyiapkan konten klarifikasi resmi berbasis data yang jelas dan santun, lalu menayangkannya di kanal resmi.",
+          "text": "Tetap tenang lalu berkoordinasi dengan tim humas untuk menerbitkan klarifikasi resmi yang santun.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Segera menghapus komentar berisi tautan palsu tersebut tanpa komentar tambahan agar tidak dibaca oleh pengguna media sosial lainnya.",
+          "text": "Segera menghapus komentar berisi tautan palsu itu tanpa penjelasan agar tidak dibaca.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Membalas komentar tersebut dengan kalimat keras dan menyindir pengirimnya supaya memberikan efek jera bagi penyebar hoaks.",
+          "text": "Membalas komentar dengan nada keras dan sindiran untuk memberi efek jera pelaku.",
           "score": 1,
           "image_url": null
         },
@@ -1409,31 +1409,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Berpura-pura tidak melihat kejadian tersebut dan membiarkan pemateri menyadarinya sendiri agar ia tidak merasa dipermalukan di hadapan mitra.",
+          "text": "Berpura-pura tidak melihat kejadian itu agar pemateri tidak merasa malu.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Segera menghentikan fitur berbagi layar melalui kontrol host atau memberi tahu pemateri secara cepat melalui pesan pribadi agar tampilan segera ditutup, lalu mengevaluasi prosedur kesiapan rapat daring agar kejadian serupa tidak terulang.",
+          "text": "Segera menghentikan fitur berbagi layar melalui kontrol host secara santun lalu mengevaluasi prosedur rapat.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Memutus sambungan rapat seluruh peserta seketika dengan alasan gangguan teknis, lalu menelepon pemateri setelahnya.",
+          "text": "Memutus sambungan rapat seluruh peserta lalu menelepon pemateri setelahnya.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Mengambil tangkapan layar insiden tersebut diam-diam sebagai barang bukti untuk melaporkan kelalaian pemateri kepada pengawas internal.",
+          "text": "Mengambil tangkapan layar diam-diam sebagai bukti laporan pengawas internal.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mengingatkan pemateri secara lisan melalui mikrofon rapat dengan nada sopan agar segera mengganti jendela tayangan presentasinya.",
+          "text": "Mengingatkan pemateri lewat mikrofon dengan sopan agar mengganti tayangan.",
           "score": 4,
           "image_url": null
         }
@@ -1460,13 +1460,13 @@
         },
         {
           "key": "B",
-          "text": "Menitipkan separuh pekerjaan rutin Anda kepada rekan kerja yang tampak senggang supaya seluruh berkas bisa rampung sebelum makan siang.",
+          "text": "Menitipkan separuh pekerjaan rutin ke rekan yang senggang agar selesai sebelum siang.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menyusun skala prioritas berdasarkan urgensi dan dampak: menyelesaikan bahan paparan rapat siang dengan cermat terlebih dahulu, melanjutkan surat rutin tepat waktu, lalu menjadwalkan pengarsipan bulanan secara terstruktur.",
+          "text": "Menyusun skala prioritas: tuntaskan paparan siang dulu, lanjutkan surat rutin, lalu jadwalkan arsip.",
           "score": 5,
           "image_url": null
         },
@@ -1478,7 +1478,7 @@
         },
         {
           "key": "E",
-          "text": "Mengerjakan ketiga pekerjaan tersebut secara bergantian setiap setengah jam agar seluruh tugas mengalami kemajuan yang seimbang.",
+          "text": "Mengerjakan ketiganya bergantian tiap setengah jam agar seluruh tugas maju seimbang.",
           "score": 3,
           "image_url": null
         }
@@ -1511,19 +1511,19 @@
         },
         {
           "key": "C",
-          "text": "Membiarkannya karena selisih angka tersebut tidak mudah terlihat apabila tidak dibandingkan langsung dengan data mentah.",
+          "text": "Membiarkannya karena selisih angka tidak mudah terlihat tanpa membandingkan data mentah.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Secara jujur dan bertanggung jawab segera melapor kepada atasan sebelum rapat dimulai, membawa hasil perbaikan data yang sudah terverifikasi, dan melakukan pengecekan ulang agar tidak terulang.",
+          "text": "Jujur melapor kepada atasan sebelum rapat dengan membawa hasil revisi yang sudah terverifikasi.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menunggu hingga atasan menelaah dokumen dan baru menjelaskan serta memperbaiki apabila beliau menemukan kejanggalan saat rapat.",
+          "text": "Menunggu atasan menelaah dokumen dan baru menjelaskan bila ditemukan kejanggalan rapat.",
           "score": 2,
           "image_url": null
         }
@@ -1544,7 +1544,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Tetap bekerja disiplin hingga jam pulang berakhir tanpa perlu mencampuri urusan kepulangan rekan kerja tersebut.",
+          "text": "Tetap bekerja disiplin hingga jam pulang tanpa mencampuri urusan kepulangan rekan.",
           "score": 3,
           "image_url": null
         },
@@ -1562,13 +1562,13 @@
         },
         {
           "key": "D",
-          "text": "Membantu menyelesaikan sisa tugas ringannya agar tidak menumpuk dengan syarat ia mengajukan izin lisan kepada Anda.",
+          "text": "Membantu menyelesaikan sisa tugas ringannya dengan syarat ia izin lisan pada Anda.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menjaga kedisiplinan jam kerja pribadi, menolak dengan tegas namun santun permintaan menutupi absensi karena melanggar integritas ASN, serta mengingatkan rekan agar berkomitmen menaati ketentuan jam kerja.",
+          "text": "Menjaga disiplin pribadi, menolak tegas menutupi absensi, dan mengingatkan rekan secara santun.",
           "score": 5,
           "image_url": null
         }
@@ -1589,7 +1589,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Menuntaskan seluruh rangkaian pelatihan secara serius, melaporkan selesainya kegiatan kepada atasan untuk kembali bertugas sesuai ketentuan, serta menyusun ringkasan materi untuk dibagikan kepada rekan satu unit.",
+          "text": "Menuntaskan pelatihan, melapor selesai ke atasan, dan menyiapkan ringkasan materi bagi unit.",
           "score": 5,
           "image_url": null
         },
@@ -1607,19 +1607,19 @@
         },
         {
           "key": "D",
-          "text": "Mengikuti seluruh kelas dengan tekun, merapikan catatan materi pelatihan, dan tidak mengikuti tur wisata sambil menunggu jadwal kepulangan di penginapan.",
+          "text": "Menuntaskan seluruh kelas dengan tekun, menolak tur wisata, dan segera melapor kepada atasan untuk arahan tugas kepulangan.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Tetap berada di ruang pelatihan membaca ulang modul yang dibagikan sampai jadwal penjemputan kepulangan resmi tiba.",
+          "text": "Menolak tawaran tur wisata lalu menunggu jadwal kepulangan resmi di penginapan hingga waktu penjemputan tiba.",
           "score": 3,
           "image_url": null
         }
       ],
       "correct_option": "A",
-      "explanation": "Indikator kompetensi: Profesionalisme — akuntabilitas penggunaan waktu dan anggaran dinas, komitmen pada tujuan tugas pengembangan diri, dan kontribusi balik bagi organisasi.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) sudah berintegritas dengan tidak memanfaatkan waktu dinas untuk wisata, tetapi berhenti pada pencapaian pribadi. Opsi A (Skor 5) menampilkan akuntabilitas tertinggi kepada atasan sekaligus komitmen kontribusi nyata dengan menyiapkan transfer pengetahuan (knowledge sharing) bagi unit kerja.\n\nGradasi skor: A (5: tuntas + lapor atasan + siapkan knowledge sharing ke unit) > D (4: tekun & tolak wisata) > E (3: belajar mandiri menunggu jadwal) > B (2: memakai sisa waktu dinas untuk wisata) > C (1: meninggalkan agenda resmi lebih awal).",
+      "explanation": "Indikator kompetensi: Profesionalisme — akuntabilitas penggunaan waktu dan anggaran dinas, komitmen pada tujuan tugas pengembangan diri, dan kontribusi balik bagi organisasi.\n\nMengapa Opsi A (Skor 5) lebih baik daripada Opsi D (Skor 4):\nOpsi D (Skor 4) sudah berintegritas dengan menolak tur wisata dan segera melapor kepada atasan, tetapi berhenti pada kepatuhan administratif. Opsi A (Skor 5) melangkah lebih utuh dengan menyiapkan transfer pengetahuan (knowledge sharing) bagi rekan satu unit kerja.\n\nGradasi skor: A (5: tuntas + lapor atasan + siapkan knowledge sharing ke unit) > D (4: tekun, tolak wisata & lapor atasan) > E (3: tolak wisata lalu menunggu jadwal pulang) > B (2: memakai sisa waktu dinas untuk wisata) > C (1: meninggalkan agenda resmi lebih awal).",
       "source_ref": "Generated-2026 (HOTS TKP Profesionalisme — Akuntabilitas Tugas Dinas & Knowledge Sharing) — Tingkat: HOTS"
     },
     {
@@ -1634,31 +1634,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta kelonggaran waktu beberapa hari untuk membaca bahan awalnya terlebih dahulu sebelum memutuskan sanggup atau tidaknya menerima tugas.",
+          "text": "Meminta kelonggaran beberapa hari untuk membaca bahan sebelum memutuskan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menerima amanah tersebut dengan penuh komitmen, segera mempelajari regulasi dan referensi teknis terkait, berkonsultasi dengan rekan berpengalaman atau ahli, serta menyusun rencana kerja terukur agar hasilnya berkualitas.",
+          "text": "Menerima amanah dengan komitmen penuh, aktif mempelajari referensi teknis dari ahli, dan menyusun rencana terukur.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menerima penugasan tersebut dan meminta atasan memberikan petunjuk teknis secara terperinci tahap demi tahap agar Anda tidak keliru.",
+          "text": "Menerima tugas dan meminta atasan memberi petunjuk teknis terperinci.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Menyampaikan penolakan secara halus dan mengusulkan agar pekerjaan tersebut diserahkan kepada konsultan luar karena di luar keahlian Anda.",
+          "text": "Menolak halus dan mengusulkan tugas diserahkan ke konsultan luar saja.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Mengerjakannya sebatas pemahaman umum yang sudah Anda kuasai dan menyerahkan penyempurnaan substansinya saat proses koreksi atasan.",
+          "text": "Mengerjakannya sebatas pemahaman umum dan menyerahkan koreksi pada atasan.",
           "score": 2,
           "image_url": null
         }
@@ -1679,19 +1679,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyarankan perwakilan penyedia tersebut menyumbangkan voucer ke panti asuhan atau kegiatan sosial atas nama panitia pengadaan.",
+          "text": "Menyarankan penyedia menyumbangkan voucer ke panti asuhan atas nama panitia pengadaan.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menerimanya karena yakin pemberian tersebut murni ucapan terima kasih dan tidak memengaruhi objektivitas penilaian Anda.",
+          "text": "Menerimanya karena yakin pemberian murni ucapan terima kasih dan tidak memengaruhi audit.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menolak pemberian voucer secara tegas dan santun dengan berpegang pada kode etik serta komitmen anti-gratifikasi ASN, lalu tetap melanjutkan audit pengadaan secara objektif dan profesional.",
+          "text": "Menolak voucer secara tegas dan santun berdasar kode etik serta melanjutkan audit secara objektif.",
           "score": 5,
           "image_url": null
         },
@@ -1730,7 +1730,7 @@
         },
         {
           "key": "B",
-          "text": "Sering ikut lembur membantu rekan menyelesaikan verifikasi dokumen setiap akhir triwulan agar target divisi tidak tertinggal.",
+          "text": "Sering ikut lembur membantu rekan memverifikasi berkas tiap akhir triwulan.",
           "score": 3,
           "image_url": null
         },
@@ -1742,13 +1742,13 @@
         },
         {
           "key": "D",
-          "text": "Mendokumentasikan titik hambatan SOP beserta data pendukungnya, berdiskusi dengan tim untuk merumuskan usulan penyederhanaan alur yang tetap akuntabel, lalu menyampaikannya secara konstruktif kepada pimpinan.",
+          "text": "Mendokumentasikan hambatan SOP dan merumuskan usulan penyederhanaan alur akuntabel ke pimpinan.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menyusun trik atau alur ringkas versi pribadi untuk Anda gunakan sendiri saat mengerjakan bagian tugas Anda agar lebih cepat.",
+          "text": "Menyusun alur ringkas versi pribadi untuk tugas Anda sendiri agar lebih cepat selesai.",
           "score": 2,
           "image_url": null
         }
@@ -1781,19 +1781,19 @@
         },
         {
           "key": "C",
-          "text": "Menghapus riwayat pesan tersebut dari ponsel Anda dan membatasi pergaulan dengannya di luar urusan pekerjaan kantor.",
+          "text": "Menghapus riwayat pesan tersebut dari ponsel dan membatasi pergaulan di luar pekerjaan.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Membalas unggahan tersebut di grup dengan kata-kata keras dan menuduhnya pengkhianat negara di hadapan seluruh anggota unit.",
+          "text": "Membalas keras di grup dengan tuduhan pengkhianat negara di hadapan anggota unit.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Bersikap bijak dan tegas menolak narasi intoleran maupun pengingkaran konstitusi secara santun di forum, meneguhkan komitmen kesetiaan ASN pada Pancasila dan UUD 1945, serta melaporkannya kepada atasan/pembina kepegawaian sesuai prosedur.",
+          "text": "Menolak narasi intoleran secara santun di forum, meneguhkan Pancasila, dan melapor sesuai prosedur.",
           "score": 5,
           "image_url": null
         }
@@ -1814,13 +1814,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Bersikap tenang, bijak, dan tegas menolak segala bentuk pemaksaan kehendak maupun ancaman kekerasan, menegaskan bahwa fasilitas publik wajib melayani seluruh warga secara adil sesuai konstitusi, serta mengawal forum tetap berlangsung tertib.",
+          "text": "Menolak tegas ancaman maupun pemaksaan kehendak, menegakkan keadilan layanan publik, dan menjaga tertib.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Menyetujui sebagian tuntutan kelompok tersebut sebagai langkah kompromi sementara agar rapat tidak berubah menjadi kericuhan.",
+          "text": "Menyetujui sebagian tuntutan kelompok itu sebagai kompromi agar tidak terjadi kericuhan.",
           "score": 2,
           "image_url": null
         },
@@ -1838,7 +1838,7 @@
         },
         {
           "key": "E",
-          "text": "Membubarkan forum seketika dan meninggalkan ruangan karena merasa tidak aman menghadapi tekanan kelompok tersebut.",
+          "text": "Membubarkan forum seketika dan meninggalkan ruangan karena merasa terancam.",
           "score": 1,
           "image_url": null
         }
@@ -1859,31 +1859,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Memanggil anggota tersebut secara langsung dan memberikan teguran keras agar ia berhenti menyebarkan ajakan kekerasan di dalam program binaan.",
+          "text": "Memanggil anggota itu langsung dan memberi teguran keras agar berhenti.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Segera mencegah penyebaran ajakan kekerasan tersebut secara bijak, membekali para pemuda pemahaman tentang penyampaian aspirasi yang damai dan sah menurut hukum, serta melaporkan temuan indikasi radikalisme kepada pimpinan instansi dan pihak berwenang untuk penanganan pembinaan.",
+          "text": "Mencegah penyebaran ajakan kekerasan, mengedukasi penyaluran aspirasi damai, dan melapor ke pimpinan berwenang.",
           "score": 5,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menganggap hal itu sebatas ekspresi kritik anak muda selama belum ada fasilitas pemerintah yang benar-benar dirusak di lapangan.",
+          "text": "Menganggapnya sekadar kritik anak muda selama belum ada fasilitas dirusak.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Membekukan sementara jadwal kegiatan pembinaan pemuda sambil mencari kebenaran kabar tentang pertemuan tertutup tersebut.",
+          "text": "Membekukan sementara kegiatan pemuda sambil mengecek kabar pertemuan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "E",
-          "text": "Menasihati beberapa pemuda terdekat secara diam-diam agar menolak ajakan itu tanpa perlu menegur pihak yang mengajak.",
+          "text": "Menasihati pemuda terdekat diam-diam agar menolak tanpa menegur pelaku.",
           "score": 2,
           "image_url": null
         }
@@ -1904,19 +1904,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengalihkan pembicaraan ke topik pekerjaan setiap kali obrolan mengenai pilihan politik mulai terdengar di ruang kerja.",
+          "text": "Mengalihkan pembicaraan ke topik kerja tiap obrolan pilihan politik muncul di ruangan.",
           "score": 3,
           "image_url": null
         },
         {
           "key": "B",
-          "text": "Mengikuti pandangan politik yang didukung pimpinan langsung demi menjaga kelancaran komunikasi dan posisi kerja di unit.",
+          "text": "Mengikuti pandangan politik pimpinan langsung demi kelancaran komunikasi dan posisi kerja.",
           "score": 1,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Menjadi penyejuk yang bijak dengan mengajak rekan menghormati perbedaan pilihan politik yang sah dalam demokrasi, menolak pelabelan ekstrem yang memecah belah, serta mengembalikan fokus bersama pada netralitas ASN dan persatuan.",
+          "text": "Mengajak rekan menghormati perbedaan pilihan yang sah, menolak pelabelan ekstrem, dan menjaga netralitas.",
           "score": 5,
           "image_url": null
         },
@@ -1955,19 +1955,19 @@
         },
         {
           "key": "B",
-          "text": "Menegur pegawai tersebut secara empat mata agar segera menghapus akun anonimnya sebelum diketahui pimpinan dan merusak kariernya.",
+          "text": "Menegur pegawai tersebut empat mata agar menghapus akun sebelum merusak kariernya.",
           "score": 4,
           "image_url": null
         },
         {
           "key": "C",
-          "text": "Mengirim pesan peringatan secara anonim pula ke akun media sosial tersebut supaya pengelolanya merasa diawasi dan berhenti.",
+          "text": "Mengirim pesan peringatan secara anonim pula ke akun tersebut agar pengelolanya berhenti.",
           "score": 2,
           "image_url": null
         },
         {
           "key": "D",
-          "text": "Tetap objektif tanpa terpengaruh pencitraan kinerja hariannya, mendokumentasikan bukti temuan secara bertanggung jawab tanpa main hakim sendiri, dan melaporkannya melalui jalur resmi kepada pimpinan atau unit kepatuhan internal berwenang guna mencegah bahaya radikalisme ASN.",
+          "text": "Tetap objektif tanpa main hakim sendiri, mendokumentasikan bukti sah, dan melapor ke unit berwenang.",
           "score": 5,
           "image_url": null
         },
@@ -2018,7 +2018,7 @@
         },
         {
           "key": "E",
-          "text": "Bersikap bijak dan aktif mendorong penyelesaian melalui musyawarah damai bersama tokoh masyarakat serta perangkat setempat, menolak tegas segala bentuk intimidasi dan pembubaran paksa, serta mengajak warga menerima perbedaan yang sah dalam bingkai konstitusi demi kepentingan umum.",
+          "text": "Mendorong musyawarah damai bersama tokoh dan perangkat setempat, menolak pembubaran paksa, serta menegakkan konstitusi.",
           "score": 5,
           "image_url": null
         }

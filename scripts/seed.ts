@@ -211,7 +211,7 @@ function validateQuestions(batch: QuestionBatchFile, fileLabel: string) {
 
 async function fetchExistingQuestionKeys(supabase: SupabaseClient) {
   const existingCodes = new Set<string>();
-  const existingTexts = new Set<string>();
+  const existingTextToCode = new Map<string, string>();
 
   let from = 0;
   while (true) {
@@ -231,11 +231,13 @@ async function fetchExistingQuestionKeys(supabase: SupabaseClient) {
     }
 
     for (const row of data) {
-      if (typeof row.external_code === "string") {
-        existingCodes.add(row.external_code);
+      const code =
+        typeof row.external_code === "string" ? row.external_code.trim() : null;
+      if (code) {
+        existingCodes.add(code);
       }
-      if (typeof row.question_text === "string") {
-        existingTexts.add(normalizeQuestionText(row.question_text));
+      if (typeof row.question_text === "string" && code) {
+        existingTextToCode.set(normalizeQuestionText(row.question_text), code);
       }
     }
 
@@ -245,7 +247,7 @@ async function fetchExistingQuestionKeys(supabase: SupabaseClient) {
     from += FETCH_PAGE_SIZE;
   }
 
-  return { existingCodes, existingTexts };
+  return { existingCodes, existingTextToCode };
 }
 
 async function main() {
@@ -300,27 +302,44 @@ async function main() {
     auth: { persistSession: false, autoRefreshToken: false },
   });
 
-  const { existingCodes, existingTexts } =
+  const { existingCodes, existingTextToCode } =
     await fetchExistingQuestionKeys(supabase);
 
-  const newRows: Array<Record<string, unknown>> = [];
+  const upsertRows: Array<Record<string, unknown>> = [];
+  const seenCodesGlobal = new Set<string>();
+  let insertedCount = 0;
+  let updatedCount = 0;
   let skippedCount = 0;
 
   for (const q of allQuestions) {
+    const code = q.external_code.trim();
     const normalizedText = normalizeQuestionText(q.question_text);
-    const isDuplicate =
-      existingCodes.has(q.external_code) || existingTexts.has(normalizedText);
 
-    if (isDuplicate) {
+    if (seenCodesGlobal.has(code)) {
       skippedCount += 1;
       continue;
     }
 
-    existingCodes.add(q.external_code);
-    existingTexts.add(normalizedText);
+    const existingOwnerCode = existingTextToCode.get(normalizedText);
+    const isExistingCode = existingCodes.has(code);
 
-    newRows.push({
-      external_code: q.external_code.trim(),
+    if (!isExistingCode && existingOwnerCode && existingOwnerCode !== code) {
+      skippedCount += 1;
+      continue;
+    }
+
+    seenCodesGlobal.add(code);
+    existingTextToCode.set(normalizedText, code);
+
+    if (isExistingCode) {
+      updatedCount += 1;
+    } else {
+      insertedCount += 1;
+      existingCodes.add(code);
+    }
+
+    upsertRows.push({
+      external_code: code,
       subtest: q.subtest,
       topic_group: q.topic_group ?? null,
       sub_materi: q.sub_materi.trim(),
@@ -335,26 +354,28 @@ async function main() {
     });
   }
 
-  let insertedCount = 0;
-  for (let i = 0; i < newRows.length; i += INSERT_CHUNK_SIZE) {
-    const chunk = newRows.slice(i, i + INSERT_CHUNK_SIZE);
+  let processedCount = 0;
+  for (let i = 0; i < upsertRows.length; i += INSERT_CHUNK_SIZE) {
+    const chunk = upsertRows.slice(i, i + INSERT_CHUNK_SIZE);
     const { data, error } = await supabase
       .from("questions")
-      .insert(chunk)
+      .upsert(chunk, { onConflict: "external_code" })
       .select("id");
 
     if (error) {
-      throw new Error(`Gagal menyisipkan soal ke Supabase: ${error.message}`);
+      throw new Error(`Gagal melakukan upsert soal ke Supabase: ${error.message}`);
     }
 
-    insertedCount += data?.length ?? chunk.length;
+    processedCount += data?.length ?? chunk.length;
   }
 
   console.log("");
-  console.log("Ringkasan Seeding:");
-  console.log(`  • Total soal dibaca : ${allQuestions.length}`);
-  console.log(`  • Soal baru masuk   : ${insertedCount}`);
-  console.log(`  • Dilewati (duplikat): ${skippedCount}`);
+  console.log("Ringkasan Seeding (Upsert by external_code):");
+  console.log(`  • Total soal dibaca     : ${allQuestions.length}`);
+  console.log(`  • Total diproses upsert : ${processedCount}`);
+  console.log(`  • Soal baru ditambahkan : ${insertedCount}`);
+  console.log(`  • Soal lama diperbarui  : ${updatedCount}`);
+  console.log(`  • Dilewati (duplikat)   : ${skippedCount}`);
 }
 
 main().catch((err: unknown) => {
